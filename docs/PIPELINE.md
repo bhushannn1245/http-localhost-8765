@@ -10,6 +10,9 @@ Studio (schedule + post records): claude.ai artifact 32f9c531-6496-4aae-8ac2-238
 - 2 story posters per day (1080x1920, English, granth-scroll text). Slots 8:30 AM and 8:30 PM IST. Posters are part of the day's reel run (posted the next morning + evening).
 - 1 long horizontal YouTube video per week: 16:9, 1920x1080, 60fps, 12-15 minutes. Publish Saturday 10:30 AM IST.
 
+## Must-have in EVERY video (user rule 2026-12-12)
+- Burned-in English story captions from start to end (docs/STYLE.md section 4e: ALL CAPS, 4-5 words per line, Cinzel, light shadow, safe band, never on faces). A video without the caption track fails QA and must not be offered for posting.
+
 ## Daily reel run
 1. Topic: new, trending/festival mythology story; never repeat (check used_topics in Studio db and docs/TOPICS.md).
 2. Verify facts in the scripture; note the exact source.
@@ -17,7 +20,7 @@ Studio (schedule + post records): claude.ai artifact 32f9c531-6496-4aae-8ac2-238
 4. Voice (Viraj, 1 take) -> save MP3. Never alter it afterwards.
 5. Align (engine/align.py) -> scenes + phrases. English caption translation, 4-5 words/line, ALL CAPS (engine/captions.py).
 6. Build scenes from the engine library (engine/lib.py, base.py; episode folder episodes/<slug>/scenes.py), render 1080x1920 60fps, SFX only.
-7. QA: voice untouched, ~-14 LUFS, no Devanagari on screen, captions never on faces, no dates, no other text.
+7. QA: captions present for every spoken phrase, voice untouched, ~-14 LUFS, no Devanagari on screen, captions never on faces, no dates, no other text.
 8. Cover + 2 story posters. SEO pack (English only; YT title <=100 with #Shorts, description: hook line + story + CTA + subscribe + scriptural source + exactly 5 matching hashtags; tags <=500 chars; category 27 Education). NO 'AI-generated' disclaimer text anywhere.
 9. Commit code to main (episodes/<slug>/). Put media in the `media` branch under queue/ (orphan branch, force-push, keep only unposted files) -> public links https://raw.githubusercontent.com/bhushannn1245/http-localhost-8765/media/queue/<file>.
 10. Add the post to Studio db with date/time, platforms, status 'ready'.
