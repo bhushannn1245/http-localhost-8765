@@ -1,10 +1,11 @@
 import sys, json, subprocess, cv2, numpy as np
 sys.path.insert(0, '/home/claude/vivah')
 from PIL import Image
-import scenes as S
-from scenes import *
+import scenes_v2 as S
+from scenes_v2 import *
+import trans2
 from transitions import TRANSITIONS, DURATION
-from captions import build_lines, caption_layer
+from captions_scroll import build_lines, caption_layer
 FPS = 60
 TL, TOTAL = S.timeline()
 NF = int(TOTAL*FPS)
@@ -40,14 +41,12 @@ def frame(n):
         render_scene(FB, i-1, t)
         prev = FB.to_bgr(VIGN)
         img = TRANSITIONS[tn](prev, img, lt/dur, t) if tn else cv2.addWeighted(prev, 1-lt/XF, img, lt/XF, 0)
-    ov = caption_layer(t, LINES, 1080, 1920, CAP_SAFE.get(sid, 'top'))
+    ov = caption_layer(t, LINES, 1080, 1920, total=TOTAL, safe=CAP_SAFE.get(sid, 'top'))
     if ov is not None:
         a = np.asarray(ov)
         al = a[:, :, 3:4].astype(np.float32)/255
         rgb = a[:, :, 2::-1].astype(np.float32)
         img = (img.astype(np.float32)*(1-al)+rgb*al).astype(np.uint8)
-    if t > TOTAL-0.8:
-        img = cv2.multiply(img, np.full_like(img, int(255*max(0, (TOTAL-t)/0.8))), scale=1/255)
     return img
 
 if __name__ == '__main__':
