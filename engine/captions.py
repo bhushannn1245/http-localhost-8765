@@ -41,7 +41,20 @@ def _font(size):
     return f
 
 
+MAX_CHARS = 26   # keeps the line big enough to read; long lines get fewer words
+
 def chunk(text, lo=4, hi=5):
+    lines = _chunk(text, lo, hi)
+    out = []
+    def L(ws): return len(' '.join(ws))
+    def split(ln):
+        if L(ln) <= MAX_CHARS or len(ln) < 4: return [ln]
+        best = min(range(2, len(ln)-1), key=lambda k: max(L(ln[:k]), L(ln[k:])))
+        return split(ln[:best]) + split(ln[best:])
+    for ln in lines: out += split(ln)
+    return out
+
+def _chunk(text, lo=4, hi=5):
     """Split English text into lines of 4-5 words (3 or 6 only when unavoidable).
     Prefers to break after punctuation and never ends a line on a weak word
     like 'the', 'of', 'and'."""

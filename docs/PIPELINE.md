@@ -19,6 +19,22 @@ Studio (schedule + post records): https://claude.ai/artifact/7J6M31VoPfUNiT56Jte
 ## Must-have in EVERY video (user rule 2026-12-12)
 - Burned-in English story captions from start to end (docs/STYLE.md section 4e: ALL CAPS, 4-5 words per line, Cinzel, light shadow, safe band, never on faces). A video without the caption track fails QA and must not be offered for posting.
 
+## Cadence (user decision 2026-12-12, updated)
+- Every day: 1 reel/Short (9:16, 1080x1920, 60fps, 60-90 s) + 2 stories.
+  - Story 1 = the day's video as a story (a 30-45 s cut of the reel with its captions, 9:16) posted ~15 min after the reel.
+  - Story 2 = a poster: the daily poster (8:30 AM IST), OR an achievement poster when a milestone was reached (see Achievements).
+- Reel slot: 7:30 PM IST (8:30 PM on Saturday).
+- Make content ONE DAY AHEAD: the daily run (12:41 PM) makes tomorrow's reel + stories and asks for approval, so there is a full day of buffer.
+- 1 long horizontal YouTube video per week: 16:9, 1920x1080, 60fps, 12-15 minutes. Publish Saturday 10:30 AM IST.
+
+## Achievements (milestones)
+- Milestones for followers/subscribers on every platform: 10, 25, 50, 100, 250, 500, 1K, 2.5K, 5K, 10K, 25K, 50K, 100K... and total views 1K, 10K, 100K, 1M.
+- Each daily run reads the current counts (Windsor get_data). If a milestone is crossed that is not yet in Studio `achievements`, make an achievement poster (granth-scroll English text, e.g. 'THANK YOU! 100 SUBSCRIBERS', the channel puppet art, Om/gold glow), use it as Story 2 (and a feed/Threads post), and append {id, date, platform, metric, value, title, post_id, posted} to `achievements` in studio/content.
+
+## 30-day goal (set 2026-12-12, ends 2027-01-11): monetization
+- YouTube Partner Program (current rules until 1 Feb 2027): 1,000 subscribers + 10M Shorts views in 90 days (or 4,000 watch hours). Instagram 1,000 followers, Facebook 1,000 follows (+ Facebook Content Monetization interest form).
+- Studio shows the pace needed per day (goals.monetization_30). Every daily run's message ends with one line: progress vs the 30-day target.
+
 ## Daily reel run
 1. Topic: new, trending/festival mythology story; never repeat (check used_topics in Studio db and docs/TOPICS.md).
 2. Verify facts in the scripture; note the exact source.
