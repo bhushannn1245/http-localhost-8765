@@ -1,7 +1,9 @@
 """Extra detail + power effects for Hanuman v2 (fill the screen, glow on power)."""
 from fly import *
+GLOW_LEVEL = 0.7
 
 def power_aura(c, F, x, y, r, t, col=hx('#FFC24A'), a=1.0, spikes=22):
+    a *= GLOW_LEVEL   # user rule 2026-12-12: glow a little softer than the Hanuman v2 reel
     F.glow(x, y, r*1.6, col, 0.55*a)
     F.glow(x, y, r*0.9, hx('#FFF2B0'), 0.45*a)
     # flickering flame tongues
