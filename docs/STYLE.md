@@ -93,7 +93,7 @@ Back to front: sky gradient -> stars -> moon -> clouds -> mountains -> trees -> 
 ## 4b. User's standing production rules (2026-12-11)
 
 - Shorts only 9:16, 1080x1920, 60fps, MP4, 60-90s. Long YouTube video weekly: 16:9, 60fps, 10-12 min.
-- NO background music. Only sound effects, low volume (~13 dB under voice): whoosh on scene change, low boom on reveals, chimes/sparkle on glows, pops on medallions, thuds/cracks on impacts.
+- background music by mood (engine/music.py) under the voice, plus SFX. Only sound effects, low volume (~13 dB under voice): whoosh on scene change, low boom on reveals, chimes/sparkle on glows, pops on medallions, thuds/cracks on impacts.
 - Glow BEHIND characters (soft aura + layered glow outline stroke drawn before the character), never additive glow on top (washes characters out).
 - NO multiple spotlights / sunburst rays. Highlight with glow stroke instead.
 - Never change the voice-over audio; build the video to the audio.
@@ -226,6 +226,7 @@ Add per character: the section 3 sheet. Rakshasa add: green skin, spiky black fl
 
 ## Learning Log
 
+- 2026-12-12 (v12): user rule - BACKGROUND MUSIC ON in every Short and long video, chosen by the story mood per scene (Rahasya mystic / Veer heroic / Bhakti devotional, engine/music.py), crossfaded 1.5 s, ~10 dB under the voice and ducked further while the voice speaks. Original procedural music only (no downloaded tracks - copyright). Voice-over stays unchanged. Replaces the old 'no music, SFX + background music by mood' rule.
 - 2026-12-12 (v11.1): user approved the Hanuman v2 reel; from next time keep the power glow a little lower (power_aura at ~70% of the v2 level, GLOW_LEVEL = 0.7; softer hero aura too).
 - 2026-12-12 (v11): user feedback on the Hanuman reel - (1) no dark moment at the end: last scenes bright and in full colour, no silhouette finale, no fade to black; (2) flight pose like a classic Hanuman painting: body horizontal, head upright looking ahead, one arm stretched forward, gada resting on the shoulder, legs trailing, tail arching up behind, scarves streaming, a bright full disc behind him as a halo (fly.py); (3) captions on a lemon-yellow textured scroll in dark brown with spoken-word colour change (captions_scroll.py); (4) more detail, never an empty screen (birds, clouds, mountains, pines, flowers, butterflies, lotus pond, crowds in colour); (5) power glow on every power moment: flame aura, rotating energy rings, orbit sparks (fx.power_aura); (6) new transitions: golden ring reveal, white flash pop, whip pan, magic dissolve (gold / violet edge).
 - 2026-12-12 (v10): user reference (Jagannath heart video) - captions are the ONLY on-screen text: full story translated into English, ALL CAPITALS, one centred line of 4-5 words, Cinzel Bold ~62 px, cream with teal names, very light shadow (user asked twice to reduce it), word-by-word light-up (dim upcoming words), soft fade/rise, safe band at the top (~12% height) or low band (~70%) when the top is busy, never on faces or key action. Removed title cards, scroll name tags and end-card text from videos (scrolls stay on posters/thumbnails). Added captions.py + Cinzel font.

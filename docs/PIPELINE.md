@@ -36,7 +36,7 @@ Studio (schedule + post records): https://claude.ai/artifact/7J6M31VoPfUNiT56Jte
 3. Hindi script 60-90 s: hook first line, question + CTA at the end, no dates.
 4. Voice (Viraj, 1 take) -> save MP3. Never alter it afterwards.
 5. Align (engine/align.py) -> scenes + phrases. English caption translation, 4-5 words/line, ALL CAPS (engine/captions.py).
-6. Build scenes from the engine library (engine/lib.py, base.py; episode folder episodes/<slug>/scenes.py), render 1080x1920 60fps, SFX only.
+6. Build scenes from the engine library (engine/lib.py, base.py; episode folder episodes/<slug>/scenes.py), render 1080x1920 60fps, SFX + background music by mood.
 7. QA: captions present for every spoken phrase, voice untouched, ~-14 LUFS, no Devanagari on screen, captions never on faces, no dates, no other text.
 8. Cover + 2 story posters. SEO pack (English only; YT title <=100 with #Shorts, description: hook line + story + CTA + subscribe + scriptural source + exactly 5 matching hashtags; tags <=500 chars; category 27 Education). NO 'AI-generated' disclaimer text anywhere.
 9. Commit code to main (episodes/<slug>/). Put media in the `media` branch under queue/ (orphan branch, force-push, keep only unposted files) -> public links https://raw.githubusercontent.com/bhushannn1245/http-localhost-8765/media/queue/<file>.
@@ -55,3 +55,11 @@ Tooling for the long video (first used for episodes/nachiketa-yama-secret):
 
 ## Weekly reach check (Monday)
 Pull 30-day stats (YouTube views + traffic source, Instagram views/reach/shares/saves). Low reach = under 25% of the channel median for its age. Draft new title/description/tags (packaging only, never facts), show old vs new, apply only after the user's yes (YouTube update_video_details; Facebook update_post; Instagram caption: give it to the user to paste). Max one rewrite per video per week; log in Studio notes.
+
+
+## Background music (user rule 2026-12-12)
+Every Short and every long video gets background music under the Hindi voice, matched to the story:
+- Give each script paragraph a mood letter: r = Rahasya (mystic: hook, secret, curse, night), v = Veer (heroic: power, battle, flight, growth), b = Bhakti (devotional: lesson, blessing, ending).
+- `python3 engine/music.py timing.json r,r,v,...,b music.wav` then mix with the ffmpeg line in engine/music.py (music 0.22 for Shorts, 0.20 for long videos, sidechain-ducked under the voice). The voice-over itself is never changed.
+- Original procedural beds only (engine/music_beds.py) - never download music (copyright claims block monetization).
+- Story 1 (video cut) keeps the same mix, with a 1.4 s audio fade at the end.
