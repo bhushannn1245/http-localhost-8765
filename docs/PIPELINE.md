@@ -6,7 +6,7 @@ Voice: ElevenLabs Viraj (voice_id 3AMU7jXQuQa3oRvRqUmb), model eleven_v4, 1 take
 Studio (schedule + post records): https://claude.ai/artifact/7J6M31VoPfUNiT56Jte9Nh (artifact 32f9c531-6496-4aae-8ac2-2382d24038e2), db doc studio/content (posts list). Growth dashboard: https://claude.ai/artifact/URbQHULoYCsAfUHZyrdRQ8.
 
 ## Recording every post in Studio (so the Library page shows every video and poster)
-- When a post is created: upload its cover / poster JPG to the Studio artifact with upload_asset and save it on the post as cover {id, url:'/_blob/<id>', type, name}.
+- When a post is created: make a small preview copy of the video (720x1280 or 1280x720, 30fps, ~1.8 Mbps, under 30 MB) and upload it to the Studio artifact with upload_asset as the post's media {id, url:'/_blob/<id>', type:'video/mp4', name} so it plays in Studio; upload its cover / poster JPG to the Studio artifact with upload_asset and save it on the post as cover {id, url:'/_blob/<id>', type, name}.
 - After each upload: set upload[platform] = 'uploaded' (or 'scheduled'), add links[platform] = the live URL, and yt_id / ig_id (YouTube video id, Instagram media id) so Library shows views. Status 'posted' once every platform is out.
 - Always read studio/content first and write it back with its version (ifVersion); change only the posts you touched.
 - Every message to the owner after posting ends with both links: Studio Library https://claude.ai/artifact/7J6M31VoPfUNiT56Jte9Nh#library and Growth dashboard https://claude.ai/artifact/URbQHULoYCsAfUHZyrdRQ8.
