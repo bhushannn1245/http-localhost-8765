@@ -1,0 +1,31 @@
+# PuranOjas pipeline (source of truth for scheduled runs)
+
+Channel PuranOjas: Hindi mythology, global audience. Style rules: docs/STYLE.md (follow exactly).
+Accounts (Windsor.ai for Social Media connector): YouTube 182964 · Instagram 17841474055112705 · Facebook page 1472760922591382 · Threads 41209539291970441. Snapchat: manual only.
+Voice: ElevenLabs Viraj (voice_id 3AMU7jXQuQa3oRvRqUmb), model eleven_v4, 1 take. If remaining credits < cost of the job, use the offline Kokoro voice (kokoro-onnx, hm_omega) instead and say so.
+Studio (schedule + post records): claude.ai artifact 32f9c531-6496-4aae-8ac2-2382d24038e2, db doc studio/content (posts list).
+
+## Cadence (user decision 2026-12-12)
+- 1 reel/Short per day (9:16, 1080x1920, 60fps, 60-90 s). Post slot 7:30 PM IST (8:30 PM Saturday).
+- 2 story posters per day (1080x1920, English, granth-scroll text). Slots 8:30 AM and 8:30 PM IST. Posters are part of the day's reel run (posted the next morning + evening).
+- 1 long horizontal YouTube video per week: 16:9, 1920x1080, 60fps, 12-15 minutes. Publish Saturday 10:30 AM IST.
+
+## Daily reel run
+1. Topic: new, trending/festival mythology story; never repeat (check used_topics in Studio db and docs/TOPICS.md).
+2. Verify facts in the scripture; note the exact source.
+3. Hindi script 60-90 s: hook first line, question + CTA at the end, no dates.
+4. Voice (Viraj, 1 take) -> save MP3. Never alter it afterwards.
+5. Align (engine/align.py) -> scenes + phrases. English caption translation, 4-5 words/line, ALL CAPS (engine/captions.py).
+6. Build scenes from the engine library (engine/lib.py, base.py; episode folder episodes/<slug>/scenes.py), render 1080x1920 60fps, SFX only.
+7. QA: voice untouched, ~-14 LUFS, no Devanagari on screen, captions never on faces, no dates, no other text.
+8. Cover + 2 story posters. SEO pack (English only; YT title <=100 with #Shorts, description: hook line + story + CTA + subscribe + scriptural source + exactly 5 matching hashtags; tags <=500 chars; category 27 Education). NO 'AI-generated' disclaimer text anywhere.
+9. Commit code to main (episodes/<slug>/). Put media in the `media` branch under queue/ (orphan branch, force-push, keep only unposted files) -> public links https://raw.githubusercontent.com/bhushannn1245/http-localhost-8765/media/queue/<file>.
+10. Add the post to Studio db with date/time, platforms, status 'ready'.
+11. Ask the user (push notification + message) to approve today's posts, listing title, time and platforms. Do not publish anything without their yes in this run.
+12. After yes: YouTube upload_video (private + publish_at slot, made_for_kids false, category 27); Instagram create_video_post as Reel with is_ai_generated=true; Facebook create_reel; Threads create_image_post with the cover. Then remind the user to switch on the AI toggle where the API can't (YouTube Studio 'Altered or synthetic content', Facebook 'AI info'), or do it in the browser if the user asked. Mark Studio statuses; remove posted media from the queue.
+
+## Weekly long video run (Thursday, publish Saturday 10:30 AM)
+Same as the reel, but 16:9 1920x1080, 12-15 min script (8-12 chapters), captions in the low-third safe band suited to 16:9, clickable 1280x720 thumbnail, YouTube only. Video files over 100 MB: re-encode (CRF/bitrate) to fit under 100 MB for the connector upload.
+
+## Weekly reach check (Monday)
+Pull 30-day stats (YouTube views + traffic source, Instagram views/reach/shares/saves). Low reach = under 25% of the channel median for its age. Draft new title/description/tags (packaging only, never facts), show old vs new, apply only after the user's yes (YouTube update_video_details; Facebook update_post; Instagram caption: give it to the user to paste). Max one rewrite per video per week; log in Studio notes.
