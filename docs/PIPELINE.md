@@ -3,7 +3,13 @@
 Channel PuranOjas: Hindi mythology, global audience. Style rules: docs/STYLE.md (follow exactly).
 Accounts (Windsor.ai for Social Media connector): YouTube 182964 · Instagram 17841474055112705 · Facebook page 1472760922591382 · Threads 41209539291970441. Snapchat: manual only.
 Voice: ElevenLabs Viraj (voice_id 3AMU7jXQuQa3oRvRqUmb), model eleven_v4, 1 take. If remaining credits < cost of the job, use the offline Kokoro voice (kokoro-onnx, hm_omega) instead and say so.
-Studio (schedule + post records): claude.ai artifact 32f9c531-6496-4aae-8ac2-2382d24038e2, db doc studio/content (posts list).
+Studio (schedule + post records): https://claude.ai/artifact/7J6M31VoPfUNiT56Jte9Nh (artifact 32f9c531-6496-4aae-8ac2-2382d24038e2), db doc studio/content (posts list). Growth dashboard: https://claude.ai/artifact/URbQHULoYCsAfUHZyrdRQ8.
+
+## Recording every post in Studio (so the Library page shows every video and poster)
+- When a post is created: upload its cover / poster JPG to the Studio artifact with upload_asset and save it on the post as cover {id, url:'/_blob/<id>', type, name}.
+- After each upload: set upload[platform] = 'uploaded' (or 'scheduled'), add links[platform] = the live URL, and yt_id / ig_id (YouTube video id, Instagram media id) so Library shows views. Status 'posted' once every platform is out.
+- Always read studio/content first and write it back with its version (ifVersion); change only the posts you touched.
+- Every message to the owner after posting ends with both links: Studio Library https://claude.ai/artifact/7J6M31VoPfUNiT56Jte9Nh#library and Growth dashboard https://claude.ai/artifact/URbQHULoYCsAfUHZyrdRQ8.
 
 ## Cadence (user decision 2026-12-12)
 - 1 reel/Short per day (9:16, 1080x1920, 60fps, 60-90 s). Post slot 7:30 PM IST (8:30 PM Saturday).
