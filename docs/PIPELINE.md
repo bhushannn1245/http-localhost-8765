@@ -60,6 +60,6 @@ Pull 30-day stats (YouTube views + traffic source, Instagram views/reach/shares/
 ## Background music (user rule 2026-12-12)
 Every Short and every long video gets background music under the Hindi voice, matched to the story:
 - Give each script paragraph a mood letter: r = Rahasya (mystic: hook, secret, curse, night), v = Veer (heroic: power, battle, flight, growth), b = Bhakti (devotional: lesson, blessing, ending).
-- `python3 engine/music.py timing.json r,r,v,...,b music.wav` then mix with the ffmpeg line in engine/music.py (music 0.22 for Shorts, 0.20 for long videos, sidechain-ducked under the voice). The voice-over itself is never changed.
-- Original procedural beds only (engine/music_beds.py) - never download music (copyright claims block monetization).
+- `python3 engine/music.py timing.json r,r,v,...,b music.wav` then mix with the ffmpeg line in engine/music.py (music 0.14 for Shorts, 0.13 for long videos - low volume, user rule, sidechain-ducked under the voice). The voice-over itself is never changed.
+- Original real-instrument scores only (engine/music_scores.py, FluidR3 GM soundfont: sitar, flute, strings, choir, harp, horns, taiko; needs apt fluidsynth fluid-soundfont-gm + pip mido); never ElevenLabs music (credits) - never download music (copyright claims block monetization).
 - Story 1 (video cut) keeps the same mix, with a 1.4 s audio fade at the end.
