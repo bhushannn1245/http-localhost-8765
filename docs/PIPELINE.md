@@ -11,11 +11,6 @@ Studio (schedule + post records): https://claude.ai/artifact/7J6M31VoPfUNiT56Jte
 - Always read studio/content first and write it back with its version (ifVersion); change only the posts you touched.
 - Every message to the owner after posting ends with both links: Studio Library https://claude.ai/artifact/7J6M31VoPfUNiT56Jte9Nh#library and Growth dashboard https://claude.ai/artifact/URbQHULoYCsAfUHZyrdRQ8.
 
-## Cadence (user decision 2026-12-12)
-- 1 reel/Short per day (9:16, 1080x1920, 60fps, 60-90 s). Post slot 7:30 PM IST (8:30 PM Saturday).
-- 2 story posters per day (1080x1920, English, granth-scroll text). Slots 8:30 AM and 8:30 PM IST. Posters are part of the day's reel run (posted the next morning + evening).
-- 1 long horizontal YouTube video per week: 16:9, 1920x1080, 60fps, 12-15 minutes. Publish Saturday 10:30 AM IST.
-
 ## Must-have in EVERY video (user rule 2026-12-12)
 - Burned-in English story captions from start to end (docs/STYLE.md section 4e: ALL CAPS, 4-5 words per line, Cinzel, light shadow, safe band, never on faces). A video without the caption track fails QA and must not be offered for posting.
 
