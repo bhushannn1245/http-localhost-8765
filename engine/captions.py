@@ -15,7 +15,8 @@ from functools import lru_cache
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
-FONT_PATH = __file__.rsplit('/', 1)[0] + '/fonts/Cinzel.ttf'
+import os
+FONT_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'fonts', 'Cinzel.ttf')
 CREAM = (243, 236, 222)
 TEAL = (153, 217, 196)
 DIM_ALPHA = 0.5          # upcoming words
