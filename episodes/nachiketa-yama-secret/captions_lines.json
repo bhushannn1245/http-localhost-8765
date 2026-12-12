@@ -1,0 +1,6498 @@
+[
+{
+"t0": 0.03,
+"t1": 1.68,
+"words": [
+"A",
+"boy...",
+"who",
+"reached"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 1.73,
+"t1": 2.9400000000000004,
+"words": [
+"the",
+"door",
+"of",
+"Yamaraj,"
+],
+"hot": [
+false,
+false,
+false,
+true
+]
+},
+{
+"t0": 2.99,
+"t1": 4.19,
+"words": [
+"the",
+"god",
+"of",
+"death,"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 4.24,
+"t1": 6.5200000000000005,
+"words": [
+"while",
+"he",
+"was",
+"still",
+"alive."
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 6.57,
+"t1": 8.09,
+"words": [
+"For",
+"three",
+"nights",
+"he",
+"waited"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 8.14,
+"t1": 11.219999999999999,
+"words": [
+"there",
+"without",
+"eating...",
+"and",
+"came"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 11.27,
+"t1": 12.469999999999999,
+"words": [
+"back",
+"with",
+"the",
+"greatest"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 12.52,
+"t1": 13.46,
+"words": [
+"secret",
+"of",
+"death!"
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 14.42,
+"t1": 16.11,
+"words": [
+"Yamaraj",
+"himself",
+"offered",
+"him",
+"all"
+],
+"hot": [
+true,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 16.16,
+"t1": 17.86,
+"words": [
+"the",
+"treasures",
+"of",
+"the",
+"world..."
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 17.91,
+"t1": 20.279999999999998,
+"words": [
+"gold,",
+"horses,",
+"elephants,",
+"a",
+"vast"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 20.33,
+"t1": 21.96,
+"words": [
+"kingdom,",
+"and",
+"as",
+"long"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 22.01,
+"t1": 24.13,
+"words": [
+"a",
+"life",
+"as",
+"he",
+"wished."
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 24.18,
+"t1": 26.73,
+"words": [
+"But",
+"the",
+"boy",
+"refused",
+"it"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 26.78,
+"t1": 29.71,
+"words": [
+"all.",
+"He",
+"wanted",
+"the",
+"answer"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 29.76,
+"t1": 31.15,
+"words": [
+"to",
+"just",
+"one",
+"question."
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 32.04,
+"t1": 34.1,
+"words": [
+"After",
+"death...",
+"do",
+"we",
+"remain,"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 34.15,
+"t1": 35.88,
+"words": [
+"or",
+"are",
+"we",
+"gone?"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 35.93,
+"t1": 37.980000000000004,
+"words": [
+"This",
+"is",
+"the",
+"story"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 38.03,
+"t1": 40.150000000000006,
+"words": [
+"of",
+"Nachiketa...",
+"the",
+"timeless",
+"story"
+],
+"hot": [
+false,
+true,
+false,
+false,
+false
+]
+},
+{
+"t0": 40.2,
+"t1": 41.330000000000005,
+"words": [
+"of",
+"the",
+"Katha",
+"Upanishad,"
+],
+"hot": [
+false,
+false,
+true,
+true
+]
+},
+{
+"t0": 41.38,
+"t1": 43.5,
+"words": [
+"in",
+"which",
+"Death",
+"himself",
+"became"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 43.55,
+"t1": 45.15,
+"words": [
+"the",
+"teacher",
+"of",
+"a",
+"boy."
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 46.1,
+"t1": 47.510000000000005,
+"words": [
+"Today",
+"we",
+"will",
+"hear",
+"this"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 47.56,
+"t1": 48.59,
+"words": [
+"whole",
+"story,",
+"from",
+"beginning"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 48.64,
+"t1": 50.0,
+"words": [
+"to",
+"end.",
+"And"
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 50.05,
+"t1": 52.190000000000005,
+"words": [
+"at",
+"the",
+"end,",
+"the",
+"lesson..."
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 52.24,
+"t1": 53.540000000000006,
+"words": [
+"that",
+"can",
+"change",
+"the",
+"way"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 53.59,
+"t1": 54.75,
+"words": [
+"you",
+"see",
+"your",
+"life."
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 54.8,
+"t1": 57.480000000000004,
+"words": [
+"So",
+"come,",
+"let",
+"us",
+"go"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 57.53,
+"t1": 59.21,
+"words": [
+"back",
+"to",
+"a",
+"time",
+"when"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 59.26,
+"t1": 60.56,
+"words": [
+"the",
+"fires",
+"of",
+"yagya",
+"turned"
+],
+"hot": [
+false,
+false,
+false,
+true,
+false
+]
+},
+{
+"t0": 60.61,
+"t1": 61.68,
+"words": [
+"the",
+"sky",
+"to",
+"gold."
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 62.65,
+"t1": 64.77,
+"words": [
+"Long",
+"ago",
+"there",
+"lived"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 64.82,
+"t1": 67.46000000000001,
+"words": [
+"a",
+"famous",
+"sage...",
+"Vajashravas."
+],
+"hot": [
+false,
+false,
+false,
+true
+]
+},
+{
+"t0": 67.51,
+"t1": 69.63000000000001,
+"words": [
+"The",
+"Upanishad",
+"also",
+"calls",
+"him"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 69.68,
+"t1": 71.26,
+"words": [
+"Gautama",
+"and",
+"Auddalaki",
+"Aruni."
+],
+"hot": [
+true,
+false,
+true,
+true
+]
+},
+{
+"t0": 71.31,
+"t1": 73.3,
+"words": [
+"He",
+"had",
+"a"
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 73.35,
+"t1": 75.01,
+"words": [
+"young",
+"son...",
+"Nachiketa."
+],
+"hot": [
+false,
+false,
+true
+]
+},
+{
+"t0": 75.86,
+"t1": 77.18,
+"words": [
+"One",
+"day,",
+"Vajashravas",
+"performed"
+],
+"hot": [
+false,
+false,
+true,
+false
+]
+},
+{
+"t0": 77.23,
+"t1": 79.63000000000001,
+"words": [
+"a",
+"great",
+"yagya.",
+"The",
+"rule"
+],
+"hot": [
+false,
+false,
+true,
+false,
+false
+]
+},
+{
+"t0": 79.68,
+"t1": 81.37,
+"words": [
+"of",
+"this",
+"sacrifice",
+"was..."
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 81.42,
+"t1": 83.76,
+"words": [
+"to",
+"give",
+"away",
+"everything",
+"you"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 83.81,
+"t1": 85.0,
+"words": [
+"own.",
+"All",
+"wealth,"
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 85.05,
+"t1": 86.83,
+"words": [
+"all",
+"property,",
+"everything."
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 87.69,
+"t1": 89.02,
+"words": [
+"The",
+"sacred",
+"fire",
+"blazed"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 89.07,
+"t1": 91.17,
+"words": [
+"in",
+"the",
+"hall.",
+"Vedic",
+"mantras"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 91.22,
+"t1": 93.26,
+"words": [
+"echoed",
+"all",
+"around.",
+"And",
+"one"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 93.31,
+"t1": 95.05,
+"words": [
+"by",
+"one,",
+"cows",
+"were",
+"being"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 95.1,
+"t1": 96.11,
+"words": [
+"given",
+"to",
+"the"
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 96.16,
+"t1": 97.09,
+"words": [
+"priests",
+"as",
+"offerings."
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 97.99,
+"t1": 99.32000000000001,
+"words": [
+"But",
+"Nachiketa",
+"looked",
+"closely..."
+],
+"hot": [
+false,
+true,
+false,
+false
+]
+},
+{
+"t0": 99.37,
+"t1": 102.65,
+"words": [
+"what",
+"kind",
+"of",
+"cows",
+"were"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 102.7,
+"t1": 104.96000000000001,
+"words": [
+"these?",
+"Old,",
+"tired",
+"cows."
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 105.01,
+"t1": 107.11,
+"words": [
+"They",
+"had",
+"drunk",
+"their",
+"last"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 107.16,
+"t1": 109.34,
+"words": [
+"water,",
+"eaten",
+"their",
+"last",
+"hay,"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 109.39,
+"t1": 110.73,
+"words": [
+"given",
+"all",
+"their",
+"milk..."
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 110.78,
+"t1": 112.94,
+"words": [
+"and",
+"could",
+"never",
+"bear"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 112.99,
+"t1": 114.02,
+"words": [
+"a",
+"calf",
+"again."
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 115.0,
+"t1": 117.14,
+"words": [
+"Nachiketa",
+"was",
+"young,",
+"but",
+"faith"
+],
+"hot": [
+true,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 117.19,
+"t1": 118.57000000000001,
+"words": [
+"awoke",
+"in",
+"his",
+"heart."
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 118.62,
+"t1": 121.79,
+"words": [
+"He",
+"thought...",
+"one",
+"who",
+"gives"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 121.84,
+"t1": 123.86,
+"words": [
+"such",
+"gifts",
+"goes",
+"to",
+"joyless"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 123.91,
+"t1": 126.33,
+"words": [
+"worlds.",
+"How",
+"can",
+"my",
+"father's"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 126.38,
+"t1": 128.11,
+"words": [
+"sacrifice",
+"succeed",
+"like",
+"this?"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 129.01,
+"t1": 130.23,
+"words": [
+"Then",
+"a",
+"thought",
+"came"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 130.28,
+"t1": 132.73,
+"words": [
+"to",
+"him...",
+"Father",
+"has",
+"vowed"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 132.78,
+"t1": 134.01,
+"words": [
+"to",
+"give",
+"away",
+"everything."
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 134.06,
+"t1": 136.23,
+"words": [
+"And",
+"the",
+"dearest",
+"thing",
+"he"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 136.28,
+"t1": 137.85999999999999,
+"words": [
+"has...",
+"is",
+"me,"
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 137.91,
+"t1": 138.87,
+"words": [
+"his",
+"own",
+"son."
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 139.78,
+"t1": 141.31,
+"words": [
+"Nachiketa",
+"went",
+"to",
+"his",
+"father,"
+],
+"hot": [
+true,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 141.36,
+"t1": 143.29999999999998,
+"words": [
+"and",
+"said",
+"very",
+"humbly...",
+"Father,"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 143.35,
+"t1": 145.64999999999998,
+"words": [
+"to",
+"whom",
+"will"
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 145.7,
+"t1": 146.64,
+"words": [
+"you",
+"give",
+"me?"
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 147.63,
+"t1": 148.86999999999998,
+"words": [
+"His",
+"father",
+"did",
+"not",
+"answer."
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 148.92,
+"t1": 150.22,
+"words": [
+"He",
+"was",
+"busy"
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 150.27,
+"t1": 152.36999999999998,
+"words": [
+"with",
+"the",
+"yagya.",
+"Nachiketa",
+"asked"
+],
+"hot": [
+false,
+false,
+true,
+true,
+false
+]
+},
+{
+"t0": 152.42,
+"t1": 154.95,
+"words": [
+"again...",
+"Father,",
+"to",
+"whom",
+"will"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 155.0,
+"t1": 157.01999999999998,
+"words": [
+"you",
+"give",
+"me?",
+"And",
+"then..."
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 157.07,
+"t1": 158.3,
+"words": [
+"a",
+"third",
+"time."
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 159.17,
+"t1": 160.69,
+"words": [
+"Then",
+"his",
+"father",
+"burst",
+"out"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 160.74,
+"t1": 162.89,
+"words": [
+"in",
+"anger...",
+"To",
+"Death!"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 162.94,
+"t1": 164.37,
+"words": [
+"I",
+"give",
+"you",
+"to",
+"Death!"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 165.38,
+"t1": 166.86999999999998,
+"words": [
+"Silence",
+"fell",
+"over",
+"the",
+"whole"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 166.92,
+"t1": 169.17,
+"words": [
+"hall.",
+"There",
+"was",
+"no",
+"sound"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 169.22,
+"t1": 170.29,
+"words": [
+"but",
+"the",
+"crackle"
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 170.34,
+"t1": 172.69,
+"words": [
+"of",
+"the",
+"fire.",
+"Those",
+"words,"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 172.74,
+"t1": 174.69,
+"words": [
+"spoken",
+"in",
+"anger...",
+"had",
+"now"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 174.74,
+"t1": 175.66,
+"words": [
+"become",
+"a",
+"vow."
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 176.57,
+"t1": 178.58999999999997,
+"words": [
+"But",
+"Nachiketa",
+"was",
+"not",
+"afraid."
+],
+"hot": [
+false,
+true,
+false,
+false,
+false
+]
+},
+{
+"t0": 178.64,
+"t1": 180.47,
+"words": [
+"He",
+"thought",
+"to",
+"himself..."
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 180.52,
+"t1": 181.92,
+"words": [
+"I",
+"go",
+"ahead",
+"of",
+"many,"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 181.97,
+"t1": 183.66,
+"words": [
+"and",
+"I",
+"walk",
+"among",
+"many."
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 183.71,
+"t1": 185.79999999999998,
+"words": [
+"What",
+"work",
+"could",
+"the",
+"god"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 185.85,
+"t1": 187.59,
+"words": [
+"of",
+"death",
+"have",
+"with",
+"me?"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 188.53,
+"t1": 189.32,
+"words": [
+"Then",
+"he",
+"said"
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 189.37,
+"t1": 191.98999999999998,
+"words": [
+"to",
+"his",
+"father...",
+"See",
+"how"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 192.04,
+"t1": 193.29,
+"words": [
+"our",
+"ancestors",
+"went,"
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 193.34,
+"t1": 194.70999999999998,
+"words": [
+"and",
+"the",
+"people",
+"of",
+"today"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 194.76,
+"t1": 196.83999999999997,
+"words": [
+"will",
+"go",
+"the",
+"same",
+"way."
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 196.89,
+"t1": 198.64999999999998,
+"words": [
+"A",
+"mortal",
+"ripens",
+"like",
+"grain,"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 198.7,
+"t1": 200.60999999999999,
+"words": [
+"and",
+"falls...",
+"and",
+"like",
+"grain,"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 200.66,
+"t1": 202.12,
+"words": [
+"he",
+"springs",
+"up",
+"again."
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 203.0,
+"t1": 204.32,
+"words": [
+"And",
+"to",
+"make",
+"his",
+"father's"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 204.37,
+"t1": 205.91,
+"words": [
+"word",
+"come",
+"true...",
+"Nachiketa",
+"set"
+],
+"hot": [
+false,
+false,
+false,
+true,
+false
+]
+},
+{
+"t0": 205.96,
+"t1": 207.14999999999998,
+"words": [
+"out,",
+"toward",
+"the"
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 207.2,
+"t1": 208.02,
+"words": [
+"realm",
+"of",
+"Yama."
+],
+"hot": [
+false,
+false,
+true
+]
+},
+{
+"t0": 208.57,
+"t1": 210.07,
+"words": [
+"Where",
+"living",
+"men",
+"never",
+"go,"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 210.12,
+"t1": 211.98999999999998,
+"words": [
+"a",
+"boy",
+"was",
+"walking",
+"alone."
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 212.04,
+"t1": 213.89999999999998,
+"words": [
+"There",
+"was",
+"no",
+"weapon"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 213.95,
+"t1": 215.67,
+"words": [
+"in",
+"his",
+"hand,",
+"and",
+"no"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 215.72,
+"t1": 217.56,
+"words": [
+"fear",
+"in",
+"his",
+"heart."
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 217.61,
+"t1": 218.79999999999998,
+"words": [
+"All",
+"he",
+"carried",
+"was"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 218.85,
+"t1": 220.24,
+"words": [
+"truth",
+"and",
+"faith."
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 221.16,
+"t1": 222.57999999999998,
+"words": [
+"Nachiketa",
+"reached",
+"the",
+"gates"
+],
+"hot": [
+true,
+false,
+false,
+false
+]
+},
+{
+"t0": 222.63,
+"t1": 225.07,
+"words": [
+"of",
+"Yamaraj's",
+"palace.",
+"A",
+"huge"
+],
+"hot": [
+false,
+true,
+false,
+false,
+false
+]
+},
+{
+"t0": 225.12,
+"t1": 227.66,
+"words": [
+"door,",
+"towering",
+"walls...",
+"but",
+"inside,"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 227.71,
+"t1": 230.48,
+"words": [
+"there",
+"was",
+"silence.",
+"Yamaraj",
+"was"
+],
+"hot": [
+false,
+false,
+false,
+true,
+false
+]
+},
+{
+"t0": 230.53,
+"t1": 231.63,
+"words": [
+"not",
+"at",
+"home."
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 232.32,
+"t1": 234.01999999999998,
+"words": [
+"The",
+"boy",
+"sat",
+"down",
+"right"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 234.07,
+"t1": 236.86999999999998,
+"words": [
+"at",
+"the",
+"door.",
+"One",
+"night"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 236.92,
+"t1": 238.89999999999998,
+"words": [
+"passed...",
+"a",
+"second",
+"night",
+"passed..."
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 238.95,
+"t1": 241.06,
+"words": [
+"the",
+"third",
+"night",
+"passed",
+"too."
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 241.11,
+"t1": 242.95,
+"words": [
+"Without",
+"eating",
+"anything,",
+"he",
+"sat"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 243.0,
+"t1": 243.88,
+"words": [
+"calmly,",
+"and",
+"waited."
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 244.66,
+"t1": 247.23,
+"words": [
+"Then",
+"Yamaraj",
+"returned.",
+"He",
+"was"
+],
+"hot": [
+false,
+true,
+false,
+false,
+false
+]
+},
+{
+"t0": 247.28,
+"t1": 250.14,
+"words": [
+"told...",
+"O",
+"Yama,",
+"a",
+"Brahmin"
+],
+"hot": [
+false,
+false,
+true,
+false,
+true
+]
+},
+{
+"t0": 250.19,
+"t1": 251.89999999999998,
+"words": [
+"guest",
+"enters",
+"a",
+"house",
+"like"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 251.95,
+"t1": 254.14999999999998,
+"words": [
+"fire.",
+"In",
+"a",
+"house",
+"where"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 254.2,
+"t1": 256.36,
+"words": [
+"a",
+"Brahmin",
+"guest",
+"stays",
+"hungry,"
+],
+"hot": [
+false,
+true,
+false,
+false,
+false
+]
+},
+{
+"t0": 256.41,
+"t1": 258.36,
+"words": [
+"its",
+"hopes",
+"and",
+"its",
+"merit"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 258.41,
+"t1": 259.46,
+"words": [
+"are",
+"all",
+"destroyed."
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 260.44,
+"t1": 261.96999999999997,
+"words": [
+"Yamaraj",
+"bowed",
+"to",
+"the",
+"boy"
+],
+"hot": [
+true,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 262.02,
+"t1": 264.03999999999996,
+"words": [
+"and",
+"said...",
+"O",
+"Brahmin,"
+],
+"hot": [
+false,
+false,
+false,
+true
+]
+},
+{
+"t0": 264.09,
+"t1": 266.21,
+"words": [
+"you",
+"are",
+"my",
+"honoured",
+"guest."
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 266.26,
+"t1": 268.19,
+"words": [
+"You",
+"spent",
+"three",
+"nights"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 268.24,
+"t1": 269.77,
+"words": [
+"in",
+"my",
+"house",
+"without",
+"food."
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 269.82,
+"t1": 272.58,
+"words": [
+"So...",
+"ask",
+"me",
+"for",
+"three"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 272.63,
+"t1": 274.08,
+"words": [
+"boons.",
+"One",
+"boon"
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 274.13,
+"t1": 275.41,
+"words": [
+"for",
+"each",
+"night."
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 276.39,
+"t1": 277.71999999999997,
+"words": [
+"Nachiketa",
+"asked",
+"for",
+"his",
+"first"
+],
+"hot": [
+true,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 277.77,
+"t1": 280.19,
+"words": [
+"boon...",
+"O",
+"Death,",
+"may",
+"my"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 280.24,
+"t1": 282.14,
+"words": [
+"father's",
+"mind",
+"be",
+"at",
+"peace."
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 282.19,
+"t1": 284.12,
+"words": [
+"May",
+"his",
+"anger",
+"fade",
+"away."
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 284.17,
+"t1": 285.56,
+"words": [
+"And",
+"when",
+"I",
+"return,"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 285.61,
+"t1": 287.11,
+"words": [
+"may",
+"he",
+"know",
+"me..."
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 287.16,
+"t1": 288.54,
+"words": [
+"and",
+"welcome",
+"me",
+"with",
+"love."
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 289.64,
+"t1": 291.78999999999996,
+"words": [
+"Just",
+"think...",
+"a",
+"boy",
+"standing"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 291.84,
+"t1": 293.61,
+"words": [
+"before",
+"Death",
+"asked",
+"not"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 293.66,
+"t1": 295.22999999999996,
+"words": [
+"for",
+"himself,",
+"but"
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 295.28,
+"t1": 296.55,
+"words": [
+"for",
+"his",
+"father's",
+"peace."
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 296.6,
+"t1": 298.56,
+"words": [
+"The",
+"same",
+"father",
+"who,"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 298.61,
+"t1": 300.21,
+"words": [
+"in",
+"anger,",
+"had",
+"handed",
+"him"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 300.26,
+"t1": 301.25,
+"words": [
+"over",
+"to",
+"Death."
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 302.16,
+"t1": 304.37,
+"words": [
+"Yamaraj",
+"smiled.",
+"So",
+"be",
+"it!"
+],
+"hot": [
+true,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 304.42,
+"t1": 306.68,
+"words": [
+"Your",
+"father,",
+"Auddalaki",
+"Aruni,"
+],
+"hot": [
+false,
+false,
+true,
+true
+]
+},
+{
+"t0": 306.73,
+"t1": 308.27,
+"words": [
+"will",
+"know",
+"you.",
+"Seeing"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 308.32,
+"t1": 309.82,
+"words": [
+"his",
+"son",
+"freed"
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 309.87,
+"t1": 311.47999999999996,
+"words": [
+"from",
+"the",
+"jaws",
+"of",
+"death,"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 311.53,
+"t1": 313.09,
+"words": [
+"he",
+"will",
+"let",
+"go"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 313.14,
+"t1": 315.19,
+"words": [
+"of",
+"his",
+"anger...",
+"and",
+"sleep"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 315.24,
+"t1": 316.23,
+"words": [
+"peacefully",
+"at",
+"night."
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 317.31,
+"t1": 318.19,
+"words": [
+"Then",
+"Nachiketa",
+"asked"
+],
+"hot": [
+false,
+true,
+false
+]
+},
+{
+"t0": 318.24,
+"t1": 319.96999999999997,
+"words": [
+"for",
+"his",
+"second",
+"boon..."
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 320.02,
+"t1": 322.17,
+"words": [
+"O",
+"Death,",
+"in",
+"heaven",
+"there"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 322.22,
+"t1": 324.25,
+"words": [
+"is",
+"no",
+"fear.",
+"There",
+"is"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 324.3,
+"t1": 325.8,
+"words": [
+"no",
+"old",
+"age",
+"there,"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 325.85,
+"t1": 328.09,
+"words": [
+"and",
+"you",
+"are",
+"not",
+"there."
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 328.14,
+"t1": 330.0,
+"words": [
+"Beyond",
+"both",
+"hunger",
+"and",
+"thirst,"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 330.05,
+"t1": 331.57,
+"words": [
+"people",
+"live",
+"there",
+"in",
+"joy,"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 331.62,
+"t1": 332.55,
+"words": [
+"far",
+"from",
+"sorrow."
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 333.14,
+"t1": 334.87,
+"words": [
+"You",
+"know",
+"the",
+"sacred",
+"fire"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 334.92,
+"t1": 336.87,
+"words": [
+"that",
+"leads",
+"to",
+"that",
+"heaven."
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 336.92,
+"t1": 338.88,
+"words": [
+"I",
+"ask",
+"with",
+"faith..."
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 338.93,
+"t1": 340.82,
+"words": [
+"give",
+"me",
+"that",
+"knowledge."
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 341.77,
+"t1": 343.46999999999997,
+"words": [
+"Yamaraj",
+"taught",
+"him",
+"that",
+"sacred"
+],
+"hot": [
+true,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 343.52,
+"t1": 345.46,
+"words": [
+"fire...",
+"the",
+"beginning",
+"of",
+"all"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 345.51,
+"t1": 347.75,
+"words": [
+"the",
+"worlds.",
+"Which",
+"bricks",
+"are"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 347.8,
+"t1": 349.45,
+"words": [
+"used,",
+"how",
+"many",
+"bricks,"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 349.5,
+"t1": 351.43,
+"words": [
+"and",
+"how",
+"the",
+"altar",
+"is"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 351.48,
+"t1": 353.02,
+"words": [
+"built.",
+"And",
+"Nachiketa"
+],
+"hot": [
+false,
+false,
+true
+]
+},
+{
+"t0": 353.07,
+"t1": 354.17,
+"words": [
+"repeated",
+"everything,"
+],
+"hot": [
+false,
+false
+]
+},
+{
+"t0": 354.22,
+"t1": 355.97,
+"words": [
+"exactly",
+"as",
+"he",
+"was",
+"told."
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 356.59,
+"t1": 357.82,
+"words": [
+"Yamaraj",
+"was",
+"so",
+"pleased"
+],
+"hot": [
+true,
+false,
+false,
+false
+]
+},
+{
+"t0": 357.87,
+"t1": 359.28999999999996,
+"words": [
+"that",
+"he",
+"gave",
+"him"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 359.34,
+"t1": 361.43,
+"words": [
+"an",
+"extra",
+"gift...",
+"From",
+"today"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 361.48,
+"t1": 363.25,
+"words": [
+"this",
+"fire",
+"shall",
+"be",
+"known"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 363.3,
+"t1": 365.37,
+"words": [
+"by",
+"your",
+"name...",
+"the",
+"Nachiketa"
+],
+"hot": [
+false,
+false,
+false,
+false,
+true
+]
+},
+{
+"t0": 365.42,
+"t1": 367.39,
+"words": [
+"fire!",
+"And",
+"with",
+"it,"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 367.44,
+"t1": 369.0,
+"words": [
+"he",
+"gave",
+"a",
+"divine",
+"chain"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 369.05,
+"t1": 370.01,
+"words": [
+"of",
+"many",
+"colours."
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 371.09,
+"t1": 373.36,
+"words": [
+"Now",
+"came",
+"the",
+"third",
+"boon."
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 373.41,
+"t1": 374.84,
+"words": [
+"And",
+"Nachiketa",
+"asked",
+"the",
+"question"
+],
+"hot": [
+false,
+true,
+false,
+false,
+false
+]
+},
+{
+"t0": 374.89,
+"t1": 376.71,
+"words": [
+"that",
+"rises,",
+"sooner",
+"or",
+"later,"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 376.76,
+"t1": 377.94,
+"words": [
+"in",
+"every",
+"human",
+"heart."
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 378.76,
+"t1": 379.99,
+"words": [
+"When",
+"a",
+"man",
+"dies..."
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 380.04,
+"t1": 382.53999999999996,
+"words": [
+"some",
+"say",
+"he",
+"still",
+"exists."
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 382.59,
+"t1": 385.03,
+"words": [
+"Some",
+"say",
+"he",
+"does",
+"not."
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 385.08,
+"t1": 387.86,
+"words": [
+"O",
+"Yama,",
+"teach",
+"me",
+"this"
+],
+"hot": [
+false,
+true,
+false,
+false,
+false
+]
+},
+{
+"t0": 387.91,
+"t1": 389.39,
+"words": [
+"truth.",
+"This",
+"is"
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 389.44,
+"t1": 390.52,
+"words": [
+"my",
+"third",
+"boon."
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 391.41,
+"t1": 393.61,
+"words": [
+"Yamaraj",
+"grew",
+"serious.",
+"He",
+"said..."
+],
+"hot": [
+true,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 393.66,
+"t1": 395.87,
+"words": [
+"Even",
+"the",
+"gods",
+"once",
+"doubted"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 395.92,
+"t1": 397.56,
+"words": [
+"this",
+"matter.",
+"It",
+"is",
+"very"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 397.61,
+"t1": 400.5,
+"words": [
+"subtle,",
+"not",
+"easy",
+"to",
+"understand."
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 400.55,
+"t1": 402.9,
+"words": [
+"O",
+"Nachiketa,",
+"choose",
+"another",
+"boon..."
+],
+"hot": [
+false,
+true,
+false,
+false,
+false
+]
+},
+{
+"t0": 402.95,
+"t1": 405.3,
+"words": [
+"do",
+"not",
+"hold",
+"me"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 405.35,
+"t1": 406.36,
+"words": [
+"to",
+"this",
+"one."
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 407.14,
+"t1": 408.13,
+"words": [
+"But",
+"Nachiketa",
+"stood",
+"firm."
+],
+"hot": [
+false,
+true,
+false,
+false
+]
+},
+{
+"t0": 408.18,
+"t1": 410.15999999999997,
+"words": [
+"He",
+"said...",
+"If",
+"even"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 410.21,
+"t1": 411.46,
+"words": [
+"the",
+"gods",
+"were",
+"in",
+"doubt,"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 411.51,
+"t1": 413.14,
+"words": [
+"and",
+"you",
+"yourself",
+"say",
+"it"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 413.19,
+"t1": 414.18,
+"words": [
+"is",
+"hard",
+"to",
+"know..."
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 414.23,
+"t1": 416.01,
+"words": [
+"where",
+"else",
+"will",
+"I",
+"find"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 416.06,
+"t1": 417.05,
+"words": [
+"a",
+"teacher",
+"like",
+"you?"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 417.1,
+"t1": 419.12,
+"words": [
+"No",
+"other",
+"boon",
+"is",
+"equal"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 419.17,
+"t1": 419.95,
+"words": [
+"to",
+"this",
+"one."
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 420.96,
+"t1": 422.19,
+"words": [
+"Then",
+"Yamaraj",
+"put",
+"him"
+],
+"hot": [
+false,
+true,
+false,
+false
+]
+},
+{
+"t0": 422.24,
+"t1": 424.84999999999997,
+"words": [
+"to",
+"the",
+"test.",
+"He",
+"said..."
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 424.9,
+"t1": 426.68,
+"words": [
+"Ask",
+"for",
+"sons",
+"and",
+"grandsons"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 426.73,
+"t1": 428.86,
+"words": [
+"who",
+"will",
+"live",
+"a",
+"hundred"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 428.91,
+"t1": 430.78,
+"words": [
+"years.",
+"Great",
+"herds",
+"of",
+"cattle,"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 430.83,
+"t1": 431.74,
+"words": [
+"elephants,",
+"gold,",
+"horses..."
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 431.79,
+"t1": 433.06,
+"words": [
+"take",
+"them",
+"all."
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 433.66,
+"t1": 434.71999999999997,
+"words": [
+"Take",
+"a",
+"vast",
+"kingdom"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 434.77,
+"t1": 436.76,
+"words": [
+"on",
+"the",
+"earth.",
+"And",
+"live"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 436.81,
+"t1": 438.15,
+"words": [
+"yourself",
+"for",
+"as",
+"many",
+"years"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 438.2,
+"t1": 439.76,
+"words": [
+"as",
+"you",
+"wish.",
+"Ask"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 439.81,
+"t1": 441.28,
+"words": [
+"for",
+"wealth,",
+"ask",
+"for",
+"long"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 441.33,
+"t1": 442.46999999999997,
+"words": [
+"life...",
+"ask",
+"for"
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 442.52,
+"t1": 443.35,
+"words": [
+"whatever",
+"you",
+"desire."
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 443.98,
+"t1": 445.74,
+"words": [
+"Look...",
+"these",
+"fair",
+"maidens"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 445.79,
+"t1": 447.61,
+"words": [
+"on",
+"chariots,",
+"with",
+"the",
+"music"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 447.66,
+"t1": 450.14,
+"words": [
+"of",
+"instruments.",
+"Mortals",
+"can",
+"never"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 450.19,
+"t1": 451.46999999999997,
+"words": [
+"win",
+"such",
+"as",
+"these."
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 451.52,
+"t1": 453.67,
+"words": [
+"They",
+"will",
+"all",
+"serve",
+"you."
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 453.72,
+"t1": 456.75,
+"words": [
+"But",
+"O",
+"Nachiketa...",
+"do",
+"not"
+],
+"hot": [
+false,
+false,
+true,
+false,
+false
+]
+},
+{
+"t0": 456.8,
+"t1": 457.91,
+"words": [
+"ask",
+"about",
+"death."
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 458.84,
+"t1": 460.37,
+"words": [
+"Nachiketa",
+"said",
+"calmly...",
+"O",
+"Yama,"
+],
+"hot": [
+true,
+false,
+false,
+false,
+true
+]
+},
+{
+"t0": 460.42,
+"t1": 463.21,
+"words": [
+"all",
+"these",
+"things",
+"last",
+"only"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 463.26,
+"t1": 465.53,
+"words": [
+"until",
+"tomorrow.",
+"They",
+"wear",
+"out"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 465.58,
+"t1": 466.49,
+"words": [
+"all",
+"the",
+"strength"
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 466.54,
+"t1": 468.76,
+"words": [
+"of",
+"the",
+"senses.",
+"And",
+"even"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 468.81,
+"t1": 470.99,
+"words": [
+"a",
+"whole",
+"life",
+"is",
+"short."
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 471.04,
+"t1": 472.42,
+"words": [
+"Your",
+"horses,",
+"your",
+"dance"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 472.47,
+"t1": 474.43,
+"words": [
+"and",
+"song...",
+"keep",
+"them",
+"yourself."
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 475.01,
+"t1": 476.31,
+"words": [
+"No",
+"one",
+"is",
+"ever",
+"satisfied"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 476.36,
+"t1": 477.86,
+"words": [
+"by",
+"wealth.",
+"As",
+"long"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 477.91,
+"t1": 479.47999999999996,
+"words": [
+"as",
+"you",
+"rule,",
+"we",
+"shall"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 479.53,
+"t1": 481.3,
+"words": [
+"live",
+"anyway.",
+"The",
+"only",
+"boon"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 481.35,
+"t1": 482.84999999999997,
+"words": [
+"I",
+"want",
+"is",
+"that"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 482.9,
+"t1": 483.63,
+"words": [
+"one...",
+"that",
+"secret."
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 484.15,
+"t1": 485.71999999999997,
+"words": [
+"One",
+"who",
+"has",
+"come",
+"near"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 485.77,
+"t1": 487.59,
+"words": [
+"the",
+"immortal",
+"gods,",
+"and",
+"knows"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 487.64,
+"t1": 489.22999999999996,
+"words": [
+"how",
+"fleeting",
+"the",
+"joys"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 489.28,
+"t1": 491.15,
+"words": [
+"of",
+"beauty",
+"and",
+"pleasure",
+"are..."
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 491.2,
+"t1": 493.74,
+"words": [
+"what",
+"joy",
+"would",
+"that",
+"mortal"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 493.79,
+"t1": 495.31,
+"words": [
+"find,",
+"even",
+"in",
+"a"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 495.36,
+"t1": 496.33,
+"words": [
+"very",
+"long",
+"life?"
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 497.26,
+"t1": 499.01,
+"words": [
+"Joy",
+"spread",
+"across",
+"Yamaraj's",
+"face."
+],
+"hot": [
+false,
+false,
+false,
+true,
+false
+]
+},
+{
+"t0": 499.06,
+"t1": 501.40999999999997,
+"words": [
+"A",
+"student",
+"who",
+"did",
+"not"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 501.46,
+"t1": 503.08,
+"words": [
+"waver",
+"even",
+"before",
+"gold,"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 503.13,
+"t1": 505.06,
+"words": [
+"kingdoms",
+"and",
+"long",
+"life..."
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 505.11,
+"t1": 507.09999999999997,
+"words": [
+"was",
+"rare",
+"to",
+"find."
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 507.15,
+"t1": 508.18,
+"words": [
+"The",
+"boy",
+"had"
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 508.23,
+"t1": 509.31,
+"words": [
+"passed",
+"the",
+"test."
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 510.14,
+"t1": 512.24,
+"words": [
+"Yamaraj",
+"said...",
+"Two",
+"paths",
+"come"
+],
+"hot": [
+true,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 512.29,
+"t1": 514.08,
+"words": [
+"before",
+"us",
+"in",
+"life."
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 514.13,
+"t1": 516.3000000000001,
+"words": [
+"One",
+"is",
+"Shreya...",
+"what",
+"is"
+],
+"hot": [
+false,
+false,
+true,
+false,
+false
+]
+},
+{
+"t0": 516.35,
+"t1": 518.7,
+"words": [
+"truly",
+"good.",
+"The",
+"other",
+"is"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 518.75,
+"t1": 521.38,
+"words": [
+"Preya...",
+"what",
+"only",
+"feels",
+"pleasant."
+],
+"hot": [
+true,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 521.94,
+"t1": 523.86,
+"words": [
+"Both",
+"pull",
+"a",
+"person",
+"toward"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 523.91,
+"t1": 526.73,
+"words": [
+"them.",
+"Whoever",
+"chooses",
+"the",
+"good,"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 526.78,
+"t1": 529.4100000000001,
+"words": [
+"fares",
+"well.",
+"And",
+"whoever",
+"chooses"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 529.46,
+"t1": 531.85,
+"words": [
+"the",
+"pleasant,",
+"misses",
+"the",
+"goal."
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 532.43,
+"t1": 534.11,
+"words": [
+"The",
+"wise",
+"person",
+"weighs",
+"them"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 534.16,
+"t1": 536.35,
+"words": [
+"both,",
+"and",
+"chooses",
+"the",
+"good."
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 536.4,
+"t1": 538.2900000000001,
+"words": [
+"The",
+"foolish,",
+"greedy",
+"for",
+"comfort,"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 538.34,
+"t1": 541.2900000000001,
+"words": [
+"choose",
+"the",
+"pleasant.",
+"O",
+"Nachiketa..."
+],
+"hot": [
+false,
+false,
+false,
+false,
+true
+]
+},
+{
+"t0": 541.34,
+"t1": 542.73,
+"words": [
+"you",
+"rejected",
+"pleasure,",
+"and"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 542.78,
+"t1": 543.74,
+"words": [
+"chose",
+"the",
+"good."
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 544.27,
+"t1": 545.2900000000001,
+"words": [
+"Those",
+"who",
+"live"
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 545.34,
+"t1": 547.25,
+"words": [
+"in",
+"the",
+"darkness",
+"of",
+"ignorance,"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 547.3,
+"t1": 549.1500000000001,
+"words": [
+"yet",
+"think",
+"themselves",
+"wise..."
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 549.2,
+"t1": 551.08,
+"words": [
+"keep",
+"wandering",
+"in",
+"circles,"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 551.13,
+"t1": 553.1600000000001,
+"words": [
+"like",
+"the",
+"blind",
+"being",
+"led"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 553.21,
+"t1": 554.28,
+"words": [
+"by",
+"the",
+"blind."
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 555.09,
+"t1": 557.72,
+"words": [
+"Then",
+"Yamaraj",
+"revealed",
+"the",
+"secret"
+],
+"hot": [
+false,
+true,
+false,
+false,
+false
+]
+},
+{
+"t0": 557.77,
+"t1": 559.11,
+"words": [
+"that",
+"even",
+"the"
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 559.16,
+"t1": 561.28,
+"words": [
+"gods",
+"had",
+"doubted."
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 561.84,
+"t1": 563.9100000000001,
+"words": [
+"This",
+"Self...",
+"is",
+"never",
+"born,"
+],
+"hot": [
+false,
+true,
+false,
+false,
+false
+]
+},
+{
+"t0": 563.96,
+"t1": 566.2,
+"words": [
+"and",
+"never",
+"dies.",
+"It",
+"did"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 566.25,
+"t1": 568.09,
+"words": [
+"not",
+"come",
+"from",
+"anything,"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 568.14,
+"t1": 570.37,
+"words": [
+"and",
+"nothing",
+"came",
+"from",
+"it."
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 570.42,
+"t1": 573.01,
+"words": [
+"It",
+"is",
+"unborn,",
+"eternal,",
+"everlasting,"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 573.06,
+"t1": 575.82,
+"words": [
+"ancient.",
+"Even",
+"when",
+"the",
+"body"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 575.87,
+"t1": 576.84,
+"words": [
+"is",
+"slain...",
+"it"
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 576.89,
+"t1": 578.23,
+"words": [
+"does",
+"not",
+"die."
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 578.94,
+"t1": 580.26,
+"words": [
+"If",
+"the",
+"slayer",
+"thinks,"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 580.31,
+"t1": 581.3000000000001,
+"words": [
+"I",
+"have",
+"slain,"
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 581.35,
+"t1": 583.5,
+"words": [
+"and",
+"the",
+"slain",
+"thinks,"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 583.55,
+"t1": 584.88,
+"words": [
+"I",
+"am",
+"slain...",
+"neither"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 584.93,
+"t1": 587.57,
+"words": [
+"of",
+"them",
+"knows",
+"the",
+"truth."
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 587.62,
+"t1": 589.3000000000001,
+"words": [
+"This",
+"Self",
+"does",
+"not",
+"slay,"
+],
+"hot": [
+false,
+true,
+false,
+false,
+false
+]
+},
+{
+"t0": 589.35,
+"t1": 591.04,
+"words": [
+"and",
+"is",
+"not",
+"slain."
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 591.76,
+"t1": 592.72,
+"words": [
+"It",
+"is",
+"smaller",
+"than"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 592.77,
+"t1": 594.11,
+"words": [
+"the",
+"smallest,",
+"and",
+"greater",
+"than"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 594.16,
+"t1": 595.98,
+"words": [
+"the",
+"greatest.",
+"And",
+"it",
+"lies"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 596.03,
+"t1": 597.3100000000001,
+"words": [
+"hidden",
+"in",
+"the",
+"cave"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 597.36,
+"t1": 598.33,
+"words": [
+"of",
+"the",
+"heart",
+"of"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 598.38,
+"t1": 599.13,
+"words": [
+"every",
+"living",
+"being."
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 599.8,
+"t1": 601.34,
+"words": [
+"This",
+"Self",
+"is",
+"not",
+"gained"
+],
+"hot": [
+false,
+true,
+false,
+false,
+false
+]
+},
+{
+"t0": 601.39,
+"t1": 603.21,
+"words": [
+"by",
+"sermons,",
+"nor",
+"by",
+"sharp"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 603.26,
+"t1": 605.69,
+"words": [
+"intellect,",
+"nor",
+"by",
+"much",
+"hearing."
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 605.74,
+"t1": 608.0,
+"words": [
+"To",
+"the",
+"one",
+"it",
+"chooses..."
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 608.05,
+"t1": 609.58,
+"words": [
+"to",
+"that",
+"one",
+"alone",
+"it"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 609.63,
+"t1": 610.89,
+"words": [
+"reveals",
+"its",
+"true",
+"form."
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 611.69,
+"t1": 614.7800000000001,
+"words": [
+"Did",
+"you",
+"know?",
+"This",
+"same"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 614.83,
+"t1": 617.07,
+"words": [
+"truth,",
+"in",
+"almost",
+"the",
+"same"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 617.12,
+"t1": 619.76,
+"words": [
+"words,",
+"Lord",
+"Krishna",
+"tells",
+"Arjuna"
+],
+"hot": [
+false,
+false,
+true,
+false,
+true
+]
+},
+{
+"t0": 619.81,
+"t1": 621.4000000000001,
+"words": [
+"in",
+"the",
+"Bhagavad",
+"Gita..."
+],
+"hot": [
+false,
+false,
+true,
+true
+]
+},
+{
+"t0": 621.45,
+"t1": 624.4000000000001,
+"words": [
+"the",
+"Self",
+"is",
+"never",
+"born,"
+],
+"hot": [
+false,
+true,
+false,
+false,
+false
+]
+},
+{
+"t0": 624.45,
+"t1": 626.46,
+"words": [
+"and",
+"it",
+"never",
+"dies."
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 627.21,
+"t1": 628.5200000000001,
+"words": [
+"Then",
+"Yamaraj",
+"gave",
+"a",
+"beautiful"
+],
+"hot": [
+false,
+true,
+false,
+false,
+false
+]
+},
+{
+"t0": 628.57,
+"t1": 630.5500000000001,
+"words": [
+"example...",
+"Think",
+"of",
+"this",
+"body"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 630.6,
+"t1": 631.9200000000001,
+"words": [
+"as",
+"a",
+"chariot.",
+"The",
+"Self"
+],
+"hot": [
+false,
+false,
+false,
+false,
+true
+]
+},
+{
+"t0": 631.97,
+"t1": 633.7800000000001,
+"words": [
+"is",
+"the",
+"master",
+"seated"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 633.83,
+"t1": 635.7700000000001,
+"words": [
+"in",
+"it.",
+"The",
+"intellect",
+"is"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 635.82,
+"t1": 637.57,
+"words": [
+"the",
+"charioteer,",
+"and",
+"the",
+"mind"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 637.62,
+"t1": 638.74,
+"words": [
+"is",
+"the",
+"reins."
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 639.43,
+"t1": 641.19,
+"words": [
+"The",
+"senses",
+"are",
+"the",
+"horses..."
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 641.24,
+"t1": 641.99,
+"words": [
+"and",
+"the",
+"objects"
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 642.04,
+"t1": 643.36,
+"words": [
+"of",
+"the",
+"world",
+"are"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 643.41,
+"t1": 644.3900000000001,
+"words": [
+"the",
+"roads",
+"on"
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 644.44,
+"t1": 645.24,
+"words": [
+"which",
+"they",
+"run."
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 645.91,
+"t1": 647.83,
+"words": [
+"One",
+"whose",
+"intellect",
+"is",
+"weak"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 647.88,
+"t1": 649.7,
+"words": [
+"and",
+"mind",
+"is",
+"uncontrolled,"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 649.75,
+"t1": 651.4300000000001,
+"words": [
+"his",
+"senses",
+"run",
+"like",
+"wild"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 651.48,
+"t1": 653.96,
+"words": [
+"horses.",
+"But",
+"one",
+"whose",
+"intellect"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 654.01,
+"t1": 656.38,
+"words": [
+"is",
+"awake",
+"and",
+"mind",
+"is"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 656.43,
+"t1": 658.12,
+"words": [
+"controlled...",
+"his",
+"horses",
+"run",
+"steady,"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 658.17,
+"t1": 660.4200000000001,
+"words": [
+"and",
+"he",
+"reaches",
+"the",
+"end"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 660.47,
+"t1": 661.51,
+"words": [
+"of",
+"the",
+"journey."
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 662.21,
+"t1": 663.34,
+"words": [
+"Beyond",
+"the",
+"senses",
+"are"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 663.39,
+"t1": 665.23,
+"words": [
+"their",
+"objects,",
+"beyond",
+"the",
+"objects"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 665.28,
+"t1": 666.83,
+"words": [
+"is",
+"the",
+"mind,",
+"beyond"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 666.88,
+"t1": 668.6600000000001,
+"words": [
+"the",
+"mind",
+"is",
+"the",
+"intellect,"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 668.71,
+"t1": 670.2900000000001,
+"words": [
+"and",
+"beyond",
+"the",
+"intellect",
+"is"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 670.34,
+"t1": 672.2800000000001,
+"words": [
+"the",
+"great",
+"Self.",
+"And",
+"beyond"
+],
+"hot": [
+false,
+false,
+true,
+false,
+false
+]
+},
+{
+"t0": 672.33,
+"t1": 674.2,
+"words": [
+"the",
+"supreme",
+"Purusha...",
+"there",
+"is"
+],
+"hot": [
+false,
+false,
+true,
+false,
+false
+]
+},
+{
+"t0": 674.25,
+"t1": 675.7,
+"words": [
+"nothing.",
+"That",
+"is"
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 675.75,
+"t1": 676.54,
+"words": [
+"the",
+"final",
+"goal."
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 677.32,
+"t1": 679.2900000000001,
+"words": [
+"And",
+"then",
+"Yamaraj",
+"spoke"
+],
+"hot": [
+false,
+false,
+true,
+false
+]
+},
+{
+"t0": 679.34,
+"t1": 681.2700000000001,
+"words": [
+"the",
+"immortal",
+"words..."
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 681.32,
+"t1": 682.3100000000001,
+"words": [
+"Uttishthata,",
+"jagrata,"
+],
+"hot": [
+true,
+true
+]
+},
+{
+"t0": 682.36,
+"t1": 686.07,
+"words": [
+"prapya",
+"varan",
+"nibodhata.",
+"Arise,",
+"awake,"
+],
+"hot": [
+true,
+true,
+true,
+false,
+false
+]
+},
+{
+"t0": 686.12,
+"t1": 688.57,
+"words": [
+"and",
+"go",
+"to",
+"the",
+"great"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 688.62,
+"t1": 689.84,
+"words": [
+"teachers",
+"and",
+"learn."
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 690.46,
+"t1": 692.0500000000001,
+"words": [
+"The",
+"wise",
+"say",
+"this",
+"path"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 692.1,
+"t1": 692.83,
+"words": [
+"is",
+"as",
+"sharp"
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 692.88,
+"t1": 693.61,
+"words": [
+"as",
+"the",
+"edge"
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 693.66,
+"t1": 695.48,
+"words": [
+"of",
+"a",
+"razor...",
+"it",
+"is"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 695.53,
+"t1": 697.35,
+"words": [
+"hard",
+"to",
+"walk.",
+"But",
+"only"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 697.4,
+"t1": 698.59,
+"words": [
+"the",
+"one",
+"who"
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 698.64,
+"t1": 699.42,
+"words": [
+"walks",
+"it,",
+"arrives."
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 700.25,
+"t1": 701.01,
+"words": [
+"Centuries",
+"later,"
+],
+"hot": [
+false,
+false
+]
+},
+{
+"t0": 701.06,
+"t1": 702.71,
+"words": [
+"Swami",
+"Vivekananda",
+"used"
+],
+"hot": [
+true,
+true,
+false
+]
+},
+{
+"t0": 702.76,
+"t1": 705.13,
+"words": [
+"these",
+"very",
+"words...",
+"to",
+"awaken"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 705.18,
+"t1": 706.4,
+"words": [
+"all",
+"of",
+"India."
+],
+"hot": [
+false,
+false,
+true
+]
+},
+{
+"t0": 707.03,
+"t1": 708.3900000000001,
+"words": [
+"Having",
+"received",
+"this",
+"knowledge"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 708.44,
+"t1": 710.4100000000001,
+"words": [
+"from",
+"Yama,",
+"and",
+"the",
+"whole"
+],
+"hot": [
+false,
+true,
+false,
+false,
+false
+]
+},
+{
+"t0": 710.46,
+"t1": 712.63,
+"words": [
+"path",
+"of",
+"yoga,",
+"Nachiketa..."
+],
+"hot": [
+false,
+false,
+false,
+true
+]
+},
+{
+"t0": 712.68,
+"t1": 714.46,
+"words": [
+"became",
+"free",
+"from",
+"desire,"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 714.51,
+"t1": 715.8000000000001,
+"words": [
+"free",
+"from",
+"death,"
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 715.85,
+"t1": 716.91,
+"words": [
+"and",
+"attained",
+"Brahman."
+],
+"hot": [
+false,
+false,
+true
+]
+},
+{
+"t0": 717.74,
+"t1": 719.07,
+"words": [
+"Nachiketa's",
+"story",
+"teaches",
+"us..."
+],
+"hot": [
+true,
+false,
+false,
+false
+]
+},
+{
+"t0": 719.12,
+"t1": 721.36,
+"words": [
+"don't",
+"run",
+"from",
+"the",
+"question"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 721.41,
+"t1": 723.24,
+"words": [
+"that",
+"feels",
+"the",
+"hardest."
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 723.29,
+"t1": 725.23,
+"words": [
+"Between",
+"the",
+"easy",
+"road"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 725.28,
+"t1": 727.46,
+"words": [
+"of",
+"pleasure",
+"and",
+"the",
+"hard"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 727.51,
+"t1": 729.2900000000001,
+"words": [
+"road",
+"of",
+"the",
+"good..."
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 729.34,
+"t1": 731.33,
+"words": [
+"the",
+"choice",
+"is",
+"always",
+"ours."
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 732.19,
+"t1": 734.0400000000001,
+"words": [
+"If",
+"Yamaraj",
+"offered",
+"you",
+"three"
+],
+"hot": [
+false,
+true,
+false,
+false,
+false
+]
+},
+{
+"t0": 734.09,
+"t1": 737.01,
+"words": [
+"boons...",
+"what",
+"would",
+"your",
+"third"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 737.06,
+"t1": 738.95,
+"words": [
+"boon",
+"be?",
+"Write",
+"it"
+],
+"hot": [
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 739.0,
+"t1": 740.0,
+"words": [
+"in",
+"the",
+"comments."
+],
+"hot": [
+false,
+false,
+false
+]
+},
+{
+"t0": 740.05,
+"t1": 742.0600000000001,
+"words": [
+"And",
+"for",
+"more",
+"true",
+"stories"
+],
+"hot": [
+false,
+false,
+false,
+false,
+false
+]
+},
+{
+"t0": 742.11,
+"t1": 744.4200000000001,
+"words": [
+"like",
+"this,",
+"subscribe",
+"to",
+"PuranOjas."
+],
+"hot": [
+false,
+false,
+false,
+false,
+true
+]
+},
+{
+"t0": 744.47,
+"t1": 746.46,
+"words": [
+"Om",
+"Shanti,",
+"Shanti,",
+"Shanti."
+],
+"hot": [
+true,
+true,
+true,
+true
+]
+}
+]

@@ -25,7 +25,7 @@ RISE = 8                  # px the line rises while fading in
 # Safe bands as fraction of height (centre of the text line).
 # top: above heads/crowns and below the phone status bar / app top bar.
 # low: above the platform's bottom UI (caption, buttons) when the top is busy.
-SAFE_Y = {'top': 0.118, 'low': 0.705}
+SAFE_Y = {'top': 0.118, 'low': 0.705, 'wide': 0.872}   # 'wide' = low-third band for 16:9 long videos
 MAX_W = 0.86              # of frame width
 
 STOP_END = {'the', 'a', 'an', 'of', 'to', 'and', 'in', 'on', 'with', 'his', 'her', 'their', 'by', 'for', 'at', 'from', 'as', 'that', 'who'}
@@ -119,7 +119,7 @@ def _ease(x):
     return x * x * (3 - 2 * x)
 
 
-def caption_layer(t, lines, W, H, safe='top'):
+def caption_layer(t, lines, W, H, safe='top', size_frac=0.0325):
     """RGBA overlay for time t (None if no line is showing)."""
     cur = None
     for ln in lines:
@@ -132,7 +132,7 @@ def caption_layer(t, lines, W, H, safe='top'):
     alpha = min(a_in, a_out)
     if alpha <= 0.01:
         return None
-    size = int(H * 0.0325)                      # 62 px at 1920
+    size = int(H * size_frac)                   # 62 px at 1920 (9:16); 16:9 uses ~0.05 (54 px at 1080)
     font = _font(size)
     words = [w.upper() for w in cur['words']]   # ALL CAPITALS (user rule)
     space = font.getlength(' ')

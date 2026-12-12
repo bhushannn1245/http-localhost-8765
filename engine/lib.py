@@ -1,8 +1,10 @@
 import cairocffi as cairo, math, numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont
 
-W, H = 720, 1280
-SS = 1.5          # supersample: render 720x1280 layout at 1080x1920
+import os
+# PO_WIDE=1 -> 16:9 long video layout (1280x720 rendered at 1920x1080); default 9:16 reels
+W, H = (1280, 720) if os.environ.get('PO_WIDE') else (720, 1280)
+SS = 1.5          # supersample: render the WxH layout at 1.5x (1080x1920 or 1920x1080)
 PI = math.pi
 
 def hx(h, a=1.0):

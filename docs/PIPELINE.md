@@ -47,6 +47,11 @@ Studio (schedule + post records): https://claude.ai/artifact/7J6M31VoPfUNiT56Jte
 
 ## Weekly long video run (Thursday, publish Saturday 10:30 AM)
 Same as the reel, but 16:9 1920x1080, 12-15 min script (8-12 chapters), captions in the low-third safe band suited to 16:9, clickable 1280x720 thumbnail, YouTube only. Video files over 100 MB: re-encode (CRF/bitrate) to fit under 100 MB for the connector upload.
+Tooling for the long video (first used for episodes/nachiketa-yama-secret):
+- Run every script with PO_WIDE=1 (engine/lib.py then lays out 1280x720, rendered at 1.5x = 1920x1080). Ground line y~660; keep faces above y~560. Captions = v11 lemon scroll (captions_scroll.py, safe='wide' band at 88.5% height, auto-scaled 1.48x for 16:9; line splitting with captions.MAX_CHARS = 38). Finale bright and in full colour, no fade to black.
+- ElevenLabs takes max 5000 characters per request: voice the script in 2 parts (split at a chapter), 1 take each (~0.5 credit/char on eleven_v4), join with 0.8 s silence. Never edit the takes.
+- Align each part with engine/align_long.py (per-paragraph duration scoring, no drift), offset part 2, then prep_captions.py spreads words over actual speech time.
+- Render in 2 parallel halves (~0.15-0.2 s per frame per core), concat, mux mix.wav (voice + SFX 13 dB under, loudnorm -14 LUFS), final x264 2-pass at ~950 kbps so ~12.5 min stays under 100 MB.
 
 ## Weekly reach check (Monday)
 Pull 30-day stats (YouTube views + traffic source, Instagram views/reach/shares/saves). Low reach = under 25% of the channel median for its age. Draft new title/description/tags (packaging only, never facts), show old vs new, apply only after the user's yes (YouTube update_video_details; Facebook update_post; Instagram caption: give it to the user to paste). Max one rewrite per video per week; log in Studio notes.

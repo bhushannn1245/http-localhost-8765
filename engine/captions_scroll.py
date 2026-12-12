@@ -20,7 +20,7 @@ BROWN = (59, 31, 11)          # spoken
 FADED = (120, 88, 42)        # upcoming
 ACTIVE = (142, 27, 18)        # word being spoken
 NAME = (154, 31, 20)          # gods / places
-SAFE_Y = {'top': 0.112, 'low': 0.70}
+SAFE_Y = {'top': 0.112, 'low': 0.70, 'wide': 0.885}   # 'wide' = low-third band for 16:9 long videos
 SCROLL_W = 0.90               # of frame width (body + rollers)
 FADE = 0.16
 
@@ -28,7 +28,7 @@ FADE = 0.16
 @lru_cache(maxsize=4)
 def _scroll(W, H):
     """Pre-rendered open scroll: returns (body RGBA, roller RGBA, geometry)."""
-    sw = int(W * SCROLL_W); bh = int(H * 0.074); rw = int(bh * 0.24); rh = int(bh * 1.16)
+    sw = int(W * SCROLL_W); bh = int(H * 0.074 * _k(W, H)); rw = int(bh * 0.24); rh = int(bh * 1.16)
     bw = sw - 2 * rw
     r = np.random.default_rng(7)
     yy, xx = np.mgrid[0:bh, 0:bw].astype(np.float32)
@@ -87,6 +87,11 @@ def _scroll(W, H):
     return body, roll, dict(sw=sw, bh=bh, rw=rw, rh=rh, kn=kn, bw=bw)
 
 
+def _k(W, H):
+    """size factor: 16:9 frames are short, so scroll + text are scaled up to stay readable (bh ~118 px, text ~50 px at 1080p)"""
+    return 1.48 if W > H else 1.0
+
+
 def _active_line(t, lines):
     cur = None
     for ln in lines:
@@ -120,7 +125,7 @@ def caption_layer(t, lines, W, H, total=None, safe='top'):
         a_in = _ease((t - (cur['t0'] - FADE)) / FADE)
         a_out = 1 - _ease((t - cur['t1']) / (FADE * 0.5)) if t > cur['t1'] else 1.0
         alpha = min(a_in, a_out) * _ease((u - 0.85) / 0.15)
-        size = int(H * 0.0305)
+        size = int(H * 0.0305 * _k(W, H))
         font = _font(size)
         words = [w.upper() for w in cur['words']]
         space = font.getlength(' ')
