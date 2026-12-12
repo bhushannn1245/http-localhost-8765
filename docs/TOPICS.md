@@ -8,3 +8,5 @@
 - Lakshmi chooses Vishnu (Samudra Manthan)
 - Gita Jayanti: 4 listeners
 - Vivah Panchami: Shiva bow
+
+- 2026-12-13: Why Hanuman forgot his powers (childhood sun leap, Indra's vajra, sages' curse, Jambavan's reminder). Source: Valmiki Ramayana Kishkindha 66-67, Uttara 35-36.
