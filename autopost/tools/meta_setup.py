@@ -17,7 +17,7 @@ import sys
 
 import requests
 
-G = "https://graph.facebook.com/v26.0"
+G = "https://graph.facebook.com/v27.0"
 
 
 def get(path, **params):

@@ -29,7 +29,7 @@ import requests
 ROOT = Path(__file__).resolve().parent
 QUEUE = ROOT / "queue"
 STATUS = ROOT / "status"
-GRAPH = "https://graph.facebook.com/" + os.environ.get("GRAPH_VERSION", "v26.0")
+GRAPH = "https://graph.facebook.com/" + os.environ.get("GRAPH_VERSION", "v27.0")
 THREADS = "https://graph.threads.net/v1.0"
 TIMEOUT = 60
 WAIT_LIMIT = 15 * 60  # seconds to wait for a platform to finish processing a video

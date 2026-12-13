@@ -18,6 +18,10 @@ only into the GitHub secret `AUTOPOST_SECRETS`.
 
 ## 1. Meta app (Instagram, Facebook, Threads) — about 20 minutes
 
+**Done already (13 Dec 2026):** app **Hidden Stone Autopost**, App ID `1499023702153194`, Threads app ID `1166702939084628`,
+with Page, Instagram and Threads publishing permissions, redirect `https://localhost/`, and `puranojas` invited as a Threads Tester.
+Start at *Facebook Page + Instagram token* below.
+
 1. Go to <https://developers.facebook.com/apps> and press **Create app**.
    - Use case: **Other** → type **Business**. Name it "Hidden Stone Autopost".
 2. In the app, **Add use cases**:
