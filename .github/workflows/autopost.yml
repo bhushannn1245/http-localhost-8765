@@ -1,0 +1,60 @@
+name: Autopost
+
+# Posts due videos from autopost/queue every 15 minutes through the official APIs.
+# Secrets: AUTOPOST_SECRETS (required, see docs/AUTOPOST_SETUP.md)
+#          GH_PAT (optional, lets the monthly job save refreshed Threads tokens)
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+    - cron: "17 3 1 * *"   # 1st of each month, 08:47 IST: refresh Threads tokens
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "post / dry-run / check"
+        default: "post"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: autopost
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests==2.32.3
+
+      - name: Refresh Threads tokens (monthly)
+        if: github.event.schedule == '17 3 1 * *'
+        env:
+          AUTOPOST_SECRETS: ${{ secrets.AUTOPOST_SECRETS }}
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          python autopost/autopost.py --refresh-threads "$RUNNER_TEMP/s.json"
+          if [ -n "$GH_TOKEN" ]; then gh secret set AUTOPOST_SECRETS < "$RUNNER_TEMP/s.json"; else echo "::warning::GH_PAT not set: refresh Threads tokens by hand (see docs/AUTOPOST_SETUP.md)"; fi
+          rm -f "$RUNNER_TEMP/s.json"
+
+      - name: Post
+        if: github.event.schedule != '17 3 1 * *'
+        env:
+          AUTOPOST_SECRETS: ${{ secrets.AUTOPOST_SECRETS }}
+        run: |
+          case "${{ github.event.inputs.mode }}" in
+            dry-run) python autopost/autopost.py --dry-run ;;
+            check)   python autopost/autopost.py --check ;;
+            *)       python autopost/autopost.py ;;
+          esac
+
+      - name: Save status
+        run: |
+          if [ -n "$(git status --porcelain autopost/status)" ]; then
+            git config user.name "PuranOjas"; git config user.email "bot@puranojas"
+            git add autopost/status && git commit -m "Autopost status" && git pull --rebase -q && git push
+          fi

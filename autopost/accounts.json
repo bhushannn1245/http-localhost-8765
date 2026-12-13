@@ -1,0 +1,36 @@
+{
+  "_note": "No secrets here. Tokens go in the AUTOPOST_SECRETS GitHub secret, keyed by these ids. Add a brand's account by adding one entry; set enabled false to pause it.",
+  "accounts": [
+    {
+      "id": "po-yt",
+      "brand": "PuranOjas",
+      "platform": "youtube",
+      "name": "PuranOjas YouTube",
+      "enabled": true
+    },
+    {
+      "id": "po-ig",
+      "brand": "PuranOjas",
+      "platform": "instagram",
+      "name": "PuranOjas Instagram",
+      "ig_user_id": "17841474055112705",
+      "enabled": true
+    },
+    {
+      "id": "po-fb",
+      "brand": "PuranOjas",
+      "platform": "facebook",
+      "name": "PuranOjas Facebook Page",
+      "page_id": "1472760922591382",
+      "enabled": true
+    },
+    {
+      "id": "po-th",
+      "brand": "PuranOjas",
+      "platform": "threads",
+      "name": "PuranOjas Threads",
+      "threads_user_id": "41209539291970441",
+      "enabled": true
+    }
+  ]
+}
