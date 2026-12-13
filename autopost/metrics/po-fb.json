@@ -1,6 +1,6 @@
 {
   "platform": "facebook",
-  "fetched_at": "2026-12-13T13:51:48+00:00",
+  "fetched_at": "2026-12-13T13:53:31+00:00",
   "missing": [
     "views (needs the read_insights permission)"
   ],
