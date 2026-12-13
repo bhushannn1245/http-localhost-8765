@@ -3,7 +3,7 @@
 
 Supports any number of accounts and brands (see accounts.json). Secrets never live in
 the repo. Each account's key is its own GitHub secret named AP_<ACCOUNT ID> (for example
-AP_PO_TH for po-th), passed in as ALL_SECRETS; the older single AUTOPOST_SECRETS /
+AP_PO_TH for po-th), passed in one account at a time as ACCOUNT_KEY; the older single AUTOPOST_SECRETS /
 AUTOPOST_YOUTUBE secrets still work. Page, Instagram and Threads ids are looked up from
 the key when accounts.json leaves them out. See docs/AUTOPOST_SETUP.md.
 
@@ -87,11 +87,11 @@ def secrets(accounts=()):
             y = {"po-yt": y}
         sec["tokens"].update(y)
         src.update({k: "youtube" for k in y})
-    # One secret per account (AP_<ID>), all passed in as ALL_SECRETS = toJSON(secrets)
-    try:
-        every = json.loads(os.environ.get("ALL_SECRETS", "") or "{}")
-    except json.JSONDecodeError:
-        every = {}
+    # One secret per account (AP_<ID>). The workflow runs one job per account and passes
+    # that account's secret alone as ACCOUNT_KEY (with ACCOUNT_ID).
+    every = {}
+    if os.environ.get("ACCOUNT_ID") and os.environ.get("ACCOUNT_KEY"):
+        every[secret_name(os.environ["ACCOUNT_ID"])] = os.environ["ACCOUNT_KEY"]
     for acc in accounts:
         v = (every.get(secret_name(acc["id"])) or "").strip().strip('"')
         if not v:
@@ -278,7 +278,10 @@ def check_tokens(accounts, sec):
             rec.update(ok=False, error=str(e)[:300])
         out["accounts"][aid] = rec
         log(f"{aid:<14} {p:<10} " + (f"ok as {rec.get('name')} ({rec.get('note')})" if rec.get("ok") else f"FAILED: {rec['error']}"))
-    save_json(STATUS / "_check.json", out)
+    old = load_json(STATUS / "_check.json", {}) or {}
+    old.setdefault("accounts", {}).update(out["accounts"])
+    old["checked_at"] = out["checked_at"]
+    save_json(STATUS / "_check.json", old)
 
 
 # ---------------------------------------------------------------- main
@@ -287,10 +290,13 @@ def main():
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--only", help="post only this queue id")
+    ap.add_argument("--account", help="work on this account id only")
     ap.add_argument("--refresh-threads", metavar="OUT", help="refresh Threads tokens and write the new secrets JSON to OUT")
     args = ap.parse_args()
 
     accounts = load_json(ROOT / "accounts.json", {"accounts": []})["accounts"]
+    if args.account:
+        accounts = [a for a in accounts if a["id"] == args.account]
     by_id = {a["id"]: a for a in accounts}
     sec = secrets(accounts)
     if args.check:

@@ -1,15 +1,15 @@
 name: Autopost
 
-# Posts due videos from autopost/queue every 15 minutes through the official APIs.
-# Secrets: one AP_<ACCOUNT ID> secret per account (see docs/AUTOPOST_SETUP.md); the older
-#          AUTOPOST_SECRETS / AUTOPOST_YOUTUBE still work.
-#          GH_PAT (optional, lets the monthly job save refreshed Threads keys)
+# Posts due videos from autopost/queue through the official APIs, one job per account.
+# Each account's key is its own secret AP_<ACCOUNT ID> (po-th -> AP_PO_TH); a job only ever
+# sees its own account's key. The older AUTOPOST_SECRETS / AUTOPOST_YOUTUBE still work.
+# GH_PAT (optional) lets the monthly job save renewed Threads keys.
 # The dashboard adds accounts and posts by changing files in autopost/: that push runs this
 # at once (key check, then anything due).
 on:
   schedule:
     - cron: "*/15 * * * *"
-    - cron: "17 3 1 * *"   # 1st of each month, 08:47 IST: refresh Threads keys
+    - cron: "17 3 1 * *"   # 1st of each month, 08:47 IST: renew Threads keys
     - cron: "41 2 * * *"   # every day, 08:11 IST: test every key for the dashboard
   push:
     branches: [main]
@@ -31,54 +31,94 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      accounts: ${{ steps.a.outputs.accounts }}
+      mode: ${{ steps.a.outputs.mode }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: a
+        run: |
+          python3 - >> "$GITHUB_OUTPUT" <<'PY'
+          import json, re
+          accs = json.load(open("autopost/accounts.json"))["accounts"]
+          rows = [{"id": a["id"], "secret": "AP_" + re.sub(r"[^A-Z0-9]", "_", a["id"].upper())}
+                  for a in accs if a.get("enabled", True) and re.fullmatch(r"[A-Za-z0-9_-]{1,40}", a["id"])]
+          print("accounts=" + json.dumps(rows))
+          PY
+          MODE="${{ github.event.inputs.mode }}"
+          case "${{ github.event.schedule }}" in
+            "41 2 * * *") MODE=check ;;
+            "17 3 1 * *") MODE=refresh ;;
+          esac
+          [ "${{ github.event_name }}" = "push" ] && MODE=push
+          echo "mode=${MODE:-post}" >> "$GITHUB_OUTPUT"
+
   run:
+    needs: plan
+    if: needs.plan.outputs.accounts != '[]'
     runs-on: ubuntu-latest
     timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        include: ${{ fromJSON(needs.plan.outputs.accounts) }}
+    env:
+      ACCOUNT_ID: ${{ matrix.id }}
+      ACCOUNT_KEY: ${{ secrets[matrix.secret] }}
+      AUTOPOST_SECRETS: ${{ secrets.AUTOPOST_SECRETS }}
+      AUTOPOST_YOUTUBE: ${{ secrets.AUTOPOST_YOUTUBE }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install requests==2.32.3
-
-      - name: Refresh Threads tokens (monthly)
-        if: github.event.schedule == '17 3 1 * *'
+      - name: Run
         env:
-          AUTOPOST_SECRETS: ${{ secrets.AUTOPOST_SECRETS }}
-          AUTOPOST_YOUTUBE: ${{ secrets.AUTOPOST_YOUTUBE }}
-          ALL_SECRETS: ${{ toJSON(secrets) }}
           GH_TOKEN: ${{ secrets.GH_PAT }}
         run: |
-          python autopost/autopost.py --refresh-threads "$RUNNER_TEMP/s.json"
-          if [ -n "$GH_TOKEN" ]; then
-            python - "$RUNNER_TEMP/s.json" <<'PY'
+          A="--account $ACCOUNT_ID"
+          case "${{ needs.plan.outputs.mode }}" in
+            dry-run) python autopost/autopost.py $A --dry-run ;;
+            check)   python autopost/autopost.py $A --check ;;
+            push)    python autopost/autopost.py $A --check; python autopost/autopost.py $A ;;
+            refresh)
+              python autopost/autopost.py $A --refresh-threads "$RUNNER_TEMP/s.json"
+              if [ -n "$GH_TOKEN" ]; then
+                python - "$RUNNER_TEMP/s.json" <<'PY'
           import json, subprocess, sys
           for name, value in json.load(open(sys.argv[1])).items():
               subprocess.run(["gh", "secret", "set", name], input=value, text=True, check=True)
               print("saved", name)
           PY
-          else echo "::warning::GH_PAT not set: renew Threads keys by hand (see docs/AUTOPOST_SETUP.md)"; fi
-          rm -f "$RUNNER_TEMP/s.json"
-
-      - name: Post
-        if: github.event.schedule != '17 3 1 * *'
-        env:
-          AUTOPOST_SECRETS: ${{ secrets.AUTOPOST_SECRETS }}
-          AUTOPOST_YOUTUBE: ${{ secrets.AUTOPOST_YOUTUBE }}
-          ALL_SECRETS: ${{ toJSON(secrets) }}
-        run: |
-          MODE="${{ github.event.inputs.mode }}"
-          [ "${{ github.event.schedule }}" = "41 2 * * *" ] && MODE=check
-          [ "${{ github.event_name }}" = "push" ] && MODE=push
-          case "$MODE" in
-            dry-run) python autopost/autopost.py --dry-run ;;
-            check)   python autopost/autopost.py --check ;;
-            push)    python autopost/autopost.py --check; python autopost/autopost.py ;;
-            *)       python autopost/autopost.py ;;
+              else echo "::warning::GH_PAT not set: renew Threads keys by hand (see docs/AUTOPOST_SETUP.md)"; fi
+              rm -f "$RUNNER_TEMP/s.json" ;;
+            *)       python autopost/autopost.py $A ;;
           esac
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: status-${{ matrix.id }}
+          path: autopost/status/
+          if-no-files-found: ignore
+          retention-days: 2
 
+  save:
+    needs: run
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: status-*
+          path: ${{ runner.temp }}/st
       - name: Save status
         run: |
+          [ -d "$RUNNER_TEMP/st" ] && python3 autopost/merge_status.py "$RUNNER_TEMP/st"
           if [ -n "$(git status --porcelain autopost/status)" ]; then
             git config user.name "PuranOjas"; git config user.email "bot@puranojas"
             git add autopost/status && git commit -m "Autopost status" && git pull --rebase -q && git push
