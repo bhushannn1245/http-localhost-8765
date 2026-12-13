@@ -1,9 +1,7 @@
 {
   "id": "hanuman-forgot-powers",
   "title": "Why did Hanuman forget his powers?",
-  "hold": true,
-  "_hold": "Set hold to false (or remove it) to allow posting at the due time.",
-  "due": "2026-12-14T09:00:00+05:30",
+  "due": "2026-12-13T20:00:00+05:30",
   "video_url": "https://raw.githubusercontent.com/bhushannn1245/http-localhost-8765/media/queue/Hanuman_Forgot_Powers_EN_v4.mp4",
   "targets": {
     "po-yt": {

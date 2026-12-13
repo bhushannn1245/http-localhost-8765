@@ -1,9 +1,7 @@
 {
   "id": "parashurama-vishnu-bow",
   "title": "Parashurama vs Sri Ram: the bow of Vishnu",
-  "hold": true,
-  "_hold": "Set hold to false (or remove it) to allow posting at the due time.",
-  "due": "2026-12-14T19:30:00+05:30",
+  "due": "2026-12-13T20:30:00+05:30",
   "video_url": "https://raw.githubusercontent.com/bhushannn1245/http-localhost-8765/media/queue/Parashurama_Vishnu_Bow_EN_v2.mp4",
   "targets": {
     "po-yt": {
