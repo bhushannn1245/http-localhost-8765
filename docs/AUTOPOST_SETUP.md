@@ -1,5 +1,27 @@
 # Autopost setup (official APIs, any number of accounts)
 
+## Add an account (the easy way)
+
+1. Dashboard → Settings → Autopost → **+ Add account**: pick the brand and platform. The
+   dashboard adds it to `autopost/accounts.json` and shows the command for step 2.
+2. On your PC, in this folder: `python autopost/tools/add_account.py <account id> <platform>`.
+   Sign in when it asks. It copies the key and opens GitHub's "New secret" page.
+3. On that page type the secret name it printed (for example `AP_HS_TH`), paste with Ctrl+V,
+   press **Add secret**. Then press **Test keys** in the dashboard: it turns green in a few minutes.
+
+Each account has its own secret `AP_<ACCOUNT ID>` (dashes become `_`). Page, Instagram and
+Threads ids are found from the key, so nothing else needs typing.
+
+Before step 2:
+- **Threads**: in the Meta app (Threads use case → Roles → Threads Testers) add the new Threads
+  account and accept the invite in the Threads app (Settings → Account → Website permissions).
+- **Instagram / Facebook**: the Facebook account you sign in with must manage the Page, and the
+  Instagram account must be a professional account linked to that Page.
+- **YouTube**: sign in with the Google account that owns the channel.
+
+The older single secrets (`AUTOPOST_SECRETS`, `AUTOPOST_YOUTUBE`) keep working for the first
+PuranOjas accounts.
+
 Videos post from `autopost/queue/` through each platform's own free API, run by GitHub Actions
 every 15 minutes. No Buffer limit: add as many accounts and brands as you like.
 

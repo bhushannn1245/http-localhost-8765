@@ -2,8 +2,10 @@
 """Hidden Stone autopost: publish queued videos through each platform's official API.
 
 Supports any number of accounts and brands (see accounts.json). Secrets never live in
-the repo: they come from one JSON value in the AUTOPOST_SECRETS environment variable
-(a GitHub Actions secret). See docs/AUTOPOST_SETUP.md.
+the repo. Each account's key is its own GitHub secret named AP_<ACCOUNT ID> (for example
+AP_PO_TH for po-th), passed in as ALL_SECRETS; the older single AUTOPOST_SECRETS /
+AUTOPOST_YOUTUBE secrets still work. Page, Instagram and Threads ids are looked up from
+the key when accounts.json leaves them out. See docs/AUTOPOST_SETUP.md.
 
 Queue:   autopost/queue/<post-id>.json   what to post, where, and when
 Status:  autopost/status/<post-id>.json  what happened per account (written by this script)
@@ -19,6 +21,7 @@ import argparse
 import datetime as dt
 import json
 import os
+import re
 import sys
 import tempfile
 import time
@@ -59,13 +62,20 @@ def save_json(p, data):
     Path(p).write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
-def secrets():
+def secret_name(aid):
+    """GitHub secret that holds one account's key: po-th -> AP_PO_TH."""
+    return "AP_" + re.sub(r"[^A-Z0-9]", "_", aid.upper())
+
+
+def secrets(accounts=()):
     raw = os.environ.get("AUTOPOST_SECRETS", "").strip()
     try:
         sec = json.loads(raw) if raw else {}
     except json.JSONDecodeError as e:
         sys.exit(f"AUTOPOST_SECRETS is not valid JSON: {e}")
     sec.setdefault("tokens", {})
+    legacy = json.loads(json.dumps(sec))  # the old single secret as it was, for the Threads refresh
+    src = {k: "legacy" for k in sec["tokens"]}
     # AUTOPOST_YOUTUBE: the youtube_setup.py file as is (for po-yt), or {"<account id>": {...}, ...}
     yt = os.environ.get("AUTOPOST_YOUTUBE", "").strip()
     if yt:
@@ -76,6 +86,24 @@ def secrets():
         if "refresh_token" in y:
             y = {"po-yt": y}
         sec["tokens"].update(y)
+        src.update({k: "youtube" for k in y})
+    # One secret per account (AP_<ID>), all passed in as ALL_SECRETS = toJSON(secrets)
+    try:
+        every = json.loads(os.environ.get("ALL_SECRETS", "") or "{}")
+    except json.JSONDecodeError:
+        every = {}
+    for acc in accounts:
+        v = (every.get(secret_name(acc["id"])) or "").strip().strip('"')
+        if not v:
+            continue
+        if v.startswith("{"):
+            try:
+                v = json.loads(v)
+            except json.JSONDecodeError:
+                continue
+        sec["tokens"][acc["id"]] = v
+        src[acc["id"]] = "own"
+    sec["_legacy"], sec["_src"] = legacy, src
     return sec
 
 
@@ -198,33 +226,59 @@ def post_youtube(acc, cred, post, t):
     return res["id"], f"https://youtube.com/shorts/{res['id']}"
 
 
+def fill_ids(acc, tok):
+    """Look up the Page / Instagram / Threads id from the key when accounts.json leaves it out."""
+    p = acc["platform"]
+    if p == "facebook" and not acc.get("page_id"):
+        acc["page_id"] = check(requests.get(f"{GRAPH}/me", timeout=TIMEOUT, params={"fields": "id", "access_token": tok}))["id"]
+    elif p == "instagram" and not acc.get("ig_user_id"):
+        me = check(requests.get(f"{GRAPH}/me", timeout=TIMEOUT, params={"fields": "instagram_business_account", "access_token": tok}))
+        ig = (me.get("instagram_business_account") or {}).get("id")
+        if not ig:
+            raise PostError("this key is not a Page key with an Instagram professional account linked")
+        acc["ig_user_id"] = ig
+    elif p == "threads" and not acc.get("threads_user_id"):
+        acc["threads_user_id"] = check(requests.get(f"{THREADS}/me", timeout=TIMEOUT, params={"fields": "id", "access_token": tok}))["id"]
+
+
 POSTERS = {"instagram": post_instagram, "facebook": post_facebook, "threads": post_threads, "youtube": post_youtube}
 
 
 # ---------------------------------------------------------------- token checks
 def check_tokens(accounts, sec):
+    """Test every account's key and save the result (no secrets) for the dashboard."""
     toks = sec.get("tokens", {})
+    out = {"checked_at": now().isoformat(timespec="seconds"), "accounts": {}}
     for acc in accounts:
         aid, p = acc["id"], acc["platform"]
+        rec = {"platform": p, "secret": secret_name(aid)}
         tok = toks.get(aid)
-        if not tok:
-            log(f"{aid:<14} {p:<10} no token in AUTOPOST_SECRETS")
-            continue
         try:
+            if not tok:
+                raise PostError(f"no key yet: add the GitHub secret {secret_name(aid)}")
             if p == "youtube":
-                yt_access_token(tok)
-                log(f"{aid:<14} {p:<10} ok (refresh token works)")
-            elif p == "threads":
-                me = check(requests.get(f"{THREADS}/me", timeout=TIMEOUT, params={"fields": "id,username", "access_token": tok}))
-                log(f"{aid:<14} {p:<10} ok as @{me.get('username')} (long-lived tokens last 60 days: refresh monthly)")
-            elif p == "facebook":
-                me = check(requests.get(f"{GRAPH}/{acc['page_id']}", timeout=TIMEOUT, params={"fields": "id,name", "access_token": tok}))
-                log(f"{aid:<14} {p:<10} ok as {me.get('name')} (Page key)")
-            elif p == "instagram":
-                me = check(requests.get(f"{GRAPH}/{acc['ig_user_id']}", timeout=TIMEOUT, params={"fields": "id,username", "access_token": tok}))
-                log(f"{aid:<14} {p:<10} ok as @{me.get('username')}")
-        except (PostError, requests.RequestException) as e:
-            log(f"{aid:<14} {p:<10} FAILED: {e}")
+                tk = yt_access_token(tok)
+                ch = check(requests.get("https://www.googleapis.com/youtube/v3/channels", timeout=TIMEOUT,
+                                        params={"part": "snippet", "mine": "true"}, headers={"Authorization": f"Bearer {tk}"}))
+                rec.update(ok=True, name=((ch.get("items") or [{}])[0].get("snippet") or {}).get("title"), note="refresh key, does not expire")
+            else:
+                fill_ids(acc, tok)
+                if p == "threads":
+                    me = check(requests.get(f"{THREADS}/me", timeout=TIMEOUT, params={"fields": "id,username", "access_token": tok}))
+                    rec.update(ok=True, name="@" + str(me.get("username")), note="key lasts 60 days, renewed monthly")
+                elif p == "facebook":
+                    me = check(requests.get(f"{GRAPH}/{acc['page_id']}", timeout=TIMEOUT, params={"fields": "id,name", "access_token": tok}))
+                    rec.update(ok=True, name=me.get("name"), note="Page key, does not expire")
+                elif p == "instagram":
+                    me = check(requests.get(f"{GRAPH}/{acc['ig_user_id']}", timeout=TIMEOUT, params={"fields": "id,username", "access_token": tok}))
+                    rec.update(ok=True, name="@" + str(me.get("username")), note="Page key, does not expire")
+                else:
+                    raise PostError(f"platform {p} is not supported")
+        except (PostError, requests.RequestException, KeyError) as e:
+            rec.update(ok=False, error=str(e)[:300])
+        out["accounts"][aid] = rec
+        log(f"{aid:<14} {p:<10} " + (f"ok as {rec.get('name')} ({rec.get('note')})" if rec.get("ok") else f"FAILED: {rec['error']}"))
+    save_json(STATUS / "_check.json", out)
 
 
 # ---------------------------------------------------------------- main
@@ -238,30 +292,37 @@ def main():
 
     accounts = load_json(ROOT / "accounts.json", {"accounts": []})["accounts"]
     by_id = {a["id"]: a for a in accounts}
-    sec = secrets()
+    sec = secrets(accounts)
     if args.check:
         check_tokens(accounts, sec)
         return
     if args.refresh_threads:
-        n = 0
+        # Writes {secret name: new value} for every secret that changed; the workflow saves them.
+        n, out, legacy, src = 0, {}, sec["_legacy"], sec["_src"]
         for acc in accounts:
             tok = sec.get("tokens", {}).get(acc["id"])
             if acc["platform"] != "threads" or not tok:
                 continue
             try:
-                r = check(requests.get(f"https://graph.threads.net/refresh_access_token", timeout=TIMEOUT,
+                r = check(requests.get("https://graph.threads.net/refresh_access_token", timeout=TIMEOUT,
                                        params={"grant_type": "th_refresh_token", "access_token": tok}))
-                sec["tokens"][acc["id"]] = r["access_token"]
+                if src.get(acc["id"]) == "own":
+                    out[secret_name(acc["id"])] = r["access_token"]
+                else:
+                    legacy["tokens"][acc["id"]] = r["access_token"]
+                    out["AUTOPOST_SECRETS"] = json.dumps(legacy)
                 n += 1
                 log(f"refreshed {acc['id']} (valid {int(r.get('expires_in', 0)) // 86400} days)")
             except (PostError, requests.RequestException) as e:
                 log(f"could not refresh {acc['id']}: {e}")
-        Path(args.refresh_threads).write_text(json.dumps(sec), encoding="utf-8")
-        log(f"{n} Threads token(s) refreshed")
+        Path(args.refresh_threads).write_text(json.dumps(out), encoding="utf-8")
+        log(f"{n} Threads key(s) refreshed")
         return
     toks = sec.get("tokens", {})
     changed = 0
     for qf in sorted(QUEUE.glob("*.json")):
+        if qf.name.startswith("_"):
+            continue
         post = load_json(qf)
         pid = post.get("id") or qf.stem
         if args.only and pid != args.only:
@@ -287,7 +348,9 @@ def main():
             rec = {"status": "failed", "at": now().isoformat(timespec="seconds"), "tries": done.get("tries", 0) + 1}
             try:
                 if not tok:
-                    raise PostError("no token for this account in AUTOPOST_SECRETS")
+                    raise PostError(f"no key for this account: add the GitHub secret {secret_name(aid)}")
+                if p != "youtube":
+                    fill_ids(acc, tok)
                 mid, link = POSTERS[p](acc, tok, post, t)
                 rec.update(status="posted", media_id=mid, url=link, tries=rec["tries"])
                 log(f"posted {pid} -> {aid}: {link}")

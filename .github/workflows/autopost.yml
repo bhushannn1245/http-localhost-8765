@@ -1,12 +1,22 @@
 name: Autopost
 
 # Posts due videos from autopost/queue every 15 minutes through the official APIs.
-# Secrets: AUTOPOST_SECRETS (required, see docs/AUTOPOST_SETUP.md)
-#          GH_PAT (optional, lets the monthly job save refreshed Threads tokens)
+# Secrets: one AP_<ACCOUNT ID> secret per account (see docs/AUTOPOST_SETUP.md); the older
+#          AUTOPOST_SECRETS / AUTOPOST_YOUTUBE still work.
+#          GH_PAT (optional, lets the monthly job save refreshed Threads keys)
+# The dashboard adds accounts and posts by changing files in autopost/: that push runs this
+# at once (key check, then anything due).
 on:
   schedule:
     - cron: "*/15 * * * *"
-    - cron: "17 3 1 * *"   # 1st of each month, 08:47 IST: refresh Threads tokens
+    - cron: "17 3 1 * *"   # 1st of each month, 08:47 IST: refresh Threads keys
+    - cron: "41 2 * * *"   # every day, 08:11 IST: test every key for the dashboard
+  push:
+    branches: [main]
+    paths:
+      - "autopost/accounts.json"
+      - "autopost/queue/**"
+      - "autopost/check_request.json"
   workflow_dispatch:
     inputs:
       mode:
@@ -36,10 +46,18 @@ jobs:
         env:
           AUTOPOST_SECRETS: ${{ secrets.AUTOPOST_SECRETS }}
           AUTOPOST_YOUTUBE: ${{ secrets.AUTOPOST_YOUTUBE }}
+          ALL_SECRETS: ${{ toJSON(secrets) }}
           GH_TOKEN: ${{ secrets.GH_PAT }}
         run: |
           python autopost/autopost.py --refresh-threads "$RUNNER_TEMP/s.json"
-          if [ -n "$GH_TOKEN" ]; then gh secret set AUTOPOST_SECRETS < "$RUNNER_TEMP/s.json"; else echo "::warning::GH_PAT not set: refresh Threads tokens by hand (see docs/AUTOPOST_SETUP.md)"; fi
+          if [ -n "$GH_TOKEN" ]; then
+            python - "$RUNNER_TEMP/s.json" <<'PY'
+          import json, subprocess, sys
+          for name, value in json.load(open(sys.argv[1])).items():
+              subprocess.run(["gh", "secret", "set", name], input=value, text=True, check=True)
+              print("saved", name)
+          PY
+          else echo "::warning::GH_PAT not set: renew Threads keys by hand (see docs/AUTOPOST_SETUP.md)"; fi
           rm -f "$RUNNER_TEMP/s.json"
 
       - name: Post
@@ -47,10 +65,15 @@ jobs:
         env:
           AUTOPOST_SECRETS: ${{ secrets.AUTOPOST_SECRETS }}
           AUTOPOST_YOUTUBE: ${{ secrets.AUTOPOST_YOUTUBE }}
+          ALL_SECRETS: ${{ toJSON(secrets) }}
         run: |
-          case "${{ github.event.inputs.mode }}" in
+          MODE="${{ github.event.inputs.mode }}"
+          [ "${{ github.event.schedule }}" = "41 2 * * *" ] && MODE=check
+          [ "${{ github.event_name }}" = "push" ] && MODE=push
+          case "$MODE" in
             dry-run) python autopost/autopost.py --dry-run ;;
             check)   python autopost/autopost.py --check ;;
+            push)    python autopost/autopost.py --check; python autopost/autopost.py ;;
             *)       python autopost/autopost.py ;;
           esac
 

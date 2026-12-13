@@ -1,5 +1,5 @@
 {
-  "_note": "No secrets here. Tokens go in the AUTOPOST_SECRETS GitHub secret, keyed by these ids. Add a brand's account by adding one entry; set enabled false to pause it.",
+  "_note": "No secrets here. Each account's key is the GitHub secret AP_<ID> (po-th -> AP_PO_TH). Add accounts from the dashboard (Settings > Autopost) or by adding one entry; ids are found from the key. Set enabled false to pause one.",
   "accounts": [
     {
       "id": "po-yt",
