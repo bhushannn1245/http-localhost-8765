@@ -63,3 +63,7 @@ Every Short and every long video gets background music under the Hindi voice, ma
 - `python3 engine/music.py timing.json r,r,v,...,b music.wav` then mix with the ffmpeg line in engine/music.py (music 0.14 for Shorts, 0.13 for long videos - low volume, user rule, sidechain-ducked under the voice). The voice-over itself is never changed.
 - Original real-instrument scores only (engine/music_scores.py, FluidR3 GM soundfont: sitar, flute, strings, choir, harp, horns, taiko; needs apt fluidsynth fluid-soundfont-gm + pip mido); never ElevenLabs music (credits) - never download music (copyright claims block monetization).
 - Story 1 (video cut) keeps the same mix, with a 1.4 s audio fade at the end.
+
+
+## No posters (owner rule 13 Dec 2026)
+Do NOT make posters of any kind (daily, festival or achievement posters). Stories are only the 30-45 s video cut of each reel, posted 15 min after the reel. Achievements are only recorded in Studio, not posted.

@@ -243,3 +243,4 @@ Add per character: the section 3 sheet. Rakshasa add: green skin, spiky black fl
 
 - 2026-12-11: Built from 4 references (Pashupatastra/Brahmastra/Sudarshan comparison; Hanuman yuddh-shaili; Dambhodbhav -> Karna; Kali Purush and Brahma). Found two sub-styles (A sticker puppet, B paper cutout). Measured 30fps smooth motion, 1.5-3s visual changes, soft transitions.
 - Earlier reference: Jagannath heart / Brahma Padartha video - same puppet-cutout family, warm glow, no visible strings.
+- 2026-12-13: owner rule - no posters at all; stories = video cuts only.
