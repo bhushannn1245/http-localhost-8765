@@ -368,7 +368,7 @@ def fetch_metrics(acc, tok):
         me = check(requests.get(f"{THREADS}/me", timeout=TIMEOUT, params={"fields": "username", "access_token": tok}))
         m["name"] = "@" + str(me.get("username"))
         try:
-            ins = check(requests.get(f"{THREADS}/{acc['threads_user_id']}/threads_insights", timeout=TIMEOUT, params={
+            ins = check(requests.get(f"{THREADS}/me/threads_insights", timeout=TIMEOUT, params={
                 "metric": "views,followers_count", "since": int(dt.datetime.combine(since, dt.time()).timestamp()),
                 "until": int(dt.datetime.combine(until, dt.time()).timestamp()), "access_token": tok}))
             for d in ins.get("data", []):
@@ -379,7 +379,7 @@ def fetch_metrics(acc, tok):
                     m["views_total"] = sum(x["views"] for x in m["daily"])
         except PostError:
             need("followers and views", "threads_manage_insights")
-        posts = check(requests.get(f"{THREADS}/{acc['threads_user_id']}/threads", timeout=TIMEOUT, params={
+        posts = check(requests.get(f"{THREADS}/me/threads", timeout=TIMEOUT, params={
             "fields": "text,permalink,timestamp", "limit": 25, "access_token": tok})).get("data", [])
         m["posts"] = len(posts)
         m["top"] = [{"title": (x.get("text") or "").split("\n")[0][:80], "url": x.get("permalink"), "date": (x.get("timestamp") or "")[:10]} for x in posts]
