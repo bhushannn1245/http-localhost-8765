@@ -1,0 +1,33 @@
+{
+  "accounts": {
+    "po-fb": {
+      "platform": "facebook",
+      "secret": "AP_PO_FB",
+      "ok": true,
+      "name": "PuranOjas",
+      "note": "Page key, does not expire"
+    },
+    "po-ig": {
+      "platform": "instagram",
+      "secret": "AP_PO_IG",
+      "ok": true,
+      "name": "@puranojas",
+      "note": "Page key, does not expire"
+    },
+    "po-th": {
+      "platform": "threads",
+      "secret": "AP_PO_TH",
+      "ok": true,
+      "name": "@puranojas",
+      "note": "key lasts 60 days, renewed monthly"
+    },
+    "po-yt": {
+      "platform": "youtube",
+      "secret": "AP_PO_YT",
+      "ok": true,
+      "name": "PuranOjas",
+      "note": "refresh key, does not expire"
+    }
+  },
+  "checked_at": "2026-12-13T13:40:03+00:00"
+}
