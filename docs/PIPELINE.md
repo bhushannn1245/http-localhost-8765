@@ -67,3 +67,13 @@ Every Short and every long video gets background music under the Hindi voice, ma
 
 ## No posters (owner rule 13 Dec 2026)
 Do NOT make posters of any kind (daily, festival or achievement posters). Stories are only the 30-45 s video cut of each reel, posted 15 min after the reel. Achievements are only recorded in Studio, not posted.
+
+## Hidden Stone Dashboard (replaces PuranOjas Studio, 13 Dec 2026)
+Same artifact: https://claude.ai/artifact/7J6M31VoPfUNiT56Jte9Nh (slug 32f9c531-6496-4aae-8ac2-2382d24038e2). Multi-brand: brands ("platforms": PuranOjas, Hidden Stone, Cliptrovaa) -> social accounts.
+Database docs (old studio/* docs were deleted):
+- hs/state: brands[{id,name,tagline,color,logo,accounts[{id,platform,handle,url,windsor{connector,account},buffer,status,checked}]}], targets{accountId:{followers,views,program,reqs[]}}, sprint, seo[], last_scan, settings{sidebar,glass,slots}
+- hs/metrics: accounts{accountId:{followers,views_total,posts,daily[],top[]}}, history[{date, accountId:{followers,views}}], updated_at
+- hs/content: items[{id,brand,type,title,description,yt_title,yt_description,preview{type,url},cover,thumb,media_url,story_url,buffer_asset,platforms{platform:{status,at,url,buffer_id,views,error}}}]
+Statuses: uploaded (green), scheduled (yellow), failed (red), ready (blue), script (purple, waiting for owner audio), none.
+When a video is made or scheduled: add/update its item in hs/content (read first, write with ifVersion), upload a 720p preview with upload_asset and set preview/cover.
+A daily scheduled task (8:13 AM IST) refreshes numbers, scans connections, syncs Buffer posts and writes the SEO check.
