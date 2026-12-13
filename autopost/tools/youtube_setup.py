@@ -10,7 +10,7 @@ Run:  pip install requests
       python autopost/tools/youtube_setup.py
 Sign in with the Google account that owns the channel and allow access.
 """
-import getpass
+import os
 import http.server
 import json
 import sys
@@ -20,8 +20,11 @@ import webbrowser
 
 import requests
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _ask import ask  # noqa: E402
+
 cid = input("OAuth Client ID: ").strip()
-secret = getpass.getpass("OAuth Client Secret (hidden): ").strip()
+secret = ask("OAuth Client Secret")
 PORT = 8765
 redirect = f"http://127.0.0.1:{PORT}/"
 got = {}

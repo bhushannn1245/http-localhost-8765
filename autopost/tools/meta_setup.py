@@ -11,11 +11,14 @@
 
 Nothing is saved or sent anywhere except to graph.facebook.com.
 """
-import getpass
+import os
 import json
 import sys
 
 import requests
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _ask import ask  # noqa: E402
 
 G = "https://graph.facebook.com/v27.0"
 
@@ -28,8 +31,8 @@ def get(path, **params):
 
 
 app_id = input("App ID: ").strip()
-app_secret = getpass.getpass("App Secret (hidden): ").strip()
-short = getpass.getpass("Short user token from Graph API Explorer (hidden): ").strip()
+app_secret = ask("App Secret")
+short = ask("Short user token from Graph API Explorer")
 
 long_user = get("oauth/access_token", grant_type="fb_exchange_token", client_id=app_id,
                 client_secret=app_secret, fb_exchange_token=short)["access_token"]

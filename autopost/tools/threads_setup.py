@@ -10,14 +10,17 @@ Run:  python autopost/tools/threads_setup.py
 It prints a link: open it, approve, and you land on a page that may not load. Copy the
 whole address from the browser bar and paste it here.
 """
-import getpass
+import os
 import sys
 import urllib.parse
 
 import requests
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _ask import ask  # noqa: E402
+
 app_id = input("Threads App ID (Threads use case > Settings): ").strip()
-secret = getpass.getpass("Threads App Secret (hidden): ").strip()
+secret = ask("Threads App Secret")
 redirect = "https://localhost/"
 print("\nOpen this link, approve, then copy the address you land on:\n")
 print("https://threads.net/oauth/authorize?" + urllib.parse.urlencode({
