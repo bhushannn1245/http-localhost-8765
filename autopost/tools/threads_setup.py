@@ -2,7 +2,7 @@
 """Get a 60-day Threads token and your Threads user id. Run this on YOUR computer.
 
 Before running: in your Meta app add the "Threads API" use case with the permissions
-threads_basic and threads_content_publish, add your Threads account as a Threads Tester
+threads_basic, threads_content_publish and threads_manage_insights (for followers and views), add your Threads account as a Threads Tester
 (and accept the invite in the Threads app: Settings > Account > Website permissions),
 and add https://localhost/ as a Redirect Callback URL.
 
@@ -24,7 +24,7 @@ secret = ask("Threads App Secret")
 redirect = "https://localhost/"
 print("\nOpen this link, approve, then copy the address you land on:\n")
 print("https://threads.net/oauth/authorize?" + urllib.parse.urlencode({
-    "client_id": app_id, "redirect_uri": redirect, "scope": "threads_basic,threads_content_publish", "response_type": "code"}))
+    "client_id": app_id, "redirect_uri": redirect, "scope": "threads_basic,threads_content_publish,threads_manage_insights", "response_type": "code"}))
 back = input("\nPaste the full address here: ").strip()
 code = urllib.parse.parse_qs(urllib.parse.urlparse(back).query).get("code", [""])[0].split("#")[0]
 if not code:

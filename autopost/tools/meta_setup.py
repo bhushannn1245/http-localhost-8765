@@ -3,7 +3,9 @@
 
 1. In https://developers.facebook.com/tools/explorer pick your app, add the permissions
    pages_show_list, pages_read_engagement, pages_manage_posts, instagram_basic,
-   instagram_content_publish, business_management, then press "Generate Access Token".
+   instagram_content_publish, business_management, read_insights and
+   instagram_manage_insights (the last two give the dashboard its views numbers),
+   then press "Generate Access Token".
 2. Run:  python autopost/tools/meta_setup.py
    It asks for your App ID, App Secret and that short token (typing is hidden), and prints
    every Page you manage with its linked Instagram account and a Page token that does not

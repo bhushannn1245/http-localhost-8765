@@ -53,7 +53,10 @@ jobs:
             "17 3 1 * *") MODE=refresh ;;
           esac
           [ "${{ github.event_name }}" = "push" ] && MODE=push
-          echo "mode=${MODE:-post}" >> "$GITHUB_OUTPUT"
+          MODE="${MODE:-post}"
+          # the regular posting run also refreshes the numbers once an hour
+          [ "$MODE" = "post" ] && [ "$(date -u +%M)" -lt 15 ] && MODE=post+numbers
+          echo "mode=$MODE" >> "$GITHUB_OUTPUT"
 
   run:
     needs: plan
@@ -83,8 +86,9 @@ jobs:
           A="--account $ACCOUNT_ID"
           case "${{ needs.plan.outputs.mode }}" in
             dry-run) python autopost/autopost.py $A --dry-run ;;
-            check)   python autopost/autopost.py $A --check ;;
-            push)    python autopost/autopost.py $A --check; python autopost/autopost.py $A ;;
+            check)   python autopost/autopost.py $A --check; python autopost/autopost.py $A --metrics ;;
+            push)    python autopost/autopost.py $A --check; python autopost/autopost.py $A --metrics; python autopost/autopost.py $A ;;
+            post+numbers) python autopost/autopost.py $A; python autopost/autopost.py $A --metrics ;;
             refresh)
               python autopost/autopost.py $A --refresh-threads "$RUNNER_TEMP/s.json"
               if [ -n "$GH_TOKEN" ]; then
@@ -98,11 +102,17 @@ jobs:
               rm -f "$RUNNER_TEMP/s.json" ;;
             *)       python autopost/autopost.py $A ;;
           esac
+      - name: Collect results
+        if: always()
+        run: |
+          mkdir -p "$RUNNER_TEMP/out/status" "$RUNNER_TEMP/out/metrics"
+          cp autopost/status/*.json "$RUNNER_TEMP/out/status/" 2>/dev/null || true
+          cp "autopost/metrics/$ACCOUNT_ID.json" "$RUNNER_TEMP/out/metrics/" 2>/dev/null || true
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: status-${{ matrix.id }}
-          path: autopost/status/
+          path: ${{ runner.temp }}/out/
           if-no-files-found: ignore
           retention-days: 2
 
@@ -119,7 +129,7 @@ jobs:
       - name: Save status
         run: |
           [ -d "$RUNNER_TEMP/st" ] && python3 autopost/merge_status.py "$RUNNER_TEMP/st"
-          if [ -n "$(git status --porcelain autopost/status)" ]; then
+          if [ -n "$(git status --porcelain autopost/status autopost/metrics)" ]; then
             git config user.name "PuranOjas"; git config user.email "bot@puranojas"
-            git add autopost/status && git commit -m "Autopost status" && git pull --rebase -q && git push
+            git add autopost/status autopost/metrics && git commit -m "Autopost status" && git pull --rebase -q && git push
           fi

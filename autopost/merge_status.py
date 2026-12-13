@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Merge the status files from the per-account jobs into autopost/status.
+"""Merge the status and numbers files from the per-account jobs into autopost/status.
 
 Usage: python autopost/merge_status.py <folder with one sub-folder per account: status-<id>/>
 Each job only changes its own account's entries, so those are copied over the repo's copy.
@@ -18,9 +18,15 @@ def load(p, default):
         return default
 
 
+METRICS = Path(__file__).resolve().parent / "metrics"
 for d in sorted(Path(sys.argv[1]).glob("status-*")):
     aid = d.name[len("status-"):]
-    for f in d.glob("*.json"):
+    m = d / "metrics" / f"{aid}.json"
+    if m.exists():
+        METRICS.mkdir(parents=True, exist_ok=True)
+        (METRICS / m.name).write_bytes(m.read_bytes())
+        print("saved numbers", aid)
+    for f in (d / "status").glob("*.json"):
         new, dst = load(f, {}), STATUS / f.name
         base = load(dst, {})
         if f.name == "_check.json":
