@@ -207,12 +207,12 @@ def check_tokens(accounts, sec):
             elif p == "threads":
                 me = check(requests.get(f"{THREADS}/me", timeout=TIMEOUT, params={"fields": "id,username", "access_token": tok}))
                 log(f"{aid:<14} {p:<10} ok as @{me.get('username')} (long-lived tokens last 60 days: refresh monthly)")
-            else:
-                app = f"{sec.get('meta_app_id', '')}|{sec.get('meta_app_secret', '')}"
-                d = check(requests.get(f"{GRAPH}/debug_token", timeout=TIMEOUT, params={"input_token": tok, "access_token": app})).get("data", {})
-                exp = d.get("expires_at") or 0
-                when = "never expires" if not exp else "expires " + dt.datetime.fromtimestamp(exp, dt.timezone.utc).strftime("%d %b %Y")
-                log(f"{aid:<14} {p:<10} {'ok' if d.get('is_valid') else 'NOT VALID'} ({when})")
+            elif p == "facebook":
+                me = check(requests.get(f"{GRAPH}/{acc['page_id']}", timeout=TIMEOUT, params={"fields": "id,name", "access_token": tok}))
+                log(f"{aid:<14} {p:<10} ok as {me.get('name')} (Page key)")
+            elif p == "instagram":
+                me = check(requests.get(f"{GRAPH}/{acc['ig_user_id']}", timeout=TIMEOUT, params={"fields": "id,username", "access_token": tok}))
+                log(f"{aid:<14} {p:<10} ok as @{me.get('username')}")
         except (PostError, requests.RequestException) as e:
             log(f"{aid:<14} {p:<10} FAILED: {e}")
 
