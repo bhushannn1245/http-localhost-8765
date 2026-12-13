@@ -45,7 +45,7 @@ srv = http.server.HTTPServer(("127.0.0.1", PORT), H)
 threading.Thread(target=srv.handle_request, daemon=True).start()
 url = "https://accounts.google.com/o/oauth2/v2/auth?" + urllib.parse.urlencode({
     "client_id": cid, "redirect_uri": redirect, "response_type": "code", "access_type": "offline", "prompt": "consent",
-    "scope": "https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly"})
+    "scope": "https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly https://www.googleapis.com/auth/youtube.force-ssl"})
 print("Opening your browser. If it does not open, visit:\n" + url)
 webbrowser.open(url)
 while "code" not in got and "error" not in got:

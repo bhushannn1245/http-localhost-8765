@@ -17,6 +17,7 @@ on:
       - "autopost/accounts.json"
       - "autopost/queue/**"
       - "autopost/check_request.json"
+      - "autopost/seo/apply.json"
   workflow_dispatch:
     inputs:
       mode:
@@ -86,8 +87,8 @@ jobs:
           A="--account $ACCOUNT_ID"
           case "${{ needs.plan.outputs.mode }}" in
             dry-run) python autopost/autopost.py $A --dry-run ;;
-            check)   python autopost/autopost.py $A --check; python autopost/autopost.py $A --metrics ;;
-            push)    python autopost/autopost.py $A --check; python autopost/autopost.py $A --metrics; python autopost/autopost.py $A ;;
+            check)   python autopost/autopost.py $A --check; python autopost/autopost.py $A --metrics; python autopost/autopost.py $A --seo ;;
+            push)    python autopost/autopost.py $A --check; python autopost/autopost.py $A --metrics; python autopost/autopost.py $A --seo; python autopost/autopost.py $A ;;
             post+numbers) python autopost/autopost.py $A; python autopost/autopost.py $A --metrics ;;
             refresh)
               python autopost/autopost.py $A --refresh-threads "$RUNNER_TEMP/s.json"
@@ -105,7 +106,8 @@ jobs:
       - name: Collect results
         if: always()
         run: |
-          mkdir -p "$RUNNER_TEMP/out/status" "$RUNNER_TEMP/out/metrics"
+          mkdir -p "$RUNNER_TEMP/out/status" "$RUNNER_TEMP/out/metrics" "$RUNNER_TEMP/out/seo"
+          cp "autopost/seo/log/$ACCOUNT_ID.json" "$RUNNER_TEMP/out/seo/" 2>/dev/null || true
           cp autopost/status/*.json "$RUNNER_TEMP/out/status/" 2>/dev/null || true
           cp "autopost/metrics/$ACCOUNT_ID.json" "$RUNNER_TEMP/out/metrics/" 2>/dev/null || true
       - uses: actions/upload-artifact@v4
@@ -129,7 +131,7 @@ jobs:
       - name: Save status
         run: |
           [ -d "$RUNNER_TEMP/st" ] && python3 autopost/merge_status.py "$RUNNER_TEMP/st"
-          if [ -n "$(git status --porcelain autopost/status autopost/metrics)" ]; then
+          if [ -n "$(git status --porcelain autopost/status autopost/metrics autopost/seo/log)" ]; then
             git config user.name "PuranOjas"; git config user.email "bot@puranojas"
-            git add autopost/status autopost/metrics && git commit -m "Autopost status" && git pull --rebase -q && git push
+            git add -A autopost && git commit -m "Autopost status" && git pull --rebase -q && git push
           fi

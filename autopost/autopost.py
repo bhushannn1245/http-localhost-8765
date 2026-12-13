@@ -317,7 +317,7 @@ def fetch_metrics(acc, tok):
         if ids:
             vids = check(requests.get(f"{YT}/videos", timeout=TIMEOUT, headers=H,
                                       params={"part": "snippet,statistics", "id": ",".join(ids)})).get("items", [])
-            m["top"] = sorted(({"title": v["snippet"]["title"], "views": int(v["statistics"].get("viewCount", 0)),
+            m["top"] = sorted(({"id": v["id"], "title": v["snippet"]["title"], "views": int(v["statistics"].get("viewCount", 0)),
                                 "likes": int(v["statistics"].get("likeCount", 0)), "url": f"https://youtube.com/shorts/{v['id']}",
                                 "date": v["snippet"]["publishedAt"][:10]} for v in vids), key=lambda x: -x["views"])[:20]
     elif p == "instagram":
@@ -337,7 +337,7 @@ def fetch_metrics(acc, tok):
                 except PostError:
                     views_ok = False
                     need("views", "instagram_manage_insights")
-            top.append({"title": (x.get("caption") or "").split("\n")[0][:80], "views": v, "likes": x.get("like_count"),
+            top.append({"id": x["id"], "title": (x.get("caption") or "").split("\n")[0][:80], "views": v, "likes": x.get("like_count"),
                         "url": x.get("permalink"), "date": (x.get("timestamp") or "")[:10]})
         m["top"] = sorted(top, key=lambda t: -(t["views"] or 0))[:20]
         if views_ok:
@@ -401,6 +401,83 @@ def save_metrics(accounts, sec):
         save_json(METRICS / f"{acc['id']}.json", m)
 
 
+
+# ---------------------------------------------------------------- SEO updates on live videos
+SEO = ROOT / "seo"
+
+
+def apply_seo(accounts, sec):
+    """Apply the changes listed in autopost/seo/apply.json (written by the daily SEO check)
+    and log every result to autopost/seo/log/<account>.json for the dashboard report.
+    Each change has an id and is applied once. YouTube: title/description/tags. Facebook: description.
+    Instagram and Threads cannot be edited after posting: those are logged as such."""
+    changes = (load_json(SEO / "apply.json", {}) or {}).get("changes", [])
+    toks = sec.get("tokens", {})
+    by_id = {a["id"]: a for a in accounts}
+    for acc_id in {c.get("account") for c in changes}:
+        acc = by_id.get(acc_id)
+        if not acc:
+            continue
+        logf = SEO / "log" / f"{acc_id}.json"
+        log_ = load_json(logf, {"account": acc_id, "entries": []})
+        done = {e["id"] for e in log_["entries"]}
+        tok = toks.get(acc_id)
+        for c in changes:
+            if c.get("account") != acc_id or c.get("id") in done:
+                continue
+            e = {"id": c["id"], "at": now().isoformat(timespec="seconds"), "brand": acc.get("brand"), "account": acc_id,
+                 "platform": acc["platform"], "video": c.get("video"), "media_id": c.get("media_id"),
+                 "reason": c.get("reason"), "views": c.get("views"), "changed": []}
+            try:
+                if not tok and c.get("kind") != "next_posts":
+                    raise PostError(f"no key: add the GitHub secret {secret_name(acc_id)}")
+                p = acc["platform"]
+                if c.get("kind") == "next_posts":
+                    # platforms that cannot edit live posts: the better caption/hashtags go into upcoming posts
+                    e.update(result="next posts", note=str(c.get("note", ""))[:300])
+                    log(f"SEO {acc_id} {c.get('video')}: noted for next posts")
+                    log_["entries"].append(e)
+                    continue
+                if p == "youtube":
+                    tk = yt_access_token(tok)
+                    H = {"Authorization": f"Bearer {tk}"}
+                    YT = "https://www.googleapis.com/youtube/v3/videos"
+                    v = check(requests.get(YT, timeout=TIMEOUT, headers=H, params={"part": "snippet", "id": c["media_id"]})).get("items", [])
+                    if not v:
+                        raise PostError("video not found on this channel")
+                    sn = v[0]["snippet"]
+                    new = {"title": sn["title"], "description": sn.get("description", ""), "tags": sn.get("tags", []),
+                           "categoryId": sn.get("categoryId", "27")}
+                    for k in ("title", "description", "tags"):
+                        if c.get(k):
+                            if k == "title":
+                                e["old_title"] = sn["title"]
+                            new[k] = c[k][:100] if k == "title" else c[k]
+                            e["changed"].append(k)
+                    if "defaultLanguage" in sn:
+                        new["defaultLanguage"] = sn["defaultLanguage"]
+                    check(requests.put(f"{YT}?part=snippet", timeout=TIMEOUT, headers=H, json={"id": c["media_id"], "snippet": new}))
+                    e["new_title"] = new["title"]
+                elif p == "facebook":
+                    if not c.get("description"):
+                        raise PostError("nothing to change: Facebook only allows the description")
+                    check(requests.post(f"{GRAPH}/{c['media_id']}", timeout=TIMEOUT, data={"description": c["description"], "access_token": tok}))
+                    e["changed"].append("description")
+                else:
+                    raise PostError(f"{p} does not allow editing after posting: improved captions go into the next posts")
+                e["result"] = "updated"
+                log(f"SEO {acc_id} {c.get('video')}: updated {', '.join(e['changed'])}")
+            except (PostError, requests.RequestException, KeyError) as ex:
+                msg = str(ex)[:300]
+                if "insufficient" in msg.lower() or "scope" in msg.lower() or "403" in msg:
+                    msg += " (the YouTube key needs the youtube.force-ssl permission: run add_account.py for this account again)" if acc["platform"] == "youtube" else ""
+                e.update(result="skipped" if "does not allow" in msg else "failed", error=msg)
+                log(f"SEO {acc_id} {c.get('video')}: {e['result']}: {msg}")
+            log_["entries"].append(e)
+        log_["entries"] = log_["entries"][-500:]
+        save_json(logf, log_)
+
+
 # ---------------------------------------------------------------- main
 def main():
     ap = argparse.ArgumentParser()
@@ -408,6 +485,7 @@ def main():
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--only", help="post only this queue id")
     ap.add_argument("--account", help="work on this account id only")
+    ap.add_argument("--seo", action="store_true", help="apply autopost/seo/apply.json and log the results")
     ap.add_argument("--metrics", action="store_true", help="save followers/views from the official APIs to autopost/metrics")
     ap.add_argument("--refresh-threads", metavar="OUT", help="refresh Threads tokens and write the new secrets JSON to OUT")
     args = ap.parse_args()
@@ -422,6 +500,9 @@ def main():
         return
     if args.metrics:
         save_metrics(accounts, sec)
+        return
+    if args.seo:
+        apply_seo(accounts, sec)
         return
     if args.refresh_threads:
         # Writes {secret name: new value} for every secret that changed; the workflow saves them.

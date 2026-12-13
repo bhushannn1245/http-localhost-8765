@@ -26,6 +26,11 @@ for d in sorted(Path(sys.argv[1]).glob("status-*")):
         METRICS.mkdir(parents=True, exist_ok=True)
         (METRICS / m.name).write_bytes(m.read_bytes())
         print("saved numbers", aid)
+    lg = d / "seo" / f"{aid}.json"
+    if lg.exists():
+        (METRICS.parent / "seo" / "log").mkdir(parents=True, exist_ok=True)
+        (METRICS.parent / "seo" / "log" / lg.name).write_bytes(lg.read_bytes())
+        print("saved SEO log", aid)
     for f in (d / "status").glob("*.json"):
         new, dst = load(f, {}), STATUS / f.name
         base = load(dst, {})
