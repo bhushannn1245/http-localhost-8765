@@ -61,12 +61,22 @@ def save_json(p, data):
 
 def secrets():
     raw = os.environ.get("AUTOPOST_SECRETS", "").strip()
-    if not raw:
-        return {}
     try:
-        return json.loads(raw)
+        sec = json.loads(raw) if raw else {}
     except json.JSONDecodeError as e:
         sys.exit(f"AUTOPOST_SECRETS is not valid JSON: {e}")
+    sec.setdefault("tokens", {})
+    # AUTOPOST_YOUTUBE: the youtube_setup.py file as is (for po-yt), or {"<account id>": {...}, ...}
+    yt = os.environ.get("AUTOPOST_YOUTUBE", "").strip()
+    if yt:
+        try:
+            y = json.loads(yt)
+        except json.JSONDecodeError as e:
+            sys.exit(f"AUTOPOST_YOUTUBE is not valid JSON: {e}")
+        if "refresh_token" in y:
+            y = {"po-yt": y}
+        sec["tokens"].update(y)
+    return sec
 
 
 def check(r):
