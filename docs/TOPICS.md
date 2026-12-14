@@ -15,3 +15,4 @@
 - 2026-12-14 (script A, planned): Vivah Panchami - why many families avoid weddings on Ram-Sita's wedding day (Mithila/Nepal belief; Sita's hardships). Source: Valmiki Ramayana Bala, Ayodhya, Aranya, Yuddha, Uttara Kanda; folk tradition.
 - 2026-12-14 (script B, planned): Kumbhakarna's sleep boon - Saraswati on his tongue. Source: Valmiki Ramayana Uttara Kanda 10; Yuddha Kanda 61, 63, 67.
 - 2026-12-15 (script C, planned): Kartikeya and Tarakasura - the child commander of the gods (Skanda Shashti). Source: Shiva Purana Rudra Samhita Kumara Khanda; Skanda Purana.
+- 2026-12-14 (script D, planned for tonight): Khandoba / Martanda Bhairava and the demons Mani and Malla - why Shiva is called Malhari (Champa Shashti eve). Source: Malhari Mahatmya.
