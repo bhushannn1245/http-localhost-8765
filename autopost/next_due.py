@@ -20,10 +20,10 @@ for qf in sorted((ROOT / "queue").glob("*.json")):
         st = {}
     left = [t for t in q.get("targets", {}) if (st.get(t) or {}).get("status") != "posted"
             and (st.get(t) or {}).get("tries", 0) < 3]
-    if not left:
-        continue
-    due = dt.datetime.fromisoformat(q["due"].replace("Z", "+00:00"))
-    secs = max(0, int((due - now).total_seconds()))
-    best = secs if best is None else min(best, secs)
+    for t in left:
+        d = q["targets"][t].get("due") or q["due"]
+        due = max(dt.datetime.fromisoformat(d.replace("Z", "+00:00")), dt.datetime.fromisoformat(q["due"].replace("Z", "+00:00")))
+        secs = max(0, int((due - now).total_seconds()))
+        best = secs if best is None else min(best, secs)
 if best is not None:
     print(best)

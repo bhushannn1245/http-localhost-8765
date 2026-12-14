@@ -13,7 +13,8 @@ Status:  autopost/status/<post-id>.json  what happened per account (written by t
 A target that is already "posted" is never posted again, so the script is safe to rerun.
 
 Usage:
-  python autopost/autopost.py            post everything that is due
+  python autopost/autopost.py            post everything that is due ("due" per video; a target's own
+                                         "due" lets each platform post at its own peak time)
   python autopost/autopost.py --dry-run  show what would be posted, call nothing
   python autopost/autopost.py --check    check every account's token and print expiry
 """
@@ -548,6 +549,8 @@ def main():
                 continue
             if done.get("tries", 0) >= 3:
                 continue  # stop retrying after 3 failures; fix and reset in status to try again
+            if t.get("due") and dt.datetime.fromisoformat(t["due"]) > now():
+                continue  # this platform has its own (later) peak time
             p = acc["platform"]
             if args.dry_run:
                 log(f"[dry run] {pid} -> {aid} ({p}) {post['video_url']}")
