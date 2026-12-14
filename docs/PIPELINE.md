@@ -1,5 +1,13 @@
 # PuranOjas pipeline (source of truth for scheduled runs)
 
+## Windsor removed (owner rule 14 Dec 2026) - read first
+Do NOT use the Windsor.ai connector for anything (numbers, posting, scheduling, SEO edits). Use:
+- Numbers: autopost/metrics/<account>.json (official APIs, refreshed by the GitHub run; push autopost/check_request.json to refresh).
+- Posting/scheduling: Buffer (YouTube max 2 a day on the free plan, Instagram, Facebook; max 10 scheduled) and the GitHub autopost queue + timer (Threads, and Instagram/Facebook beyond Buffer's limit). Each queue target can have its own "due" time.
+- YouTube beyond 2 Shorts a day: the official API uploads stay private until Google's API audit; until then keep YouTube to 2 Shorts a day (or the owner publishes extra ones by hand).
+- SEO edits on live videos: autopost/seo/apply.json (YouTube needs the force-ssl key: add_account.py po-yt youtube).
+Older sections below that mention Windsor are out of date.
+
 Channel PuranOjas: Hindi mythology, global audience. Style rules: docs/STYLE.md (follow exactly).
 Accounts (Windsor.ai for Social Media connector): YouTube 182964 · Instagram 17841474055112705 · Facebook page 1472760922591382 · Threads 41209539291970441. Snapchat: manual only.
 Voice: ElevenLabs Viraj (voice_id 3AMU7jXQuQa3oRvRqUmb), model eleven_v4, 1 take. If remaining credits < cost of the job, use the offline Kokoro voice (kokoro-onnx, hm_omega) instead and say so.
