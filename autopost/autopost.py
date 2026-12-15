@@ -374,7 +374,8 @@ def fetch_metrics(acc, tok):
                 m["views_total"] = sum(d["views"] for d in m["daily"])
                 got = True
                 break
-            except PostError:
+            except PostError as e:
+                m.setdefault("notes", []).append(f"{metric}: {str(e)[:160]}")
                 continue
         if not got:
             need("views", "read_insights")
@@ -383,7 +384,8 @@ def fetch_metrics(acc, tok):
             try:
                 rows = check(requests.get(f"{GRAPH}/{pg}/{edge}", timeout=TIMEOUT, params={
                     "fields": "id,title,description,permalink_url,created_time", "limit": 30, "access_token": tok})).get("data", [])
-            except PostError:
+            except PostError as e:
+                m.setdefault("notes", []).append(f"{edge}: {str(e)[:160]}")
                 continue
             for x in rows:
                 if x["id"] in seen:
@@ -403,8 +405,9 @@ def fetch_metrics(acc, tok):
                                 row["views"] = ival(val)
                             elif isinstance(val, dict):
                                 row["likes"] = sum(ival(v) or 0 for v in val.values())
-                    except PostError:
+                    except PostError as e:
                         ok = False
+                        m.setdefault("notes", []).append(f"video_insights: {str(e)[:160]}")
                         need("video views", "read_insights")
                 vids.append(row)
     elif p == "threads":
