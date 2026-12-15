@@ -396,19 +396,20 @@ def fetch_metrics(acc, tok):
                        "url": ("https://www.facebook.com" + x["permalink_url"]) if str(x.get("permalink_url", "")).startswith("/") else x.get("permalink_url"),
                        "date": (x.get("created_time") or "")[:10], "at": x.get("created_time")}
                 if ok:
-                    try:
-                        ins = check(requests.get(f"{GRAPH}/{x['id']}/video_insights", timeout=TIMEOUT, params={
-                            "metric": "total_video_views,total_video_reactions_by_type_total", "access_token": tok}))
+                    for metrics in ("fb_reels_total_plays,post_video_likes_by_reaction_type", "blue_reels_play_count", "total_video_views,total_video_reactions_by_type_total"):
+                        try:
+                            ins = check(requests.get(f"{GRAPH}/{x['id']}/video_insights", timeout=TIMEOUT, params={"metric": metrics, "access_token": tok}))
+                        except PostError as e:
+                            m.setdefault("notes", []).append(f"video_insights {metrics}: {str(e)[:120]}")
+                            continue
                         for dd in ins.get("data", []):
                             val = ((dd.get("values") or [{}])[0]).get("value")
-                            if dd["name"] == "total_video_views":
+                            if dd["name"] in ("fb_reels_total_plays", "blue_reels_play_count", "total_video_views") and val is not None and row["views"] is None:
                                 row["views"] = ival(val)
                             elif isinstance(val, dict):
                                 row["likes"] = sum(ival(v) or 0 for v in val.values())
-                    except PostError as e:
-                        ok = False
-                        m.setdefault("notes", []).append(f"video_insights: {str(e)[:160]}")
-                        need("video views", "read_insights")
+                        if row["views"] is not None:
+                            break
                 vids.append(row)
     elif p == "threads":
         fill_ids(acc, tok)
