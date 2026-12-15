@@ -1,11 +1,16 @@
 {
   "platform": "facebook",
-  "fetched_at": "2026-12-15T10:34:52+00:00",
+  "fetched_at": "2026-12-15T10:36:33+00:00",
   "missing": [
     "views (needs the read_insights permission)"
   ],
   "name": "PuranOjas",
   "followers": 1,
+  "notes": [
+    "page_media_view: HTTP 400: (#190) This method must be called with a Page Access Token",
+    "page_video_views: HTTP 400: (#190) This method must be called with a Page Access Token",
+    "video_reels: HTTP 400: Invalid OAuth 2.0 Access Token"
+  ],
   "video_hist": {},
   "videos": [],
   "top": []
