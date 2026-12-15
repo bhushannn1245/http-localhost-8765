@@ -291,8 +291,10 @@ METRICS = ROOT / "metrics"
 
 
 def fetch_metrics(acc, tok):
-    """Followers, views and top posts from the official API. Anything the key's permissions do
-    not allow is listed under "missing" instead of failing the whole account."""
+    """Followers, views and per-video numbers from the official API. Anything the key's
+    permissions do not allow is listed under "missing" instead of failing the whole account.
+    "videos" holds every recent video with its full title/caption so the dashboard can check
+    SEO and spot low views; "top" is kept for older dashboards."""
     p = acc["platform"]
     m = {"platform": p, "fetched_at": now().isoformat(timespec="seconds"), "missing": []}
     day = dt.timedelta(days=1)
@@ -300,8 +302,16 @@ def fetch_metrics(acc, tok):
     since = until - 30 * day
 
     def need(what, perm):
-        m["missing"].append(f"{what} (needs the {perm} permission)")
+        if not any(perm in x for x in m["missing"]):
+            m["missing"].append(f"{what} (needs the {perm} permission)")
 
+    def ival(x):
+        try:
+            return int(x)
+        except (TypeError, ValueError):
+            return None
+
+    vids = []
     if p == "youtube":
         tk = yt_access_token(tok)
         H = {"Authorization": f"Bearer {tk}"}
@@ -316,33 +326,37 @@ def fetch_metrics(acc, tok):
                                    params={"part": "contentDetails", "playlistId": up, "maxResults": 50})).get("items", [])
         ids = [i["contentDetails"]["videoId"] for i in items]
         if ids:
-            vids = check(requests.get(f"{YT}/videos", timeout=TIMEOUT, headers=H,
-                                      params={"part": "snippet,statistics", "id": ",".join(ids)})).get("items", [])
-            m["top"] = sorted(({"id": v["id"], "title": v["snippet"]["title"], "views": int(v["statistics"].get("viewCount", 0)),
-                                "likes": int(v["statistics"].get("likeCount", 0)), "url": f"https://youtube.com/shorts/{v['id']}",
-                                "date": v["snippet"]["publishedAt"][:10]} for v in vids), key=lambda x: -x["views"])[:20]
+            for v in check(requests.get(f"{YT}/videos", timeout=TIMEOUT, headers=H,
+                                        params={"part": "snippet,statistics,status", "id": ",".join(ids)})).get("items", []):
+                sn, s2 = v["snippet"], v["statistics"]
+                vids.append({"id": v["id"], "title": sn.get("title", ""), "text": sn.get("description", ""), "tags": sn.get("tags", []),
+                             "views": ival(s2.get("viewCount")), "likes": ival(s2.get("likeCount")), "comments": ival(s2.get("commentCount")),
+                             "privacy": (v.get("status") or {}).get("privacyStatus"),
+                             "url": f"https://youtube.com/shorts/{v['id']}", "date": sn["publishedAt"][:10], "at": sn["publishedAt"]})
     elif p == "instagram":
         fill_ids(acc, tok)
         ig = acc["ig_user_id"]
         me = check(requests.get(f"{GRAPH}/{ig}", timeout=TIMEOUT, params={"fields": "username,followers_count,media_count", "access_token": tok}))
         m.update(name="@" + str(me.get("username")), followers=int(me.get("followers_count", 0)), posts=int(me.get("media_count", 0)))
         media = check(requests.get(f"{GRAPH}/{ig}/media", timeout=TIMEOUT, params={
-            "fields": "id,caption,permalink,timestamp,like_count,comments_count", "limit": 30, "access_token": tok})).get("data", [])
-        top, views_ok = [], True
+            "fields": "id,caption,permalink,timestamp,like_count,comments_count,media_product_type", "limit": 30, "access_token": tok})).get("data", [])
+        ok = True
         for x in media:
-            v = None
-            if views_ok:
+            cap = x.get("caption") or ""
+            row = {"id": x["id"], "title": cap.split("\n")[0][:100], "text": cap, "views": None, "likes": x.get("like_count"),
+                   "comments": x.get("comments_count"), "url": x.get("permalink"), "date": (x.get("timestamp") or "")[:10], "at": x.get("timestamp")}
+            if ok:
                 try:
-                    ins = check(requests.get(f"{GRAPH}/{x['id']}/insights", timeout=TIMEOUT, params={"metric": "views", "access_token": tok}))
-                    v = int(((ins.get("data") or [{}])[0].get("values") or [{}])[0].get("value", 0))
+                    ins = check(requests.get(f"{GRAPH}/{x['id']}/insights", timeout=TIMEOUT, params={
+                        "metric": "views,reach,shares,saved", "access_token": tok}))
+                    for d in ins.get("data", []):
+                        row[{"saved": "saves"}.get(d["name"], d["name"])] = ival(((d.get("values") or [{}])[0]).get("value"))
                 except PostError:
-                    views_ok = False
+                    ok = False
                     need("views", "instagram_manage_insights")
-            top.append({"id": x["id"], "title": (x.get("caption") or "").split("\n")[0][:80], "views": v, "likes": x.get("like_count"),
-                        "url": x.get("permalink"), "date": (x.get("timestamp") or "")[:10]})
-        m["top"] = sorted(top, key=lambda t: -(t["views"] or 0))[:20]
-        if views_ok:
-            m["views_total"] = sum(t["views"] or 0 for t in top)
+            vids.append(row)
+        if ok and vids:
+            m["views_total"] = sum(v["views"] or 0 for v in vids)
     elif p == "facebook":
         fill_ids(acc, tok)
         pg = acc["page_id"]
@@ -364,6 +378,35 @@ def fetch_metrics(acc, tok):
                 continue
         if not got:
             need("views", "read_insights")
+        seen, ok = set(), True
+        for edge in ("video_reels", "videos"):
+            try:
+                rows = check(requests.get(f"{GRAPH}/{pg}/{edge}", timeout=TIMEOUT, params={
+                    "fields": "id,title,description,permalink_url,created_time", "limit": 30, "access_token": tok})).get("data", [])
+            except PostError:
+                continue
+            for x in rows:
+                if x["id"] in seen:
+                    continue
+                seen.add(x["id"])
+                d = x.get("description") or ""
+                row = {"id": x["id"], "title": x.get("title") or d.split("\n")[0][:100], "text": d, "views": None,
+                       "url": ("https://www.facebook.com" + x["permalink_url"]) if str(x.get("permalink_url", "")).startswith("/") else x.get("permalink_url"),
+                       "date": (x.get("created_time") or "")[:10], "at": x.get("created_time")}
+                if ok:
+                    try:
+                        ins = check(requests.get(f"{GRAPH}/{x['id']}/video_insights", timeout=TIMEOUT, params={
+                            "metric": "total_video_views,total_video_reactions_by_type_total", "access_token": tok}))
+                        for dd in ins.get("data", []):
+                            val = ((dd.get("values") or [{}])[0]).get("value")
+                            if dd["name"] == "total_video_views":
+                                row["views"] = ival(val)
+                            elif isinstance(val, dict):
+                                row["likes"] = sum(ival(v) or 0 for v in val.values())
+                    except PostError:
+                        ok = False
+                        need("video views", "read_insights")
+                vids.append(row)
     elif p == "threads":
         fill_ids(acc, tok)
         me = check(requests.get(f"{THREADS}/me", timeout=TIMEOUT, params={"fields": "username", "access_token": tok}))
@@ -381,9 +424,41 @@ def fetch_metrics(acc, tok):
         except PostError:
             need("followers and views", "threads_manage_insights")
         posts = check(requests.get(f"{THREADS}/me/threads", timeout=TIMEOUT, params={
-            "fields": "text,permalink,timestamp", "limit": 25, "access_token": tok})).get("data", [])
+            "fields": "id,text,permalink,timestamp,media_type", "limit": 25, "access_token": tok})).get("data", [])
         m["posts"] = len(posts)
-        m["top"] = [{"title": (x.get("text") or "").split("\n")[0][:80], "url": x.get("permalink"), "date": (x.get("timestamp") or "")[:10]} for x in posts]
+        ok = True
+        for x in posts:
+            t = x.get("text") or ""
+            row = {"id": x["id"], "title": t.split("\n")[0][:100], "text": t, "views": None, "url": x.get("permalink"),
+                   "date": (x.get("timestamp") or "")[:10], "at": x.get("timestamp"), "video": x.get("media_type") == "VIDEO"}
+            if ok:
+                try:
+                    ins = check(requests.get(f"{THREADS}/{x['id']}/insights", timeout=TIMEOUT, params={
+                        "metric": "views,likes,replies,reposts,shares", "access_token": tok}))
+                    for d in ins.get("data", []):
+                        v = ((d.get("values") or [{}])[0]).get("value") if d.get("values") else (d.get("total_value") or {}).get("value")
+                        row[{"replies": "comments"}.get(d["name"], d["name"])] = ival(v)
+                except PostError:
+                    ok = False
+                    need("post views", "threads_manage_insights")
+            vids.append(row)
+
+    # keep a small views history per video, so the dashboard can show how each one is growing
+    old = load_json(METRICS / f"{acc['id']}.json", {}) or {}
+    hist = old.get("video_hist") or {}
+    stamp = now().isoformat(timespec="minutes")
+    for v in vids:
+        if v.get("views") is None:
+            continue
+        h = [x for x in hist.get(v["id"], []) if x[0][:13] != stamp[:13]]
+        h.append([stamp, v["views"]])
+        hist[v["id"]] = h[-30:]
+    keep = {v["id"] for v in vids}
+    m["video_hist"] = {k: h for k, h in hist.items() if k in keep}
+    vids.sort(key=lambda v: v.get("at") or "", reverse=True)
+    m["videos"] = vids
+    m["top"] = sorted(({k: v[k] for k in ("id", "title", "views", "likes", "url", "date") if k in v} for v in vids),
+                      key=lambda x: -(x.get("views") or 0))[:20]
     return m
 
 
