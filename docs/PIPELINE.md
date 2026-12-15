@@ -1,5 +1,14 @@
 # PuranOjas pipeline (source of truth for scheduled runs)
 
+## MANUAL UPLOADING (owner rule 15 Dec 2026) - read first, overrides everything below
+The owner uploads every video by hand. Never post, schedule or edit anything on any social platform
+(no Buffer, no GitHub autopost queue, no API uploads, no SEO edits on live videos, no Windsor).
+When a video is ready: save it full quality to the owner's PC folder G:\Download\Mythology\Ready for upload
+(file name "<Brand> - <Title>.mp4"), add it to the dashboard Manual section with a preview, a download
+and a complete SEO pack per social media (YouTube, Instagram, Facebook, Threads, Snapchat: title,
+caption/description, keywords, exactly 5 strong hashtags). The owner presses "Submitted" per platform.
+GitHub only reads numbers once a day (autopost/metrics) for the dashboard insights.
+
 ## Windsor removed (owner rule 14 Dec 2026) - read first
 Do NOT use the Windsor.ai connector for anything (numbers, posting, scheduling, SEO edits). Use:
 - Numbers: autopost/metrics/<account>.json (official APIs, refreshed by the GitHub run; push autopost/check_request.json to refresh).

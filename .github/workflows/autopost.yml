@@ -8,16 +8,12 @@ name: Autopost
 # at once (key check, then anything due).
 on:
   schedule:
-    - cron: "*/15 * * * *"
     - cron: "17 3 1 * *"   # 1st of each month, 08:47 IST: renew Threads keys
-    - cron: "41 2 * * *"   # every day, 08:11 IST: test every key for the dashboard
+    - cron: "41 2 * * *"   # every day, 08:11 IST: read numbers for the dashboard (insights only)
   push:
     branches: [main]
     paths:
-      - "autopost/accounts.json"
-      - "autopost/queue/**"
       - "autopost/check_request.json"
-      - "autopost/seo/apply.json"
   workflow_dispatch:
     inputs:
       mode:
@@ -48,15 +44,15 @@ jobs:
                   for a in accs if a.get("enabled", True) and re.fullmatch(r"[A-Za-z0-9_-]{1,40}", a["id"])]
           print("accounts=" + json.dumps(rows))
           PY
+          # Manual uploading since 15 Dec 2026: no automatic posting. Only key checks + numbers.
           MODE="${{ github.event.inputs.mode }}"
           case "${{ github.event.schedule }}" in
             "41 2 * * *") MODE=check ;;
             "17 3 1 * *") MODE=refresh ;;
           esac
-          [ "${{ github.event_name }}" = "push" ] && MODE=push
-          MODE="${MODE:-post}"
-          # the regular posting run also refreshes the numbers once an hour
-          [ "$MODE" = "post" ] && [ "$(date -u +%M)" -lt 15 ] && MODE=post+numbers
+          [ "${{ github.event_name }}" = "push" ] && MODE=check
+          MODE="${MODE:-check}"
+          case "$MODE" in post|push|post+numbers) MODE=check ;; esac
           echo "mode=$MODE" >> "$GITHUB_OUTPUT"
 
   run:
@@ -87,7 +83,7 @@ jobs:
           A="--account $ACCOUNT_ID"
           case "${{ needs.plan.outputs.mode }}" in
             dry-run) python autopost/autopost.py $A --dry-run ;;
-            check)   python autopost/autopost.py $A --check; python autopost/autopost.py $A --metrics; python autopost/autopost.py $A --seo ;;
+            check)   python autopost/autopost.py $A --check; python autopost/autopost.py $A --metrics ;;
             push)    python autopost/autopost.py $A --check; python autopost/autopost.py $A --metrics; python autopost/autopost.py $A --seo; python autopost/autopost.py $A ;;
             post+numbers) python autopost/autopost.py $A; python autopost/autopost.py $A --metrics ;;
             refresh)
