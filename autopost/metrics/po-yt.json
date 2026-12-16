@@ -1,10 +1,10 @@
 {
   "platform": "youtube",
-  "fetched_at": "2026-12-15T22:09:00+00:00",
+  "fetched_at": "2026-12-16T13:44:33+00:00",
   "missing": [],
   "name": "PuranOjas",
   "followers": 9,
-  "views_total": 6610,
+  "views_total": 6709,
   "posts": 10,
   "video_hist": {
     "db9dnBKv9Nc": [
@@ -19,6 +19,10 @@
       [
         "2026-12-15T22:09+00:00",
         449
+      ],
+      [
+        "2026-12-16T13:44+00:00",
+        481
       ]
     ],
     "wJPw6hAK7sU": [
@@ -32,6 +36,10 @@
       ],
       [
         "2026-12-15T22:09+00:00",
+        1221
+      ],
+      [
+        "2026-12-16T13:44+00:00",
         1221
       ]
     ],
@@ -47,6 +55,10 @@
       [
         "2026-12-15T22:09+00:00",
         0
+      ],
+      [
+        "2026-12-16T13:44+00:00",
+        0
       ]
     ],
     "4BPW8z-HiTw": [
@@ -61,6 +73,10 @@
       [
         "2026-12-15T22:09+00:00",
         1250
+      ],
+      [
+        "2026-12-16T13:44+00:00",
+        1249
       ]
     ],
     "NB7-jJWZ3m0": [
@@ -74,6 +90,10 @@
       ],
       [
         "2026-12-15T22:09+00:00",
+        1339
+      ],
+      [
+        "2026-12-16T13:44+00:00",
         1339
       ]
     ],
@@ -89,6 +109,10 @@
       [
         "2026-12-15T22:09+00:00",
         1292
+      ],
+      [
+        "2026-12-16T13:44+00:00",
+        1292
       ]
     ],
     "gp8RFwTQDTs": [
@@ -103,6 +127,10 @@
       [
         "2026-12-15T22:09+00:00",
         1134
+      ],
+      [
+        "2026-12-16T13:44+00:00",
+        1135
       ]
     ],
     "splNlUI7VbU": [
@@ -116,6 +144,10 @@
       ],
       [
         "2026-12-15T22:09+00:00",
+        3
+      ],
+      [
+        "2026-12-16T13:44+00:00",
         3
       ]
     ],
@@ -131,6 +163,10 @@
       [
         "2026-12-15T22:09+00:00",
         16
+      ],
+      [
+        "2026-12-16T13:44+00:00",
+        16
       ]
     ],
     "4NQVCmKpDJI": [
@@ -144,6 +180,10 @@
       ],
       [
         "2026-12-15T22:09+00:00",
+        2
+      ],
+      [
+        "2026-12-16T13:44+00:00",
         2
       ]
     ]
@@ -170,8 +210,8 @@
         "Skanda Shashti",
         "Yelkot Yelkot Jai Malhar"
       ],
-      "views": 449,
-      "likes": 8,
+      "views": 481,
+      "likes": 10,
       "comments": 1,
       "privacy": "public",
       "url": "https://youtube.com/shorts/db9dnBKv9Nc",
@@ -237,7 +277,7 @@
         "vivah panchami",
         "vivah panchami 2026"
       ],
-      "views": 1250,
+      "views": 1249,
       "likes": 23,
       "comments": 0,
       "privacy": "public",
@@ -323,7 +363,7 @@
         "hindu festivals",
         "puranojas"
       ],
-      "views": 1134,
+      "views": 1135,
       "likes": 3,
       "comments": 0,
       "privacy": "public",
@@ -439,7 +479,7 @@
     {
       "id": "4BPW8z-HiTw",
       "title": "How Did Sri Ram Break Shiva's Bow That 5000 Men Could Barely Pull? | Vivah Panchami #Shorts",
-      "views": 1250,
+      "views": 1249,
       "likes": 23,
       "url": "https://youtube.com/shorts/4BPW8z-HiTw",
       "date": "2026-12-12"
@@ -455,7 +495,7 @@
     {
       "id": "gp8RFwTQDTs",
       "title": "Margashirsha Thursday Mahalakshmi Vrat: Why Is Goddess Lakshmi Worshipped? 🪷 #lordkrishna #krishna",
-      "views": 1134,
+      "views": 1135,
       "likes": 3,
       "url": "https://youtube.com/shorts/gp8RFwTQDTs",
       "date": "2026-12-09"
@@ -463,8 +503,8 @@
     {
       "id": "db9dnBKv9Nc",
       "title": "Why Is Lord Shiva Called Malhari? Khandoba vs Mani-Malla | Champa Shashti Story #Shorts",
-      "views": 449,
-      "likes": 8,
+      "views": 481,
+      "likes": 10,
       "url": "https://youtube.com/shorts/db9dnBKv9Nc",
       "date": "2026-12-14"
     },
