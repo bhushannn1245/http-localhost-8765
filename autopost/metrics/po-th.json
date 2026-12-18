@@ -1,13 +1,9 @@
 {
   "platform": "threads",
-  "fetched_at": "2026-12-17T08:52:26+00:00",
+  "fetched_at": "2026-12-18T08:46:22+00:00",
   "missing": [],
   "name": "@puranojas",
   "daily": [
-    {
-      "date": "2026-11-16",
-      "views": 0
-    },
     {
       "date": "2026-11-17",
       "views": 0
@@ -127,11 +123,15 @@
     {
       "date": "2026-12-16",
       "views": 19
+    },
+    {
+      "date": "2026-12-17",
+      "views": 12
     }
   ],
-  "views_total": 40,
+  "views_total": 52,
   "followers": 0,
-  "posts": 9,
+  "posts": 12,
   "video_hist": {
     "17994982776097632": [
       [
@@ -152,6 +152,10 @@
       ],
       [
         "2026-12-17T08:52+00:00",
+        2
+      ],
+      [
+        "2026-12-18T08:46+00:00",
         2
       ]
     ],
@@ -175,6 +179,10 @@
       [
         "2026-12-17T08:52+00:00",
         0
+      ],
+      [
+        "2026-12-18T08:46+00:00",
+        0
       ]
     ],
     "18021109823951422": [
@@ -196,6 +204,10 @@
       ],
       [
         "2026-12-17T08:52+00:00",
+        0
+      ],
+      [
+        "2026-12-18T08:46+00:00",
         0
       ]
     ],
@@ -219,6 +231,10 @@
       [
         "2026-12-17T08:52+00:00",
         9
+      ],
+      [
+        "2026-12-18T08:46+00:00",
+        9
       ]
     ],
     "18102067250457781": [
@@ -240,6 +256,10 @@
       ],
       [
         "2026-12-17T08:52+00:00",
+        9
+      ],
+      [
+        "2026-12-18T08:46+00:00",
         9
       ]
     ],
@@ -263,21 +283,89 @@
       [
         "2026-12-17T08:52+00:00",
         1
+      ],
+      [
+        "2026-12-18T08:46+00:00",
+        1
       ]
     ],
     "18109024928383230": [
       [
         "2026-12-17T08:52+00:00",
         19
+      ],
+      [
+        "2026-12-18T08:46+00:00",
+        25
+      ]
+    ],
+    "17922877692524518": [
+      [
+        "2026-12-18T08:46+00:00",
+        0
+      ]
+    ],
+    "18004164552045249": [
+      [
+        "2026-12-18T08:46+00:00",
+        6
+      ]
+    ],
+    "18135880879836541": [
+      [
+        "2026-12-18T08:46+00:00",
+        0
       ]
     ]
   },
   "videos": [
     {
+      "id": "17922877692524518",
+      "title": "No one lit a fire. No one shot an arrow. Still, Arjuna's chariot burned to ash! 🔥\r",
+      "text": "No one lit a fire. No one shot an arrow. Still, Arjuna's chariot burned to ash! 🔥\r\n\r\nKrishna said: Arjuna, you get down first. Then Krishna stepped down, Hanuman vanished from the flag, and the chariot was gone in one moment.\r\n\r\nIt had stayed whole for only one reason: Krishna was sitting on it.\r\n\r\nSend this to someone who holds you when life gets hard.\r\n\r\nWho is holding the reins of your life? Comment Jai Shri Krishna 🙏\r\n\r\n#Krishna #Arjuna #Mahabharata #GitaJayanti #Reels",
+      "views": 0,
+      "url": "https://www.threads.com/@puranojas/post/DhFWMvskgf6",
+      "date": "2026-12-18",
+      "at": "2026-12-18T08:40:55+0000",
+      "video": true,
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "shares": 0
+    },
+    {
+      "id": "18004164552045249",
+      "title": "Ravana was NOT his real name! 😱\r",
+      "text": "Ravana was NOT his real name! 😱\r\n\r\nHe was Dashagriva, the one with ten heads. Then he tried to carry away Mount Kailash, and Mahadev used only his toe.\r\n\r\nOne scream gave him the name the whole world knows. Watch till the end for Nandi's curse.\r\n\r\nDid you know this Ramayana story? Comment Har Har Mahadev 🔱\r\n\r\n#Ravana #Mahadev #Ramayana #Nandi #Reels",
+      "views": 6,
+      "url": "https://www.threads.com/@puranojas/post/DhDG98WDcOw",
+      "date": "2026-12-17",
+      "at": "2026-12-17T11:49:21+0000",
+      "video": true,
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "shares": 0
+    },
+    {
+      "id": "18135880879836541",
+      "title": "Three gods came to test a mother. She turned them into babies! 👶👶👶\r",
+      "text": "Three gods came to test a mother. She turned them into babies! 👶👶👶\r\n\r\nThis is the story of Mata Anasuya, Brahma, Vishnu and Shiva, and the birth of Lord Dattatreya.\r\n\r\nShare this with a mother who can do anything.\r\n\r\nHad you heard this Datta Jayanti story before? Comment Jai Gurudev Datta 🙏\r\n\r\n#Dattatreya #DattaJayanti #Anasuya #HinduMythology #Reels",
+      "views": 0,
+      "url": "https://www.threads.com/@puranojas/post/DhC8Id-ktHu",
+      "date": "2026-12-17",
+      "at": "2026-12-17T10:14:39+0000",
+      "video": true,
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "shares": 0
+    },
+    {
       "id": "18109024928383230",
       "title": "Why do donkeys pull Surya Dev's chariot in Kharmas? 🌞",
       "text": "Why do donkeys pull Surya Dev's chariot in Kharmas? 🌞\n\nSeven tired horses. Two brave little donkeys. And a Sun that could not stop even for one moment. This is the Kharmas story from Hindu mythology.\n\nSave this and share it with someone who asks why weddings stop in Kharmas.\n\nWhat good deed will you start this month? Comment Jai Surya Dev 🙏\n\n#Kharmas #SuryaDev #HinduMythology #SanatanDharma #Reels",
-      "views": 19,
+      "views": 25,
       "url": "https://www.threads.com/@puranojas/post/DhCU-Yujlmh",
       "date": "2026-12-17",
       "at": "2026-12-17T04:32:31+0000",
@@ -396,7 +484,7 @@
     {
       "id": "18109024928383230",
       "title": "Why do donkeys pull Surya Dev's chariot in Kharmas? 🌞",
-      "views": 19,
+      "views": 25,
       "likes": 0,
       "url": "https://www.threads.com/@puranojas/post/DhCU-Yujlmh",
       "date": "2026-12-17"
@@ -418,6 +506,14 @@
       "date": "2026-12-08"
     },
     {
+      "id": "18004164552045249",
+      "title": "Ravana was NOT his real name! 😱\r",
+      "views": 6,
+      "likes": 0,
+      "url": "https://www.threads.com/@puranojas/post/DhDG98WDcOw",
+      "date": "2026-12-17"
+    },
+    {
       "id": "17994982776097632",
       "title": "A king laughed at Lord Shiva and was cursed by Goddess Parvati. 🔱",
       "views": 2,
@@ -432,6 +528,22 @@
       "likes": 1,
       "url": "https://www.threads.com/@puranojas/post/Dgrw-qzEUEt",
       "date": "2026-12-08"
+    },
+    {
+      "id": "17922877692524518",
+      "title": "No one lit a fire. No one shot an arrow. Still, Arjuna's chariot burned to ash! 🔥\r",
+      "views": 0,
+      "likes": 0,
+      "url": "https://www.threads.com/@puranojas/post/DhFWMvskgf6",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "18135880879836541",
+      "title": "Three gods came to test a mother. She turned them into babies! 👶👶👶\r",
+      "views": 0,
+      "likes": 0,
+      "url": "https://www.threads.com/@puranojas/post/DhC8Id-ktHu",
+      "date": "2026-12-17"
     },
     {
       "id": "18109354079454399",

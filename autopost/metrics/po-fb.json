@@ -1,14 +1,10 @@
 {
   "platform": "facebook",
-  "fetched_at": "2026-12-17T08:52:26+00:00",
+  "fetched_at": "2026-12-18T08:46:23+00:00",
   "missing": [],
   "name": "PuranOjas",
   "followers": 1,
   "daily": [
-    {
-      "date": "2026-11-18",
-      "views": 0
-    },
     {
       "date": "2026-11-19",
       "views": 0
@@ -124,9 +120,13 @@
     {
       "date": "2026-12-17",
       "views": 40
+    },
+    {
+      "date": "2026-12-18",
+      "views": 53
     }
   ],
-  "views_total": 1198,
+  "views_total": 1251,
   "video_hist": {
     "2710904596039780": [
       [
@@ -144,6 +144,10 @@
       [
         "2026-12-17T08:52+00:00",
         34
+      ],
+      [
+        "2026-12-18T08:46+00:00",
+        36
       ]
     ],
     "1846793969902910": [
@@ -161,6 +165,10 @@
       ],
       [
         "2026-12-17T08:52+00:00",
+        62
+      ],
+      [
+        "2026-12-18T08:46+00:00",
         62
       ]
     ],
@@ -180,6 +188,10 @@
       [
         "2026-12-17T08:52+00:00",
         60
+      ],
+      [
+        "2026-12-18T08:46+00:00",
+        60
       ]
     ],
     "2229092988006537": [
@@ -197,6 +209,10 @@
       ],
       [
         "2026-12-17T08:52+00:00",
+        12
+      ],
+      [
+        "2026-12-18T08:46+00:00",
         12
       ]
     ],
@@ -216,6 +232,10 @@
       [
         "2026-12-17T08:52+00:00",
         177
+      ],
+      [
+        "2026-12-18T08:46+00:00",
+        178
       ]
     ],
     "1869077980882234": [
@@ -233,6 +253,10 @@
       ],
       [
         "2026-12-17T08:52+00:00",
+        92
+      ],
+      [
+        "2026-12-18T08:46+00:00",
         92
       ]
     ],
@@ -252,6 +276,10 @@
       [
         "2026-12-17T08:52+00:00",
         221
+      ],
+      [
+        "2026-12-18T08:46+00:00",
+        221
       ]
     ],
     "1507526561442827": [
@@ -269,6 +297,10 @@
       ],
       [
         "2026-12-17T08:52+00:00",
+        204
+      ],
+      [
+        "2026-12-18T08:46+00:00",
         204
       ]
     ],
@@ -288,6 +320,10 @@
       [
         "2026-12-17T08:52+00:00",
         122
+      ],
+      [
+        "2026-12-18T08:46+00:00",
+        122
       ]
     ],
     "1633988334722218": [
@@ -306,21 +342,61 @@
       [
         "2026-12-17T08:52+00:00",
         176
+      ],
+      [
+        "2026-12-18T08:46+00:00",
+        177
       ]
     ],
     "1762364132260141": [
       [
         "2026-12-17T08:52+00:00",
         41
+      ],
+      [
+        "2026-12-18T08:46+00:00",
+        48
+      ]
+    ],
+    "1480966426942971": [
+      [
+        "2026-12-18T08:46+00:00",
+        10
+      ]
+    ],
+    "1194683263075927": [
+      [
+        "2026-12-18T08:46+00:00",
+        30
       ]
     ]
   },
   "videos": [
     {
+      "id": "1480966426942971",
+      "title": "Ravana's Real Name Was Dashagriva! The Kailash Story",
+      "text": "Ravana's Real Name Was Dashagriva! The Kailash Story\n\nEveryone knows Ravana. But do you know his real name?\n\nHe was Dashagriva. He laughed at Nandi and lifted Mount Kailash, and Mahadev pressed it down with just his toe. His scream gave him the name Ravana.\n\nShare this Ramayana story, and write Har Har Mahadev 🔱\n\n#Ravana #Mahadev #Ramayana #Nandi #HarHarMahadev",
+      "views": 10,
+      "url": "https://www.facebook.com/reel/1480966426942971/",
+      "date": "2026-12-17",
+      "at": "2026-12-17T11:46:10+0000",
+      "likes": 1
+    },
+    {
+      "id": "1194683263075927",
+      "title": "Dattatreya Birth Story: When Brahma, Vishnu and Shiva Became Babies",
+      "text": "Dattatreya Birth Story: When Brahma, Vishnu and Shiva Became Babies\n\nBrahma, Vishnu and Shiva came to test Mata Anasuya. With one sprinkle of holy water, she turned all three into little babies!\n\nThis is the birth story of Lord Dattatreya, and why Datta has three faces.\n\nShare it with your family before Datta Jayanti, and write Jai Gurudev Datta 🙏\n\n#Dattatreya #DattaJayanti #Anasuya #HinduMythology #GurudevDatta",
+      "views": 30,
+      "url": "https://www.facebook.com/reel/1194683263075927/",
+      "date": "2026-12-17",
+      "at": "2026-12-17T10:08:41+0000",
+      "likes": 1
+    },
+    {
       "id": "1762364132260141",
       "title": "Kharmas Story: Why Donkeys Pull Surya Dev's Chariot",
       "text": "Kharmas Story: Why Donkeys Pull Surya Dev's Chariot\n\nDo you know why weddings stop in Kharmas?\n\nSurya Dev's seven horses were tired and thirsty, but the Sun's chariot can never stop. So two donkeys pulled it slowly for one whole month. That month is called Kharmas.\n\nShare this Kharmas story with your family, and write Jai Surya Dev in the comments 🙏\n\n#Kharmas #SuryaDev #HinduMythology #SanatanDharma #Bhakti",
-      "views": 41,
+      "views": 48,
       "url": "https://www.facebook.com/reel/1762364132260141/",
       "date": "2026-12-17",
       "at": "2026-12-17T04:10:53+0000",
@@ -330,7 +406,7 @@
       "id": "2710904596039780",
       "title": "Untitled Video",
       "text": "One of Lord Shiva's names comes from a demon's name 😱🔥\n\nMani and Malla tormented the sages... until Mahadev rode out as Martanda Bhairava. Six days of battle, and on Shashti, Malla fell. That is why Shiva is called Malhari, our Khandoba of Jejuri 🙏\n\nIs Khandoba worshipped in your home? Comment: Yelkot Yelkot Jai Malhar 💛\n\n#Khandoba #ChampaShashti #JaiMalhar #LordShiva #HinduMythology",
-      "views": 34,
+      "views": 36,
       "url": "https://www.facebook.com/reel/2710904596039780/",
       "date": "2026-12-14",
       "at": "2026-12-14T15:31:37+0000",
@@ -370,7 +446,7 @@
       "id": "2462973854522323",
       "title": "The King Who Laughed at Lord Shiva and Was Cursed by Goddess Parvati!",
       "text": "The King Who Laughed at Lord Shiva and Was Cursed by Goddess Parvati!\n\nWhy did Goddess Parvati curse a devoted follower of Lord Vishnu? 🔱\n\nAccording to the Shrimad Bhagavatam, King Chitraketu once laughed and commented on Lord Shiva's conduct in an assembly of sages.\n\nAlthough Mahadev remained calm, Goddess Parvati cursed the king to be reborn as an Asura.\n\nInstead of opposing the curse, Chitraketu accepted it with humility.\n\nHe was later reborn as Vritrasura, but his devotion to Lord Vishnu remained unchanged.\n\nThis powerful story reveals the greatness of true devotion, humility and spiritual wisdom.\n\n🙏 Comment \"Har Har Mahadev\"!\n\nShare this incredible Hindu mythological story with your family and friends.\n\nFollow PuranOjas for Lord Shiva stories, Hindu mythology, Sanatan Dharma and ancient spiritual wisdom.\n\n#Mahadev #LordShiva #ShivParvati #SanatanDharma #PuranOjas",
-      "views": 177,
+      "views": 178,
       "url": "https://www.facebook.com/reel/2462973854522323/",
       "date": "2026-12-10",
       "at": "2026-12-10T10:51:53+0000",
@@ -420,7 +496,7 @@
       "id": "1633988334722218",
       "title": "Why Is Lord Jagannath's Idol Incomplete? The Incredible Ancient Legend!",
       "text": "Why Is Lord Jagannath's Idol Incomplete? The Incredible Ancient Legend!\n\nHave you ever wondered why Lord Jagannath's idol does not have fully formed hands and feet? 🛕\n\nAccording to a traditional legend, Lord Vishwakarma appeared as an elderly sculptor to create the sacred idols for King Indradyumna.\n\nBut when the king opened the forbidden door, the sculptor disappeared, leaving the idols unfinished.\n\nDiscover the incredible story behind Lord Jagannath, Balabhadra and Subhadra at the famous Puri Jagannath Temple.\n\n🙏 Have you ever visited this sacred temple?\n\nComment \"Jai Jagannath\" and share this story with your family and friends.\n\nFollow PuranOjas for more Hindu mythology stories, ancient mysteries and spiritual wisdom.\n\n#LordJagannath #JagannathTemple #HinduMythology #SanatanDharma #PuranOjas",
-      "views": 176,
+      "views": 177,
       "url": "https://www.facebook.com/reel/1633988334722218/",
       "date": "2026-12-08",
       "at": "2026-12-08T10:11:57+0000",
@@ -447,7 +523,7 @@
     {
       "id": "2462973854522323",
       "title": "The King Who Laughed at Lord Shiva and Was Cursed by Goddess Parvati!",
-      "views": 177,
+      "views": 178,
       "likes": 3,
       "url": "https://www.facebook.com/reel/2462973854522323/",
       "date": "2026-12-10"
@@ -455,7 +531,7 @@
     {
       "id": "1633988334722218",
       "title": "Why Is Lord Jagannath's Idol Incomplete? The Incredible Ancient Legend!",
-      "views": 176,
+      "views": 177,
       "likes": 6,
       "url": "https://www.facebook.com/reel/1633988334722218/",
       "date": "2026-12-08"
@@ -495,7 +571,7 @@
     {
       "id": "1762364132260141",
       "title": "Kharmas Story: Why Donkeys Pull Surya Dev's Chariot",
-      "views": 41,
+      "views": 48,
       "likes": 2,
       "url": "https://www.facebook.com/reel/1762364132260141/",
       "date": "2026-12-17"
@@ -503,10 +579,18 @@
     {
       "id": "2710904596039780",
       "title": "Untitled Video",
-      "views": 34,
+      "views": 36,
       "likes": 0,
       "url": "https://www.facebook.com/reel/2710904596039780/",
       "date": "2026-12-14"
+    },
+    {
+      "id": "1194683263075927",
+      "title": "Dattatreya Birth Story: When Brahma, Vishnu and Shiva Became Babies",
+      "views": 30,
+      "likes": 1,
+      "url": "https://www.facebook.com/reel/1194683263075927/",
+      "date": "2026-12-17"
     },
     {
       "id": "2229092988006537",
@@ -515,6 +599,14 @@
       "likes": 1,
       "url": "https://www.facebook.com/reel/2229092988006537/",
       "date": "2026-12-12"
+    },
+    {
+      "id": "1480966426942971",
+      "title": "Ravana's Real Name Was Dashagriva! The Kailash Story",
+      "views": 10,
+      "likes": 1,
+      "url": "https://www.facebook.com/reel/1480966426942971/",
+      "date": "2026-12-17"
     }
   ]
 }
