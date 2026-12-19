@@ -1,13 +1,9 @@
 {
   "platform": "threads",
-  "fetched_at": "2026-12-18T08:46:22+00:00",
+  "fetched_at": "2026-12-19T08:34:35+00:00",
   "missing": [],
   "name": "@puranojas",
   "daily": [
-    {
-      "date": "2026-11-17",
-      "views": 0
-    },
     {
       "date": "2026-11-18",
       "views": 0
@@ -127,11 +123,15 @@
     {
       "date": "2026-12-17",
       "views": 12
+    },
+    {
+      "date": "2026-12-18",
+      "views": 41
     }
   ],
-  "views_total": 52,
+  "views_total": 93,
   "followers": 0,
-  "posts": 12,
+  "posts": 14,
   "video_hist": {
     "17994982776097632": [
       [
@@ -156,6 +156,10 @@
       ],
       [
         "2026-12-18T08:46+00:00",
+        2
+      ],
+      [
+        "2026-12-19T08:34+00:00",
         2
       ]
     ],
@@ -183,6 +187,10 @@
       [
         "2026-12-18T08:46+00:00",
         0
+      ],
+      [
+        "2026-12-19T08:34+00:00",
+        0
       ]
     ],
     "18021109823951422": [
@@ -208,6 +216,10 @@
       ],
       [
         "2026-12-18T08:46+00:00",
+        0
+      ],
+      [
+        "2026-12-19T08:34+00:00",
         0
       ]
     ],
@@ -235,6 +247,10 @@
       [
         "2026-12-18T08:46+00:00",
         9
+      ],
+      [
+        "2026-12-19T08:34+00:00",
+        9
       ]
     ],
     "18102067250457781": [
@@ -260,6 +276,10 @@
       ],
       [
         "2026-12-18T08:46+00:00",
+        9
+      ],
+      [
+        "2026-12-19T08:34+00:00",
         9
       ]
     ],
@@ -287,6 +307,10 @@
       [
         "2026-12-18T08:46+00:00",
         1
+      ],
+      [
+        "2026-12-19T08:34+00:00",
+        1
       ]
     ],
     "18109024928383230": [
@@ -297,17 +321,29 @@
       [
         "2026-12-18T08:46+00:00",
         25
+      ],
+      [
+        "2026-12-19T08:34+00:00",
+        25
       ]
     ],
     "17922877692524518": [
       [
         "2026-12-18T08:46+00:00",
         0
+      ],
+      [
+        "2026-12-19T08:34+00:00",
+        16
       ]
     ],
     "18004164552045249": [
       [
         "2026-12-18T08:46+00:00",
+        6
+      ],
+      [
+        "2026-12-19T08:34+00:00",
         6
       ]
     ],
@@ -315,15 +351,59 @@
       [
         "2026-12-18T08:46+00:00",
         0
+      ],
+      [
+        "2026-12-19T08:34+00:00",
+        0
+      ]
+    ],
+    "17876805717644203": [
+      [
+        "2026-12-19T08:34+00:00",
+        6
+      ]
+    ],
+    "17926262967523844": [
+      [
+        "2026-12-19T08:34+00:00",
+        19
       ]
     ]
   },
   "videos": [
     {
+      "id": "17876805717644203",
+      "title": "Even Mahadev once had to ask for food! 🍚",
+      "text": "Even Mahadev once had to ask for food! 🍚\n\nShiva said food is only maya. Maa Parvati smiled, and vanished. Soon the whole world was hungry. Only one kitchen was burning, in Kashi.\n\nThere stood Maa Annapurna with her golden ladle, and she fed Mahadev with her own hands.\n\nShare this with the mother who feeds your whole family.\n\nDo you thank Maa Annapurna before you eat? Comment Jai Maa Annapurna 🙏\n\n#Annapurna #Mahadev #AnnapurnaJayanti #HinduMythology #Reels",
+      "views": 6,
+      "url": "https://www.threads.com/@puranojas/post/DhFzbGBkaNp",
+      "date": "2026-12-18",
+      "at": "2026-12-18T12:56:17+0000",
+      "video": true,
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "shares": 0
+    },
+    {
+      "id": "17926262967523844",
+      "title": "Did you know Ekadashi is the name of a goddess? ✨\r",
+      "text": "Did you know Ekadashi is the name of a goddess? ✨\r\n\r\nA demon came to attack sleeping Lord Vishnu. Then a light came out of Vishnu's own body, and became a warrior maiden. One roar, and the demon was ash!\r\n\r\nHer name was Ekadashi. This is why we keep the Ekadashi vrat.\r\n\r\nShare this with the person in your home who keeps this fast.\r\n\r\nDoes anyone in your family keep Ekadashi? Comment Om Namo Narayana 🙏\r\n\r\n#Ekadashi #Vishnu #VaikunthaEkadashi #HinduMythology #Reels",
+      "views": 19,
+      "url": "https://www.threads.com/@puranojas/post/DhFsKdhDy5E",
+      "date": "2026-12-18",
+      "at": "2026-12-18T11:52:51+0000",
+      "video": true,
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "shares": 0
+    },
+    {
       "id": "17922877692524518",
       "title": "No one lit a fire. No one shot an arrow. Still, Arjuna's chariot burned to ash! 🔥\r",
       "text": "No one lit a fire. No one shot an arrow. Still, Arjuna's chariot burned to ash! 🔥\r\n\r\nKrishna said: Arjuna, you get down first. Then Krishna stepped down, Hanuman vanished from the flag, and the chariot was gone in one moment.\r\n\r\nIt had stayed whole for only one reason: Krishna was sitting on it.\r\n\r\nSend this to someone who holds you when life gets hard.\r\n\r\nWho is holding the reins of your life? Comment Jai Shri Krishna 🙏\r\n\r\n#Krishna #Arjuna #Mahabharata #GitaJayanti #Reels",
-      "views": 0,
+      "views": 16,
       "url": "https://www.threads.com/@puranojas/post/DhFWMvskgf6",
       "date": "2026-12-18",
       "at": "2026-12-18T08:40:55+0000",
@@ -331,7 +411,7 @@
       "likes": 0,
       "comments": 0,
       "reposts": 0,
-      "shares": 0
+      "shares": 1
     },
     {
       "id": "18004164552045249",
@@ -490,6 +570,22 @@
       "date": "2026-12-17"
     },
     {
+      "id": "17926262967523844",
+      "title": "Did you know Ekadashi is the name of a goddess? ✨\r",
+      "views": 19,
+      "likes": 0,
+      "url": "https://www.threads.com/@puranojas/post/DhFsKdhDy5E",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "17922877692524518",
+      "title": "No one lit a fire. No one shot an arrow. Still, Arjuna's chariot burned to ash! 🔥\r",
+      "views": 16,
+      "likes": 0,
+      "url": "https://www.threads.com/@puranojas/post/DhFWMvskgf6",
+      "date": "2026-12-18"
+    },
+    {
       "id": "18084616304386163",
       "title": "Why did Goddess Lakshmi choose Lord Vishnu? 🪷",
       "views": 9,
@@ -504,6 +600,14 @@
       "likes": 2,
       "url": "https://www.threads.com/@puranojas/post/Dgr_fKNj0Ci",
       "date": "2026-12-08"
+    },
+    {
+      "id": "17876805717644203",
+      "title": "Even Mahadev once had to ask for food! 🍚",
+      "views": 6,
+      "likes": 0,
+      "url": "https://www.threads.com/@puranojas/post/DhFzbGBkaNp",
+      "date": "2026-12-18"
     },
     {
       "id": "18004164552045249",
@@ -528,14 +632,6 @@
       "likes": 1,
       "url": "https://www.threads.com/@puranojas/post/Dgrw-qzEUEt",
       "date": "2026-12-08"
-    },
-    {
-      "id": "17922877692524518",
-      "title": "No one lit a fire. No one shot an arrow. Still, Arjuna's chariot burned to ash! 🔥\r",
-      "views": 0,
-      "likes": 0,
-      "url": "https://www.threads.com/@puranojas/post/DhFWMvskgf6",
-      "date": "2026-12-18"
     },
     {
       "id": "18135880879836541",
