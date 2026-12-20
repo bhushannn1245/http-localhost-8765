@@ -1,13 +1,9 @@
 {
   "platform": "threads",
-  "fetched_at": "2026-12-19T08:34:35+00:00",
+  "fetched_at": "2026-12-20T08:44:42+00:00",
   "missing": [],
   "name": "@puranojas",
   "daily": [
-    {
-      "date": "2026-11-18",
-      "views": 0
-    },
     {
       "date": "2026-11-19",
       "views": 0
@@ -127,11 +123,15 @@
     {
       "date": "2026-12-18",
       "views": 41
+    },
+    {
+      "date": "2026-12-19",
+      "views": 26
     }
   ],
-  "views_total": 93,
+  "views_total": 119,
   "followers": 0,
-  "posts": 14,
+  "posts": 18,
   "video_hist": {
     "17994982776097632": [
       [
@@ -160,6 +160,10 @@
       ],
       [
         "2026-12-19T08:34+00:00",
+        2
+      ],
+      [
+        "2026-12-20T08:44+00:00",
         2
       ]
     ],
@@ -191,6 +195,10 @@
       [
         "2026-12-19T08:34+00:00",
         0
+      ],
+      [
+        "2026-12-20T08:44+00:00",
+        0
       ]
     ],
     "18021109823951422": [
@@ -220,6 +228,10 @@
       ],
       [
         "2026-12-19T08:34+00:00",
+        0
+      ],
+      [
+        "2026-12-20T08:44+00:00",
         0
       ]
     ],
@@ -251,6 +263,10 @@
       [
         "2026-12-19T08:34+00:00",
         9
+      ],
+      [
+        "2026-12-20T08:44+00:00",
+        9
       ]
     ],
     "18102067250457781": [
@@ -280,6 +296,10 @@
       ],
       [
         "2026-12-19T08:34+00:00",
+        9
+      ],
+      [
+        "2026-12-20T08:44+00:00",
         9
       ]
     ],
@@ -311,6 +331,10 @@
       [
         "2026-12-19T08:34+00:00",
         1
+      ],
+      [
+        "2026-12-20T08:44+00:00",
+        1
       ]
     ],
     "18109024928383230": [
@@ -325,6 +349,10 @@
       [
         "2026-12-19T08:34+00:00",
         25
+      ],
+      [
+        "2026-12-20T08:44+00:00",
+        25
       ]
     ],
     "17922877692524518": [
@@ -334,6 +362,10 @@
       ],
       [
         "2026-12-19T08:34+00:00",
+        16
+      ],
+      [
+        "2026-12-20T08:44+00:00",
         16
       ]
     ],
@@ -345,6 +377,10 @@
       [
         "2026-12-19T08:34+00:00",
         6
+      ],
+      [
+        "2026-12-20T08:44+00:00",
+        6
       ]
     ],
     "18135880879836541": [
@@ -355,11 +391,19 @@
       [
         "2026-12-19T08:34+00:00",
         0
+      ],
+      [
+        "2026-12-20T08:44+00:00",
+        0
       ]
     ],
     "17876805717644203": [
       [
         "2026-12-19T08:34+00:00",
+        6
+      ],
+      [
+        "2026-12-20T08:44+00:00",
         6
       ]
     ],
@@ -367,10 +411,94 @@
       [
         "2026-12-19T08:34+00:00",
         19
+      ],
+      [
+        "2026-12-20T08:44+00:00",
+        19
+      ]
+    ],
+    "18487521970116230": [
+      [
+        "2026-12-20T08:44+00:00",
+        0
+      ]
+    ],
+    "17993173133878039": [
+      [
+        "2026-12-20T08:44+00:00",
+        9
+      ]
+    ],
+    "18005706213054797": [
+      [
+        "2026-12-20T08:44+00:00",
+        5
+      ]
+    ],
+    "18380043853243700": [
+      [
+        "2026-12-20T08:44+00:00",
+        12
       ]
     ]
   },
   "videos": [
+    {
+      "id": "18487521970116230",
+      "title": "A little boy reached the door of Death... and came back with its greatest secret. 🔥\r",
+      "text": "A little boy reached the door of Death... and came back with its greatest secret. 🔥\r\n\r\nNachiketa and Yama, Part 1 of 14. Part 2 comes next. Follow PuranOjas so you don’t miss it 🔔\r\n\r\nFull story on our channel. Which part are you on? Comment below 🙏\r\n\r\n#Nachiketa #Yamraj #KathaUpanishad #HinduMythology #Reels",
+      "views": 0,
+      "url": "https://www.threads.com/@puranojas/post/DhKgJS0EjLc",
+      "date": "2026-12-20",
+      "at": "2026-12-20T08:44:02+0000",
+      "video": true,
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "shares": 0
+    },
+    {
+      "id": "17993173133878039",
+      "title": "Ravana took Sita Mata away... and only ONE old bird came to stop him. 🦅\r",
+      "text": "Ravana took Sita Mata away... and only ONE old bird came to stop him. 🦅\r\n\r\nJatayu broke Ravana's bow, threw down his charioteer and smashed his chariot. Ravana cut his wings.\r\n\r\nWith his last breath he told Shri Ram: \"Lord, he went south.\"\r\n\r\nShri Ram gave him the last rites like his own father.\r\n\r\nJatayu lost the battle, but became immortal.\r\n\r\nIf you were there, what would you do? Comment Jai Shri Ram 🙏\r\n\r\n#Jatayu #Ramayana #ShriRam #Ravana #Reels",
+      "views": 9,
+      "url": "https://www.threads.com/@puranojas/post/DhIehqhCZOP",
+      "date": "2026-12-19",
+      "at": "2026-12-19T13:51:25+0000",
+      "video": true,
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "shares": 0
+    },
+    {
+      "id": "18005706213054797",
+      "title": "A king saved a tiny fish from the big fish.",
+      "text": "A king saved a tiny fish from the big fish.\n\nIt kept growing: kamandal, pot, pond, lake, ocean. Then it spoke. It was Lord Vishnu.\n\nOne small act of kindness, and the whole world was saved from the flood.",
+      "views": 5,
+      "url": "https://www.threads.com/@puranojas/post/DhISMSvEeGu",
+      "date": "2026-12-19",
+      "at": "2026-12-19T12:05:29+0000",
+      "video": true,
+      "likes": 0,
+      "comments": 1,
+      "reposts": 0,
+      "shares": 0
+    },
+    {
+      "id": "18380043853243700",
+      "title": "One saint had 24 gurus... and one of them was a bee! 🐝\r",
+      "text": "One saint had 24 gurus... and one of them was a bee! 🐝\r\n\r\nFrom the earth: patience. From the bee: hoarding brings sorrow. From the pigeon: too much attachment hurts. From the moth: chasing glitter burns you. From the spider: God weaves the world and takes it back.\r\n\r\nWhen your eyes are open, the whole world is a school.\r\n\r\nThis Datta Jayanti, who is your guru? Comment Shri Gurudev Datta 🙏\r\n\r\n#Dattatreya #DattaJayanti #Guru #HinduMythology #Reels",
+      "views": 12,
+      "url": "https://www.threads.com/@puranojas/post/DhH9VJWjIRI",
+      "date": "2026-12-19",
+      "at": "2026-12-19T09:01:21+0000",
+      "video": true,
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "shares": 0
+    },
     {
       "id": "17876805717644203",
       "title": "Even Mahadev once had to ask for food! 🍚",
@@ -586,6 +714,22 @@
       "date": "2026-12-18"
     },
     {
+      "id": "18380043853243700",
+      "title": "One saint had 24 gurus... and one of them was a bee! 🐝\r",
+      "views": 12,
+      "likes": 0,
+      "url": "https://www.threads.com/@puranojas/post/DhH9VJWjIRI",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "17993173133878039",
+      "title": "Ravana took Sita Mata away... and only ONE old bird came to stop him. 🦅\r",
+      "views": 9,
+      "likes": 0,
+      "url": "https://www.threads.com/@puranojas/post/DhIehqhCZOP",
+      "date": "2026-12-19"
+    },
+    {
       "id": "18084616304386163",
       "title": "Why did Goddess Lakshmi choose Lord Vishnu? 🪷",
       "views": 9,
@@ -618,6 +762,14 @@
       "date": "2026-12-17"
     },
     {
+      "id": "18005706213054797",
+      "title": "A king saved a tiny fish from the big fish.",
+      "views": 5,
+      "likes": 0,
+      "url": "https://www.threads.com/@puranojas/post/DhISMSvEeGu",
+      "date": "2026-12-19"
+    },
+    {
       "id": "17994982776097632",
       "title": "A king laughed at Lord Shiva and was cursed by Goddess Parvati. 🔱",
       "views": 2,
@@ -632,6 +784,14 @@
       "likes": 1,
       "url": "https://www.threads.com/@puranojas/post/Dgrw-qzEUEt",
       "date": "2026-12-08"
+    },
+    {
+      "id": "18487521970116230",
+      "title": "A little boy reached the door of Death... and came back with its greatest secret. 🔥\r",
+      "views": 0,
+      "likes": 0,
+      "url": "https://www.threads.com/@puranojas/post/DhKgJS0EjLc",
+      "date": "2026-12-20"
     },
     {
       "id": "18135880879836541",
