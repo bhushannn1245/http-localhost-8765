@@ -1,14 +1,10 @@
 {
   "platform": "facebook",
-  "fetched_at": "2026-12-20T08:44:32+00:00",
+  "fetched_at": "2026-12-21T09:40:01+00:00",
   "missing": [],
   "name": "PuranOjas",
-  "followers": 3,
+  "followers": 5,
   "daily": [
-    {
-      "date": "2026-11-21",
-      "views": 0
-    },
     {
       "date": "2026-11-22",
       "views": 0
@@ -123,10 +119,14 @@
     },
     {
       "date": "2026-12-20",
-      "views": 438
+      "views": 441
+    },
+    {
+      "date": "2026-12-21",
+      "views": 286
     }
   ],
-  "views_total": 1819,
+  "views_total": 2108,
   "video_hist": {
     "2710904596039780": [
       [
@@ -155,6 +155,10 @@
       ],
       [
         "2026-12-20T08:44+00:00",
+        37
+      ],
+      [
+        "2026-12-21T09:40+00:00",
         37
       ]
     ],
@@ -186,6 +190,10 @@
       [
         "2026-12-20T08:44+00:00",
         63
+      ],
+      [
+        "2026-12-21T09:40+00:00",
+        63
       ]
     ],
     "1189561470254212": [
@@ -215,6 +223,10 @@
       ],
       [
         "2026-12-20T08:44+00:00",
+        61
+      ],
+      [
+        "2026-12-21T09:40+00:00",
         61
       ]
     ],
@@ -246,6 +258,10 @@
       [
         "2026-12-20T08:44+00:00",
         14
+      ],
+      [
+        "2026-12-21T09:40+00:00",
+        14
       ]
     ],
     "2462973854522323": [
@@ -275,6 +291,10 @@
       ],
       [
         "2026-12-20T08:44+00:00",
+        180
+      ],
+      [
+        "2026-12-21T09:40+00:00",
         180
       ]
     ],
@@ -306,6 +326,10 @@
       [
         "2026-12-20T08:44+00:00",
         92
+      ],
+      [
+        "2026-12-21T09:40+00:00",
+        92
       ]
     ],
     "1103565582709764": [
@@ -335,6 +359,10 @@
       ],
       [
         "2026-12-20T08:44+00:00",
+        222
+      ],
+      [
+        "2026-12-21T09:40+00:00",
         222
       ]
     ],
@@ -366,6 +394,10 @@
       [
         "2026-12-20T08:44+00:00",
         204
+      ],
+      [
+        "2026-12-21T09:40+00:00",
+        204
       ]
     ],
     "1194473966861280": [
@@ -395,6 +427,10 @@
       ],
       [
         "2026-12-20T08:44+00:00",
+        122
+      ],
+      [
+        "2026-12-21T09:40+00:00",
         122
       ]
     ],
@@ -426,6 +462,10 @@
       [
         "2026-12-20T08:44+00:00",
         178
+      ],
+      [
+        "2026-12-21T09:40+00:00",
+        178
       ]
     ],
     "1762364132260141": [
@@ -444,6 +484,10 @@
       [
         "2026-12-20T08:44+00:00",
         50
+      ],
+      [
+        "2026-12-21T09:40+00:00",
+        50
       ]
     ],
     "1480966426942971": [
@@ -457,6 +501,10 @@
       ],
       [
         "2026-12-20T08:44+00:00",
+        15
+      ],
+      [
+        "2026-12-21T09:40+00:00",
         15
       ]
     ],
@@ -472,6 +520,10 @@
       [
         "2026-12-20T08:44+00:00",
         31
+      ],
+      [
+        "2026-12-21T09:40+00:00",
+        32
       ]
     ],
     "2209412989688954": [
@@ -481,6 +533,10 @@
       ],
       [
         "2026-12-20T08:44+00:00",
+        93
+      ],
+      [
+        "2026-12-21T09:40+00:00",
         93
       ]
     ],
@@ -492,6 +548,10 @@
       [
         "2026-12-20T08:44+00:00",
         49
+      ],
+      [
+        "2026-12-21T09:40+00:00",
+        56
       ]
     ],
     "2680569745723365": [
@@ -501,6 +561,10 @@
       ],
       [
         "2026-12-20T08:44+00:00",
+        9
+      ],
+      [
+        "2026-12-21T09:40+00:00",
         9
       ]
     ],
@@ -512,49 +576,165 @@
       [
         "2026-12-20T08:44+00:00",
         0
+      ],
+      [
+        "2026-12-21T09:40+00:00",
+        0
       ]
     ],
     "4559338974379987": [
       [
         "2026-12-20T08:44+00:00",
         0
+      ],
+      [
+        "2026-12-21T09:40+00:00",
+        13
       ]
     ],
     "1895897341564261": [
       [
         "2026-12-20T08:44+00:00",
         25
+      ],
+      [
+        "2026-12-21T09:40+00:00",
+        26
       ]
     ],
     "1225267023163453": [
       [
         "2026-12-20T08:44+00:00",
         365
+      ],
+      [
+        "2026-12-21T09:40+00:00",
+        574
       ]
     ],
     "1470862991321537": [
       [
         "2026-12-20T08:44+00:00",
         20
+      ],
+      [
+        "2026-12-21T09:40+00:00",
+        20
+      ]
+    ],
+    "1959143888405171": [
+      [
+        "2026-12-21T09:40+00:00",
+        0
+      ]
+    ],
+    "1442569701287612": [
+      [
+        "2026-12-21T09:40+00:00",
+        34
+      ]
+    ],
+    "1039315019218340": [
+      [
+        "2026-12-21T09:40+00:00",
+        8
+      ]
+    ],
+    "3607945849365395": [
+      [
+        "2026-12-21T09:40+00:00",
+        13
+      ]
+    ],
+    "2393587291392013": [
+      [
+        "2026-12-21T09:40+00:00",
+        16
+      ]
+    ],
+    "2530170454178319": [
+      [
+        "2026-12-21T09:40+00:00",
+        1
       ]
     ]
   },
   "videos": [
     {
+      "id": "1959143888405171",
+      "title": "The strongest warrior could not lift an old monkey's tail. 🐒",
+      "text": "The strongest warrior could not lift an old monkey's tail. 🐒\n\nBhima tried with one hand... both hands... all his strength. Nothing.\n\"Who are you?\" he asked.\n\"I am Hanuman, your elder brother.\"\n\nTrue strength needs humility. 🙏\n\nDid you know they were brothers? Comment Jai Bajrangbali\n\nFollow PuranOjas for a new story every day 🔔\n\n#Hanuman #Bhima #Mahabharata #Bajrangbali #Reels",
+      "views": 0,
+      "url": "https://www.facebook.com/reel/1959143888405171/",
+      "date": "2026-12-21",
+      "at": "2026-12-21T08:05:57+0000",
+      "likes": 0
+    },
+    {
+      "id": "1442569701287612",
+      "title": "\"Father, to whom will you give me?\" He asked once, twice, three times... 🔥",
+      "text": "\"Father, to whom will you give me?\" He asked once, twice, three times... 🔥\n\nNachiketa and Yama, Part 3 of 14. Part 4 comes next. Follow PuranOjas so you don’t miss it 🔔\n\nFull story on our channel. Which part are you on? Comment below 🙏\n\n#Nachiketa #Yamraj #KathaUpanishad #HinduMythology #Reels",
+      "views": 34,
+      "url": "https://www.facebook.com/reel/1442569701287612/",
+      "date": "2026-12-21",
+      "at": "2026-12-21T06:34:41+0000",
+      "likes": 0
+    },
+    {
+      "id": "1039315019218340",
+      "title": "Why is Vishnu's puja incomplete without Tulsi? 🌿",
+      "text": "Why is Vishnu's puja incomplete without Tulsi? 🌿\n\nVrinda's devotion made Jalandhar unbeatable.\nWhen the truth came out, she said: \"Lord, become stone.\"\nVishnu became Shaligram... and blessed her: \"You will be worshipped as Tulsi.\"\n\nIs there Tulsi at your home? Comment Jai Tulsi Mata 🙏\n\nFollow PuranOjas for a new story every day 🔔\n\n#TulsiPujanDiwas #TulsiMata #Vishnu #Shaligram #Reels",
+      "views": 8,
+      "url": "https://www.facebook.com/reel/1039315019218340/",
+      "date": "2026-12-20",
+      "at": "2026-12-20T16:51:28+0000",
+      "likes": 0
+    },
+    {
+      "id": "3607945849365395",
+      "title": "One dance... and the whole universe stopped to watch. 🔥",
+      "text": "One dance... and the whole universe stopped to watch. 🔥\n\nTwo sages, Patanjali and Vyaghrapada, had one wish: to see Shiva's Ananda Tandava.\nAnd Shiva came as Nataraja.\n\nDamru: creation. Fire: destruction. A raised foot: the path to moksha.\n\nIt is said he still dances at Chidambaram. ✨\n\nHave you seen him? Comment Har Har Mahadev 🙏\n\nFollow PuranOjas for a new story every day 🔔\n\n#Nataraja #ArudraDarshan #Shiva #Chidambaram #Reels",
+      "views": 13,
+      "url": "https://www.facebook.com/reel/3607945849365395/",
+      "date": "2026-12-20",
+      "at": "2026-12-20T14:29:06+0000",
+      "likes": 0
+    },
+    {
+      "id": "2393587291392013",
+      "title": "The rule of the yagya: give away everything you own. But what was the father giving? 🔥",
+      "text": "The rule of the yagya: give away everything you own. But what was the father giving? 🔥\n\nNachiketa and Yama, Part 2 of 14. Part 3 comes next. Follow PuranOjas so you don’t miss it 🔔\n\nFull story on our channel. Which part are you on? Comment below 🙏\n\n#Nachiketa #Yamraj #KathaUpanishad #HinduMythology #Reels",
+      "views": 16,
+      "url": "https://www.facebook.com/reel/2393587291392013/",
+      "date": "2026-12-20",
+      "at": "2026-12-20T13:18:07+0000",
+      "likes": 0
+    },
+    {
+      "id": "2530170454178319",
+      "title": "The bravest warrior of the Mahabharata... trembled. 🙏",
+      "text": "The bravest warrior of the Mahabharata... trembled. 🙏\n\nArjuna asked Krishna: \"Show me your divine form.\"\nA light of a thousand suns. The whole universe in one body. Countless faces, countless arms.\n\n\"I am Time. Arjuna, be only my instrument.\"\n\nEverything is in God's hands. We just do our karma.\n\nDid you know this secret? Comment Jai Shri Krishna 🙏\n\nFollow PuranOjas for a new story every day 🔔\n\n#GitaJayanti #Vishwaroop #ShriKrishna #BhagavadGita #Reels",
+      "views": 1,
+      "url": "https://www.facebook.com/reel/2530170454178319/",
+      "date": "2026-12-20",
+      "at": "2026-12-20T10:38:45+0000",
+      "likes": 1
+    },
+    {
       "id": "4559338974379987",
       "title": "A little boy reached the door of Death... and came back with its greatest secret. 🔥",
       "text": "A little boy reached the door of Death... and came back with its greatest secret. 🔥\n\nNachiketa and Yama, Part 1 of 14. Part 2 comes next. Follow PuranOjas so you don’t miss it 🔔\n\nFull story on our channel. Which part are you on? Comment below 🙏\n\n#Nachiketa #Yamraj #KathaUpanishad #HinduMythology #Reels",
-      "views": 0,
+      "views": 13,
       "url": "https://www.facebook.com/reel/4559338974379987/",
       "date": "2026-12-20",
       "at": "2026-12-20T08:43:59+0000",
-      "likes": 0
+      "likes": 1
     },
     {
       "id": "1895897341564261",
       "title": "Ravana took Sita Mata away... and only ONE old bird came to stop him. 🦅",
       "text": "Ravana took Sita Mata away... and only ONE old bird came to stop him. 🦅\n\nJatayu broke Ravana's bow, threw down his charioteer and smashed his chariot. Ravana cut his wings.\n\nWith his last breath he told Shri Ram: \"Lord, he went south.\"\n\nShri Ram gave him the last rites like his own father.\n\nJatayu lost the battle, but became immortal.\n\nIf you were there, what would you do? Comment Jai Shri Ram 🙏\n\n#Jatayu #Ramayana #ShriRam #Ravana #Reels",
-      "views": 25,
+      "views": 26,
       "url": "https://www.facebook.com/reel/1895897341564261/",
       "date": "2026-12-19",
       "at": "2026-12-19T13:51:21+0000",
@@ -564,11 +744,11 @@
       "id": "1225267023163453",
       "title": "Lord Vishnu once became a fish so tiny it fit in a king's palms! 🐟",
       "text": "Lord Vishnu once became a fish so tiny it fit in a king's palms! 🐟\n\nThe kind king saved it. It grew too big for a kamandal, a pot, a pond, a lake... Then Vishnu revealed: the pralaya is coming in seven days.\n\nA golden horned fish pulled the king's boat through the great flood. That king became Manu, and that is why we are called manushya.\n\nA little kindness to a small creature can save the whole world.\n\nDid you know this story? Comment Om Namo Narayanaya 🙏\n\n#MatsyaAvatar #Vishnu #Dashavatar #HinduMythology #Reels",
-      "views": 365,
+      "views": 574,
       "url": "https://www.facebook.com/reel/1225267023163453/",
       "date": "2026-12-19",
       "at": "2026-12-19T12:08:32+0000",
-      "likes": 6
+      "likes": 7
     },
     {
       "id": "1470862991321537",
@@ -604,7 +784,7 @@
       "id": "928137773654632",
       "title": "Many families keep the Ekadashi fast. But do you know who Ekadashi is?",
       "text": "Many families keep the Ekadashi fast. But do you know who Ekadashi is?\n\nShe is a goddess. She was born from Lord Vishnu's own light, to stop the demon Mura. Vishnu gave her a boon, and she asked for happiness, dharma and moksha for everyone who fasts on her day.\n\nShare this story before Mokshada Ekadashi, and write Om Namo Narayana 🙏\n\n#Ekadashi #Vishnu #MokshadaEkadashi #HinduMythology #Bhakti",
-      "views": 49,
+      "views": 56,
       "url": "https://www.facebook.com/reel/928137773654632/",
       "date": "2026-12-18",
       "at": "2026-12-18T11:49:19+0000",
@@ -634,7 +814,7 @@
       "id": "1194683263075927",
       "title": "Dattatreya Birth Story: When Brahma, Vishnu and Shiva Became Babies",
       "text": "Dattatreya Birth Story: When Brahma, Vishnu and Shiva Became Babies\n\nBrahma, Vishnu and Shiva came to test Mata Anasuya. With one sprinkle of holy water, she turned all three into little babies!\n\nThis is the birth story of Lord Dattatreya, and why Datta has three faces.\n\nShare it with your family before Datta Jayanti, and write Jai Gurudev Datta 🙏\n\n#Dattatreya #DattaJayanti #Anasuya #HinduMythology #GurudevDatta",
-      "views": 31,
+      "views": 32,
       "url": "https://www.facebook.com/reel/1194683263075927/",
       "date": "2026-12-17",
       "at": "2026-12-17T10:08:41+0000",
@@ -755,8 +935,8 @@
     {
       "id": "1225267023163453",
       "title": "Lord Vishnu once became a fish so tiny it fit in a king's palms! 🐟",
-      "views": 365,
-      "likes": 6,
+      "views": 574,
+      "likes": 7,
       "url": "https://www.facebook.com/reel/1225267023163453/",
       "date": "2026-12-19"
     },
@@ -833,20 +1013,20 @@
       "date": "2026-12-14"
     },
     {
+      "id": "928137773654632",
+      "title": "Many families keep the Ekadashi fast. But do you know who Ekadashi is?",
+      "views": 56,
+      "likes": 2,
+      "url": "https://www.facebook.com/reel/928137773654632/",
+      "date": "2026-12-18"
+    },
+    {
       "id": "1762364132260141",
       "title": "Kharmas Story: Why Donkeys Pull Surya Dev's Chariot",
       "views": 50,
       "likes": 2,
       "url": "https://www.facebook.com/reel/1762364132260141/",
       "date": "2026-12-17"
-    },
-    {
-      "id": "928137773654632",
-      "title": "Many families keep the Ekadashi fast. But do you know who Ekadashi is?",
-      "views": 49,
-      "likes": 2,
-      "url": "https://www.facebook.com/reel/928137773654632/",
-      "date": "2026-12-18"
     },
     {
       "id": "2710904596039780",
@@ -857,9 +1037,17 @@
       "date": "2026-12-14"
     },
     {
+      "id": "1442569701287612",
+      "title": "\"Father, to whom will you give me?\" He asked once, twice, three times... 🔥",
+      "views": 34,
+      "likes": 0,
+      "url": "https://www.facebook.com/reel/1442569701287612/",
+      "date": "2026-12-21"
+    },
+    {
       "id": "1194683263075927",
       "title": "Dattatreya Birth Story: When Brahma, Vishnu and Shiva Became Babies",
-      "views": 31,
+      "views": 32,
       "likes": 1,
       "url": "https://www.facebook.com/reel/1194683263075927/",
       "date": "2026-12-17"
@@ -867,7 +1055,7 @@
     {
       "id": "1895897341564261",
       "title": "Ravana took Sita Mata away... and only ONE old bird came to stop him. 🦅",
-      "views": 25,
+      "views": 26,
       "likes": 1,
       "url": "https://www.facebook.com/reel/1895897341564261/",
       "date": "2026-12-19"
@@ -879,6 +1067,14 @@
       "likes": 1,
       "url": "https://www.facebook.com/reel/1470862991321537/",
       "date": "2026-12-19"
+    },
+    {
+      "id": "2393587291392013",
+      "title": "The rule of the yagya: give away everything you own. But what was the father giving? 🔥",
+      "views": 16,
+      "likes": 0,
+      "url": "https://www.facebook.com/reel/2393587291392013/",
+      "date": "2026-12-20"
     },
     {
       "id": "1480966426942971",
@@ -895,22 +1091,6 @@
       "likes": 1,
       "url": "https://www.facebook.com/reel/2229092988006537/",
       "date": "2026-12-12"
-    },
-    {
-      "id": "2680569745723365",
-      "title": "Why Arjuna's Chariot Burned to Ash After the Mahabharata War",
-      "views": 9,
-      "likes": 1,
-      "url": "https://www.facebook.com/reel/2680569745723365/",
-      "date": "2026-12-18"
-    },
-    {
-      "id": "4559338974379987",
-      "title": "A little boy reached the door of Death... and came back with its greatest secret. 🔥",
-      "views": 0,
-      "likes": 0,
-      "url": "https://www.facebook.com/reel/4559338974379987/",
-      "date": "2026-12-20"
     }
   ]
 }
