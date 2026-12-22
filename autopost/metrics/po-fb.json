@@ -1,14 +1,10 @@
 {
   "platform": "facebook",
-  "fetched_at": "2026-12-21T09:40:01+00:00",
+  "fetched_at": "2026-12-22T09:33:16+00:00",
   "missing": [],
   "name": "PuranOjas",
   "followers": 5,
   "daily": [
-    {
-      "date": "2026-11-22",
-      "views": 0
-    },
     {
       "date": "2026-11-23",
       "views": 0
@@ -124,9 +120,13 @@
     {
       "date": "2026-12-21",
       "views": 286
+    },
+    {
+      "date": "2026-12-22",
+      "views": 147
     }
   ],
-  "views_total": 2108,
+  "views_total": 2255,
   "video_hist": {
     "2710904596039780": [
       [
@@ -159,6 +159,10 @@
       ],
       [
         "2026-12-21T09:40+00:00",
+        37
+      ],
+      [
+        "2026-12-22T09:33+00:00",
         37
       ]
     ],
@@ -194,6 +198,10 @@
       [
         "2026-12-21T09:40+00:00",
         63
+      ],
+      [
+        "2026-12-22T09:33+00:00",
+        63
       ]
     ],
     "1189561470254212": [
@@ -227,6 +235,10 @@
       ],
       [
         "2026-12-21T09:40+00:00",
+        61
+      ],
+      [
+        "2026-12-22T09:33+00:00",
         61
       ]
     ],
@@ -262,6 +274,10 @@
       [
         "2026-12-21T09:40+00:00",
         14
+      ],
+      [
+        "2026-12-22T09:33+00:00",
+        14
       ]
     ],
     "2462973854522323": [
@@ -295,6 +311,10 @@
       ],
       [
         "2026-12-21T09:40+00:00",
+        180
+      ],
+      [
+        "2026-12-22T09:33+00:00",
         180
       ]
     ],
@@ -330,6 +350,10 @@
       [
         "2026-12-21T09:40+00:00",
         92
+      ],
+      [
+        "2026-12-22T09:33+00:00",
+        92
       ]
     ],
     "1103565582709764": [
@@ -363,6 +387,10 @@
       ],
       [
         "2026-12-21T09:40+00:00",
+        222
+      ],
+      [
+        "2026-12-22T09:33+00:00",
         222
       ]
     ],
@@ -398,6 +426,10 @@
       [
         "2026-12-21T09:40+00:00",
         204
+      ],
+      [
+        "2026-12-22T09:33+00:00",
+        204
       ]
     ],
     "1194473966861280": [
@@ -431,6 +463,10 @@
       ],
       [
         "2026-12-21T09:40+00:00",
+        122
+      ],
+      [
+        "2026-12-22T09:33+00:00",
         122
       ]
     ],
@@ -466,6 +502,10 @@
       [
         "2026-12-21T09:40+00:00",
         178
+      ],
+      [
+        "2026-12-22T09:33+00:00",
+        178
       ]
     ],
     "1762364132260141": [
@@ -488,6 +528,10 @@
       [
         "2026-12-21T09:40+00:00",
         50
+      ],
+      [
+        "2026-12-22T09:33+00:00",
+        50
       ]
     ],
     "1480966426942971": [
@@ -505,6 +549,10 @@
       ],
       [
         "2026-12-21T09:40+00:00",
+        15
+      ],
+      [
+        "2026-12-22T09:33+00:00",
         15
       ]
     ],
@@ -524,6 +572,10 @@
       [
         "2026-12-21T09:40+00:00",
         32
+      ],
+      [
+        "2026-12-22T09:33+00:00",
+        32
       ]
     ],
     "2209412989688954": [
@@ -537,6 +589,10 @@
       ],
       [
         "2026-12-21T09:40+00:00",
+        93
+      ],
+      [
+        "2026-12-22T09:33+00:00",
         93
       ]
     ],
@@ -552,6 +608,10 @@
       [
         "2026-12-21T09:40+00:00",
         56
+      ],
+      [
+        "2026-12-22T09:33+00:00",
+        56
       ]
     ],
     "2680569745723365": [
@@ -565,6 +625,10 @@
       ],
       [
         "2026-12-21T09:40+00:00",
+        9
+      ],
+      [
+        "2026-12-22T09:33+00:00",
         9
       ]
     ],
@@ -580,6 +644,10 @@
       [
         "2026-12-21T09:40+00:00",
         0
+      ],
+      [
+        "2026-12-22T09:33+00:00",
+        0
       ]
     ],
     "4559338974379987": [
@@ -590,6 +658,10 @@
       [
         "2026-12-21T09:40+00:00",
         13
+      ],
+      [
+        "2026-12-22T09:33+00:00",
+        14
       ]
     ],
     "1895897341564261": [
@@ -599,6 +671,10 @@
       ],
       [
         "2026-12-21T09:40+00:00",
+        26
+      ],
+      [
+        "2026-12-22T09:33+00:00",
         26
       ]
     ],
@@ -610,6 +686,10 @@
       [
         "2026-12-21T09:40+00:00",
         574
+      ],
+      [
+        "2026-12-22T09:33+00:00",
+        574
       ]
     ],
     "1470862991321537": [
@@ -620,23 +700,39 @@
       [
         "2026-12-21T09:40+00:00",
         20
+      ],
+      [
+        "2026-12-22T09:33+00:00",
+        20
       ]
     ],
     "1959143888405171": [
       [
         "2026-12-21T09:40+00:00",
         0
+      ],
+      [
+        "2026-12-22T09:33+00:00",
+        70
       ]
     ],
     "1442569701287612": [
       [
         "2026-12-21T09:40+00:00",
         34
+      ],
+      [
+        "2026-12-22T09:33+00:00",
+        44
       ]
     ],
     "1039315019218340": [
       [
         "2026-12-21T09:40+00:00",
+        8
+      ],
+      [
+        "2026-12-22T09:33+00:00",
         8
       ]
     ],
@@ -644,11 +740,19 @@
       [
         "2026-12-21T09:40+00:00",
         13
+      ],
+      [
+        "2026-12-22T09:33+00:00",
+        13
       ]
     ],
     "2393587291392013": [
       [
         "2026-12-21T09:40+00:00",
+        16
+      ],
+      [
+        "2026-12-22T09:33+00:00",
         16
       ]
     ],
@@ -656,15 +760,67 @@
       [
         "2026-12-21T09:40+00:00",
         1
+      ],
+      [
+        "2026-12-22T09:33+00:00",
+        1
+      ]
+    ],
+    "1909383343840851": [
+      [
+        "2026-12-22T09:33+00:00",
+        10
+      ]
+    ],
+    "1112339678497469": [
+      [
+        "2026-12-22T09:33+00:00",
+        16
+      ]
+    ],
+    "1330801112534954": [
+      [
+        "2026-12-22T09:33+00:00",
+        10
       ]
     ]
   },
   "videos": [
     {
+      "id": "1909383343840851",
+      "title": "He was only 5... and Lord Vishnu came for him. ⭐",
+      "text": "He was only 5... and Lord Vishnu came for him. ⭐\n\nStopped from sitting on his father's lap, little Dhruva went to the forest.\nOm Namo Bhagavate Vasudevaya.\nFruits... leaves... only air.\n\nVishnu gave him a place that never moves: the pole star.\n\nSeen it at night? Comment Om Namo Bhagavate Vasudevaya 🙏\n\nFollow PuranOjas for a new story every day 🔔\n\n#Dhruva #DhruvTara #Vishnu #Bhakti #Reels",
+      "views": 10,
+      "url": "https://www.facebook.com/reel/1909383343840851/",
+      "date": "2026-12-21",
+      "at": "2026-12-21T16:52:16+0000",
+      "likes": 0
+    },
+    {
+      "id": "1112339678497469",
+      "title": "In anger, the father said: \"I give you to Death!\" And the boy was not afraid. 🔥",
+      "text": "In anger, the father said: \"I give you to Death!\" And the boy was not afraid. 🔥\n\nNachiketa and Yama, Part 4 of 14. Part 5 comes next. Follow PuranOjas so you don’t miss it 🔔\n\nFull story on our channel. Which part are you on? Comment below 🙏\n\n#Nachiketa #Yamraj #KathaUpanishad #HinduMythology #Reels",
+      "views": 16,
+      "url": "https://www.facebook.com/reel/1112339678497469/",
+      "date": "2026-12-21",
+      "at": "2026-12-21T12:47:32+0000",
+      "likes": 0
+    },
+    {
+      "id": "1330801112534954",
+      "title": "Shiva's own boon... turned against him. 🔥",
+      "text": "Shiva's own boon... turned against him. 🔥\n\n\"Whoever's head I touch, turns to ash.\"\nBholenath said: Tathastu.\nAnd the demon ran to touch Shiva's head!\n\nThen a little boy smiled: \"Try it on your own head first.\" 😄\n\nEvil falls into its own trap. Comment Har Har Mahadev 🙏\n\nFollow PuranOjas for a new story every day 🔔\n\n#Bhasmasura #Shiva #Vishnu #Mahadev #Reels",
+      "views": 10,
+      "url": "https://www.facebook.com/reel/1330801112534954/",
+      "date": "2026-12-21",
+      "at": "2026-12-21T11:22:22+0000",
+      "likes": 0
+    },
+    {
       "id": "1959143888405171",
       "title": "The strongest warrior could not lift an old monkey's tail. 🐒",
       "text": "The strongest warrior could not lift an old monkey's tail. 🐒\n\nBhima tried with one hand... both hands... all his strength. Nothing.\n\"Who are you?\" he asked.\n\"I am Hanuman, your elder brother.\"\n\nTrue strength needs humility. 🙏\n\nDid you know they were brothers? Comment Jai Bajrangbali\n\nFollow PuranOjas for a new story every day 🔔\n\n#Hanuman #Bhima #Mahabharata #Bajrangbali #Reels",
-      "views": 0,
+      "views": 70,
       "url": "https://www.facebook.com/reel/1959143888405171/",
       "date": "2026-12-21",
       "at": "2026-12-21T08:05:57+0000",
@@ -674,7 +830,7 @@
       "id": "1442569701287612",
       "title": "\"Father, to whom will you give me?\" He asked once, twice, three times... 🔥",
       "text": "\"Father, to whom will you give me?\" He asked once, twice, three times... 🔥\n\nNachiketa and Yama, Part 3 of 14. Part 4 comes next. Follow PuranOjas so you don’t miss it 🔔\n\nFull story on our channel. Which part are you on? Comment below 🙏\n\n#Nachiketa #Yamraj #KathaUpanishad #HinduMythology #Reels",
-      "views": 34,
+      "views": 44,
       "url": "https://www.facebook.com/reel/1442569701287612/",
       "date": "2026-12-21",
       "at": "2026-12-21T06:34:41+0000",
@@ -724,7 +880,7 @@
       "id": "4559338974379987",
       "title": "A little boy reached the door of Death... and came back with its greatest secret. 🔥",
       "text": "A little boy reached the door of Death... and came back with its greatest secret. 🔥\n\nNachiketa and Yama, Part 1 of 14. Part 2 comes next. Follow PuranOjas so you don’t miss it 🔔\n\nFull story on our channel. Which part are you on? Comment below 🙏\n\n#Nachiketa #Yamraj #KathaUpanishad #HinduMythology #Reels",
-      "views": 13,
+      "views": 14,
       "url": "https://www.facebook.com/reel/4559338974379987/",
       "date": "2026-12-20",
       "at": "2026-12-20T08:43:59+0000",
@@ -997,6 +1153,14 @@
       "date": "2026-12-10"
     },
     {
+      "id": "1959143888405171",
+      "title": "The strongest warrior could not lift an old monkey's tail. 🐒",
+      "views": 70,
+      "likes": 0,
+      "url": "https://www.facebook.com/reel/1959143888405171/",
+      "date": "2026-12-21"
+    },
+    {
       "id": "1846793969902910",
       "title": "Untitled Video",
       "views": 63,
@@ -1029,20 +1193,20 @@
       "date": "2026-12-17"
     },
     {
+      "id": "1442569701287612",
+      "title": "\"Father, to whom will you give me?\" He asked once, twice, three times... 🔥",
+      "views": 44,
+      "likes": 0,
+      "url": "https://www.facebook.com/reel/1442569701287612/",
+      "date": "2026-12-21"
+    },
+    {
       "id": "2710904596039780",
       "title": "Untitled Video",
       "views": 37,
       "likes": 1,
       "url": "https://www.facebook.com/reel/2710904596039780/",
       "date": "2026-12-14"
-    },
-    {
-      "id": "1442569701287612",
-      "title": "\"Father, to whom will you give me?\" He asked once, twice, three times... 🔥",
-      "views": 34,
-      "likes": 0,
-      "url": "https://www.facebook.com/reel/1442569701287612/",
-      "date": "2026-12-21"
     },
     {
       "id": "1194683263075927",
@@ -1069,28 +1233,20 @@
       "date": "2026-12-19"
     },
     {
+      "id": "1112339678497469",
+      "title": "In anger, the father said: \"I give you to Death!\" And the boy was not afraid. 🔥",
+      "views": 16,
+      "likes": 0,
+      "url": "https://www.facebook.com/reel/1112339678497469/",
+      "date": "2026-12-21"
+    },
+    {
       "id": "2393587291392013",
       "title": "The rule of the yagya: give away everything you own. But what was the father giving? 🔥",
       "views": 16,
       "likes": 0,
       "url": "https://www.facebook.com/reel/2393587291392013/",
       "date": "2026-12-20"
-    },
-    {
-      "id": "1480966426942971",
-      "title": "Ravana's Real Name Was Dashagriva! The Kailash Story",
-      "views": 15,
-      "likes": 1,
-      "url": "https://www.facebook.com/reel/1480966426942971/",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "2229092988006537",
-      "title": "Untitled Video",
-      "views": 14,
-      "likes": 1,
-      "url": "https://www.facebook.com/reel/2229092988006537/",
-      "date": "2026-12-12"
     }
   ]
 }
