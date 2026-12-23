@@ -1,14 +1,10 @@
 {
   "platform": "facebook",
-  "fetched_at": "2026-12-22T09:33:16+00:00",
+  "fetched_at": "2026-12-23T09:06:28+00:00",
   "missing": [],
   "name": "PuranOjas",
   "followers": 5,
   "daily": [
-    {
-      "date": "2026-11-23",
-      "views": 0
-    },
     {
       "date": "2026-11-24",
       "views": 0
@@ -124,9 +120,13 @@
     {
       "date": "2026-12-22",
       "views": 147
+    },
+    {
+      "date": "2026-12-23",
+      "views": 12
     }
   ],
-  "views_total": 2255,
+  "views_total": 2267,
   "video_hist": {
     "2710904596039780": [
       [
@@ -163,6 +163,10 @@
       ],
       [
         "2026-12-22T09:33+00:00",
+        37
+      ],
+      [
+        "2026-12-23T09:06+00:00",
         37
       ]
     ],
@@ -202,6 +206,10 @@
       [
         "2026-12-22T09:33+00:00",
         63
+      ],
+      [
+        "2026-12-23T09:06+00:00",
+        63
       ]
     ],
     "1189561470254212": [
@@ -239,6 +247,10 @@
       ],
       [
         "2026-12-22T09:33+00:00",
+        61
+      ],
+      [
+        "2026-12-23T09:06+00:00",
         61
       ]
     ],
@@ -278,6 +290,10 @@
       [
         "2026-12-22T09:33+00:00",
         14
+      ],
+      [
+        "2026-12-23T09:06+00:00",
+        14
       ]
     ],
     "2462973854522323": [
@@ -315,6 +331,10 @@
       ],
       [
         "2026-12-22T09:33+00:00",
+        180
+      ],
+      [
+        "2026-12-23T09:06+00:00",
         180
       ]
     ],
@@ -354,6 +374,10 @@
       [
         "2026-12-22T09:33+00:00",
         92
+      ],
+      [
+        "2026-12-23T09:06+00:00",
+        92
       ]
     ],
     "1103565582709764": [
@@ -391,6 +415,10 @@
       ],
       [
         "2026-12-22T09:33+00:00",
+        222
+      ],
+      [
+        "2026-12-23T09:06+00:00",
         222
       ]
     ],
@@ -430,6 +458,10 @@
       [
         "2026-12-22T09:33+00:00",
         204
+      ],
+      [
+        "2026-12-23T09:06+00:00",
+        204
       ]
     ],
     "1194473966861280": [
@@ -467,6 +499,10 @@
       ],
       [
         "2026-12-22T09:33+00:00",
+        122
+      ],
+      [
+        "2026-12-23T09:06+00:00",
         122
       ]
     ],
@@ -506,6 +542,10 @@
       [
         "2026-12-22T09:33+00:00",
         178
+      ],
+      [
+        "2026-12-23T09:06+00:00",
+        178
       ]
     ],
     "1762364132260141": [
@@ -532,6 +572,10 @@
       [
         "2026-12-22T09:33+00:00",
         50
+      ],
+      [
+        "2026-12-23T09:06+00:00",
+        50
       ]
     ],
     "1480966426942971": [
@@ -553,6 +597,10 @@
       ],
       [
         "2026-12-22T09:33+00:00",
+        15
+      ],
+      [
+        "2026-12-23T09:06+00:00",
         15
       ]
     ],
@@ -576,6 +624,10 @@
       [
         "2026-12-22T09:33+00:00",
         32
+      ],
+      [
+        "2026-12-23T09:06+00:00",
+        35
       ]
     ],
     "2209412989688954": [
@@ -594,6 +646,10 @@
       [
         "2026-12-22T09:33+00:00",
         93
+      ],
+      [
+        "2026-12-23T09:06+00:00",
+        94
       ]
     ],
     "928137773654632": [
@@ -611,6 +667,10 @@
       ],
       [
         "2026-12-22T09:33+00:00",
+        56
+      ],
+      [
+        "2026-12-23T09:06+00:00",
         56
       ]
     ],
@@ -630,6 +690,10 @@
       [
         "2026-12-22T09:33+00:00",
         9
+      ],
+      [
+        "2026-12-23T09:06+00:00",
+        9
       ]
     ],
     "2288332338556181": [
@@ -648,6 +712,10 @@
       [
         "2026-12-22T09:33+00:00",
         0
+      ],
+      [
+        "2026-12-23T09:06+00:00",
+        0
       ]
     ],
     "4559338974379987": [
@@ -661,6 +729,10 @@
       ],
       [
         "2026-12-22T09:33+00:00",
+        14
+      ],
+      [
+        "2026-12-23T09:06+00:00",
         14
       ]
     ],
@@ -676,6 +748,10 @@
       [
         "2026-12-22T09:33+00:00",
         26
+      ],
+      [
+        "2026-12-23T09:06+00:00",
+        26
       ]
     ],
     "1225267023163453": [
@@ -690,6 +766,10 @@
       [
         "2026-12-22T09:33+00:00",
         574
+      ],
+      [
+        "2026-12-23T09:06+00:00",
+        575
       ]
     ],
     "1470862991321537": [
@@ -704,6 +784,10 @@
       [
         "2026-12-22T09:33+00:00",
         20
+      ],
+      [
+        "2026-12-23T09:06+00:00",
+        27
       ]
     ],
     "1959143888405171": [
@@ -714,6 +798,10 @@
       [
         "2026-12-22T09:33+00:00",
         70
+      ],
+      [
+        "2026-12-23T09:06+00:00",
+        71
       ]
     ],
     "1442569701287612": [
@@ -723,6 +811,10 @@
       ],
       [
         "2026-12-22T09:33+00:00",
+        44
+      ],
+      [
+        "2026-12-23T09:06+00:00",
         44
       ]
     ],
@@ -734,6 +826,10 @@
       [
         "2026-12-22T09:33+00:00",
         8
+      ],
+      [
+        "2026-12-23T09:06+00:00",
+        8
       ]
     ],
     "3607945849365395": [
@@ -743,6 +839,10 @@
       ],
       [
         "2026-12-22T09:33+00:00",
+        13
+      ],
+      [
+        "2026-12-23T09:06+00:00",
         13
       ]
     ],
@@ -754,6 +854,10 @@
       [
         "2026-12-22T09:33+00:00",
         16
+      ],
+      [
+        "2026-12-23T09:06+00:00",
+        16
       ]
     ],
     "2530170454178319": [
@@ -764,11 +868,19 @@
       [
         "2026-12-22T09:33+00:00",
         1
+      ],
+      [
+        "2026-12-23T09:06+00:00",
+        1
       ]
     ],
     "1909383343840851": [
       [
         "2026-12-22T09:33+00:00",
+        10
+      ],
+      [
+        "2026-12-23T09:06+00:00",
         10
       ]
     ],
@@ -776,16 +888,40 @@
       [
         "2026-12-22T09:33+00:00",
         16
+      ],
+      [
+        "2026-12-23T09:06+00:00",
+        16
       ]
     ],
     "1330801112534954": [
       [
         "2026-12-22T09:33+00:00",
         10
+      ],
+      [
+        "2026-12-23T09:06+00:00",
+        10
+      ]
+    ],
+    "1608662628989237": [
+      [
+        "2026-12-23T09:06+00:00",
+        3
       ]
     ]
   },
   "videos": [
+    {
+      "id": "1608662628989237",
+      "title": "Ravana was once tied up by a king with 1000 ARMS! 😱🙏",
+      "text": "Ravana was once tied up by a king with 1000 ARMS! 😱🙏\n\nSahasrarjun served Guru Dattatreya with a true heart, and the Guru gave him one thousand arms. He stopped the whole Narmada river, and even Ravana had no chance.\n\nWith the Guru's grace, the impossible becomes possible.\n\nWho is the Guru of your life? Comment Jai Gurudev Datta 🙏\n\nFollow PuranOjas for a new story every day 🔔\n\n#Dattatreya #DattaJayanti #Ravana #GurudevDatta #Reels",
+      "views": 3,
+      "url": "https://www.facebook.com/reel/1608662628989237/",
+      "date": "2026-12-23",
+      "at": "2026-12-23T07:57:30+0000",
+      "likes": 0
+    },
     {
       "id": "1909383343840851",
       "title": "He was only 5... and Lord Vishnu came for him. ⭐",
@@ -820,7 +956,7 @@
       "id": "1959143888405171",
       "title": "The strongest warrior could not lift an old monkey's tail. 🐒",
       "text": "The strongest warrior could not lift an old monkey's tail. 🐒\n\nBhima tried with one hand... both hands... all his strength. Nothing.\n\"Who are you?\" he asked.\n\"I am Hanuman, your elder brother.\"\n\nTrue strength needs humility. 🙏\n\nDid you know they were brothers? Comment Jai Bajrangbali\n\nFollow PuranOjas for a new story every day 🔔\n\n#Hanuman #Bhima #Mahabharata #Bajrangbali #Reels",
-      "views": 70,
+      "views": 71,
       "url": "https://www.facebook.com/reel/1959143888405171/",
       "date": "2026-12-21",
       "at": "2026-12-21T08:05:57+0000",
@@ -900,7 +1036,7 @@
       "id": "1225267023163453",
       "title": "Lord Vishnu once became a fish so tiny it fit in a king's palms! 🐟",
       "text": "Lord Vishnu once became a fish so tiny it fit in a king's palms! 🐟\n\nThe kind king saved it. It grew too big for a kamandal, a pot, a pond, a lake... Then Vishnu revealed: the pralaya is coming in seven days.\n\nA golden horned fish pulled the king's boat through the great flood. That king became Manu, and that is why we are called manushya.\n\nA little kindness to a small creature can save the whole world.\n\nDid you know this story? Comment Om Namo Narayanaya 🙏\n\n#MatsyaAvatar #Vishnu #Dashavatar #HinduMythology #Reels",
-      "views": 574,
+      "views": 575,
       "url": "https://www.facebook.com/reel/1225267023163453/",
       "date": "2026-12-19",
       "at": "2026-12-19T12:08:32+0000",
@@ -910,7 +1046,7 @@
       "id": "1470862991321537",
       "title": "One saint had 24 gurus... and one of them was a bee! 🐝",
       "text": "One saint had 24 gurus... and one of them was a bee! 🐝\n\nFrom the earth: patience. From the bee: hoarding brings sorrow. From the pigeon: too much attachment hurts. From the moth: chasing glitter burns you. From the spider: God weaves the world and takes it back.\n\nWhen your eyes are open, the whole world is a school.\n\nThis Datta Jayanti, who is your guru? Comment Shri Gurudev Datta 🙏\n\n#Dattatreya #DattaJayanti #Guru #HinduMythology #Reels",
-      "views": 20,
+      "views": 27,
       "url": "https://www.facebook.com/reel/1470862991321537/",
       "date": "2026-12-19",
       "at": "2026-12-19T09:01:17+0000",
@@ -930,7 +1066,7 @@
       "id": "2209412989688954",
       "title": "Lord Shiva said food is only maya. So Maa Parvati took all the food away.",
       "text": "Lord Shiva said food is only maya. So Maa Parvati took all the food away.\n\nFields dried. Kitchens went cold. At last Mahadev went to Kashi with a begging bowl, and Maa Annapurna fed him with her own hands. He said: food itself is life.\n\nNever waste a single grain. Share this with your family and write Jai Maa Annapurna 🙏\n\n#Annapurna #Mahadev #AnnapurnaJayanti #Kashi #HinduMythology",
-      "views": 93,
+      "views": 94,
       "url": "https://www.facebook.com/reel/2209412989688954/",
       "date": "2026-12-18",
       "at": "2026-12-18T12:52:10+0000",
@@ -970,7 +1106,7 @@
       "id": "1194683263075927",
       "title": "Dattatreya Birth Story: When Brahma, Vishnu and Shiva Became Babies",
       "text": "Dattatreya Birth Story: When Brahma, Vishnu and Shiva Became Babies\n\nBrahma, Vishnu and Shiva came to test Mata Anasuya. With one sprinkle of holy water, she turned all three into little babies!\n\nThis is the birth story of Lord Dattatreya, and why Datta has three faces.\n\nShare it with your family before Datta Jayanti, and write Jai Gurudev Datta 🙏\n\n#Dattatreya #DattaJayanti #Anasuya #HinduMythology #GurudevDatta",
-      "views": 32,
+      "views": 35,
       "url": "https://www.facebook.com/reel/1194683263075927/",
       "date": "2026-12-17",
       "at": "2026-12-17T10:08:41+0000",
@@ -1091,7 +1227,7 @@
     {
       "id": "1225267023163453",
       "title": "Lord Vishnu once became a fish so tiny it fit in a king's palms! 🐟",
-      "views": 574,
+      "views": 575,
       "likes": 7,
       "url": "https://www.facebook.com/reel/1225267023163453/",
       "date": "2026-12-19"
@@ -1139,7 +1275,7 @@
     {
       "id": "2209412989688954",
       "title": "Lord Shiva said food is only maya. So Maa Parvati took all the food away.",
-      "views": 93,
+      "views": 94,
       "likes": 1,
       "url": "https://www.facebook.com/reel/2209412989688954/",
       "date": "2026-12-18"
@@ -1155,7 +1291,7 @@
     {
       "id": "1959143888405171",
       "title": "The strongest warrior could not lift an old monkey's tail. 🐒",
-      "views": 70,
+      "views": 71,
       "likes": 0,
       "url": "https://www.facebook.com/reel/1959143888405171/",
       "date": "2026-12-21"
@@ -1211,10 +1347,18 @@
     {
       "id": "1194683263075927",
       "title": "Dattatreya Birth Story: When Brahma, Vishnu and Shiva Became Babies",
-      "views": 32,
+      "views": 35,
       "likes": 1,
       "url": "https://www.facebook.com/reel/1194683263075927/",
       "date": "2026-12-17"
+    },
+    {
+      "id": "1470862991321537",
+      "title": "One saint had 24 gurus... and one of them was a bee! 🐝",
+      "views": 27,
+      "likes": 1,
+      "url": "https://www.facebook.com/reel/1470862991321537/",
+      "date": "2026-12-19"
     },
     {
       "id": "1895897341564261",
@@ -1222,14 +1366,6 @@
       "views": 26,
       "likes": 1,
       "url": "https://www.facebook.com/reel/1895897341564261/",
-      "date": "2026-12-19"
-    },
-    {
-      "id": "1470862991321537",
-      "title": "One saint had 24 gurus... and one of them was a bee! 🐝",
-      "views": 20,
-      "likes": 1,
-      "url": "https://www.facebook.com/reel/1470862991321537/",
       "date": "2026-12-19"
     },
     {

@@ -1,13 +1,9 @@
 {
   "platform": "threads",
-  "fetched_at": "2026-12-22T09:33:08+00:00",
+  "fetched_at": "2026-12-23T09:06:12+00:00",
   "missing": [],
   "name": "@puranojas",
   "daily": [
-    {
-      "date": "2026-11-21",
-      "views": 0
-    },
     {
       "date": "2026-11-22",
       "views": 0
@@ -127,9 +123,13 @@
     {
       "date": "2026-12-21",
       "views": 26
+    },
+    {
+      "date": "2026-12-22",
+      "views": 5
     }
   ],
-  "views_total": 180,
+  "views_total": 185,
   "followers": 0,
   "posts": 25,
   "video_hist": {
@@ -173,6 +173,10 @@
       [
         "2026-12-22T09:33+00:00",
         2
+      ],
+      [
+        "2026-12-23T09:06+00:00",
+        2
       ]
     ],
     "18109354079454399": [
@@ -214,6 +218,10 @@
       ],
       [
         "2026-12-22T09:33+00:00",
+        0
+      ],
+      [
+        "2026-12-23T09:06+00:00",
         0
       ]
     ],
@@ -257,6 +265,10 @@
       [
         "2026-12-22T09:33+00:00",
         0
+      ],
+      [
+        "2026-12-23T09:06+00:00",
+        0
       ]
     ],
     "18084616304386163": [
@@ -299,6 +311,10 @@
       [
         "2026-12-22T09:33+00:00",
         9
+      ],
+      [
+        "2026-12-23T09:06+00:00",
+        9
       ]
     ],
     "18109024928383230": [
@@ -325,6 +341,10 @@
       [
         "2026-12-22T09:33+00:00",
         25
+      ],
+      [
+        "2026-12-23T09:06+00:00",
+        25
       ]
     ],
     "17922877692524518": [
@@ -346,6 +366,10 @@
       ],
       [
         "2026-12-22T09:33+00:00",
+        16
+      ],
+      [
+        "2026-12-23T09:06+00:00",
         16
       ]
     ],
@@ -369,6 +393,10 @@
       [
         "2026-12-22T09:33+00:00",
         6
+      ],
+      [
+        "2026-12-23T09:06+00:00",
+        6
       ]
     ],
     "18135880879836541": [
@@ -391,6 +419,10 @@
       [
         "2026-12-22T09:33+00:00",
         1
+      ],
+      [
+        "2026-12-23T09:06+00:00",
+        2
       ]
     ],
     "17876805717644203": [
@@ -408,6 +440,10 @@
       ],
       [
         "2026-12-22T09:33+00:00",
+        6
+      ],
+      [
+        "2026-12-23T09:06+00:00",
         6
       ]
     ],
@@ -427,6 +463,10 @@
       [
         "2026-12-22T09:33+00:00",
         19
+      ],
+      [
+        "2026-12-23T09:06+00:00",
+        19
       ]
     ],
     "18487521970116230": [
@@ -440,6 +480,10 @@
       ],
       [
         "2026-12-22T09:33+00:00",
+        1
+      ],
+      [
+        "2026-12-23T09:06+00:00",
         1
       ]
     ],
@@ -455,6 +499,10 @@
       [
         "2026-12-22T09:33+00:00",
         9
+      ],
+      [
+        "2026-12-23T09:06+00:00",
+        9
       ]
     ],
     "18005706213054797": [
@@ -468,6 +516,10 @@
       ],
       [
         "2026-12-22T09:33+00:00",
+        5
+      ],
+      [
+        "2026-12-23T09:06+00:00",
         5
       ]
     ],
@@ -483,6 +535,10 @@
       [
         "2026-12-22T09:33+00:00",
         12
+      ],
+      [
+        "2026-12-23T09:06+00:00",
+        13
       ]
     ],
     "17948429784092572": [
@@ -492,6 +548,10 @@
       ],
       [
         "2026-12-22T09:33+00:00",
+        8
+      ],
+      [
+        "2026-12-23T09:06+00:00",
         8
       ]
     ],
@@ -503,6 +563,10 @@
       [
         "2026-12-22T09:33+00:00",
         2
+      ],
+      [
+        "2026-12-23T09:06+00:00",
+        2
       ]
     ],
     "18236233363328174": [
@@ -512,6 +576,10 @@
       ],
       [
         "2026-12-22T09:33+00:00",
+        7
+      ],
+      [
+        "2026-12-23T09:06+00:00",
         7
       ]
     ],
@@ -523,6 +591,10 @@
       [
         "2026-12-22T09:33+00:00",
         12
+      ],
+      [
+        "2026-12-23T09:06+00:00",
+        12
       ]
     ],
     "18401375731230735": [
@@ -532,6 +604,10 @@
       ],
       [
         "2026-12-22T09:33+00:00",
+        2
+      ],
+      [
+        "2026-12-23T09:06+00:00",
         2
       ]
     ],
@@ -543,17 +619,29 @@
       [
         "2026-12-22T09:33+00:00",
         11
+      ],
+      [
+        "2026-12-23T09:06+00:00",
+        11
       ]
     ],
     "18108973547368046": [
       [
         "2026-12-22T09:33+00:00",
         0
+      ],
+      [
+        "2026-12-23T09:06+00:00",
+        1
       ]
     ],
     "18040862039853390": [
       [
         "2026-12-22T09:33+00:00",
+        2
+      ],
+      [
+        "2026-12-23T09:06+00:00",
         2
       ]
     ],
@@ -561,15 +649,39 @@
       [
         "2026-12-22T09:33+00:00",
         15
+      ],
+      [
+        "2026-12-23T09:06+00:00",
+        15
+      ]
+    ],
+    "17999635863116128": [
+      [
+        "2026-12-23T09:06+00:00",
+        5
       ]
     ]
   },
   "videos": [
     {
+      "id": "17999635863116128",
+      "title": "Ravana was once tied up by a king with 1000 ARMS! 😱🙏",
+      "text": "Ravana was once tied up by a king with 1000 ARMS! 😱🙏\n\nSahasrarjun served Guru Dattatreya with a true heart, and the Guru gave him one thousand arms. He stopped the whole Narmada river, and even Ravana had no chance.\n\nWith the Guru's grace, the impossible becomes possible.\n\nWho is the Guru of your life? Comment Jai Gurudev Datta 🙏\n\nFollow PuranOjas for a new story every day 🔔\n\n#Dattatreya #DattaJayanti #Ravana #GurudevDatta #Reels",
+      "views": 5,
+      "url": "https://www.threads.com/@puranojas/post/DhSJNe0kpgn",
+      "date": "2026-12-23",
+      "at": "2026-12-23T07:57:32+0000",
+      "video": true,
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "shares": 0
+    },
+    {
       "id": "18108973547368046",
       "title": "He was only 5... and Lord Vishnu came for him. ⭐",
       "text": "He was only 5... and Lord Vishnu came for him. ⭐\n\nStopped from sitting on his father's lap, little Dhruva went to the forest.\nOm Namo Bhagavate Vasudevaya.\nFruits... leaves... only air.\n\nVishnu gave him a place that never moves: the pole star.\n\nSeen it at night? Comment Om Namo Bhagavate Vasudevaya 🙏\n\nFollow PuranOjas for a new story every day 🔔\n\n#Dhruva #DhruvTara #Vishnu #Bhakti #Reels",
-      "views": 0,
+      "views": 1,
       "url": "https://www.threads.com/@puranojas/post/DhN80cLErqA",
       "date": "2026-12-21",
       "at": "2026-12-21T16:52:19+0000",
@@ -737,7 +849,7 @@
       "id": "18380043853243700",
       "title": "One saint had 24 gurus... and one of them was a bee! 🐝\r",
       "text": "One saint had 24 gurus... and one of them was a bee! 🐝\r\n\r\nFrom the earth: patience. From the bee: hoarding brings sorrow. From the pigeon: too much attachment hurts. From the moth: chasing glitter burns you. From the spider: God weaves the world and takes it back.\r\n\r\nWhen your eyes are open, the whole world is a school.\r\n\r\nThis Datta Jayanti, who is your guru? Comment Shri Gurudev Datta 🙏\r\n\r\n#Dattatreya #DattaJayanti #Guru #HinduMythology #Reels",
-      "views": 12,
+      "views": 13,
       "url": "https://www.threads.com/@puranojas/post/DhH9VJWjIRI",
       "date": "2026-12-19",
       "at": "2026-12-19T09:01:21+0000",
@@ -807,7 +919,7 @@
       "id": "18135880879836541",
       "title": "Three gods came to test a mother. She turned them into babies! 👶👶👶\r",
       "text": "Three gods came to test a mother. She turned them into babies! 👶👶👶\r\n\r\nThis is the story of Mata Anasuya, Brahma, Vishnu and Shiva, and the birth of Lord Dattatreya.\r\n\r\nShare this with a mother who can do anything.\r\n\r\nHad you heard this Datta Jayanti story before? Comment Jai Gurudev Datta 🙏\r\n\r\n#Dattatreya #DattaJayanti #Anasuya #HinduMythology #Reels",
-      "views": 1,
+      "views": 2,
       "url": "https://www.threads.com/@puranojas/post/DhC8Id-ktHu",
       "date": "2026-12-17",
       "at": "2026-12-17T10:14:39+0000",
@@ -896,16 +1008,6 @@
       "date": "2026-12-08",
       "at": "2026-12-08T15:43:24+0000",
       "video": false
-    },
-    {
-      "id": "18036105938682044",
-      "title": "",
-      "text": "",
-      "views": null,
-      "url": "https://www.threads.com/@puranojas/post/DgsWmMnkU-O",
-      "date": "2026-12-08",
-      "at": "2026-12-08T15:43:21+0000",
-      "video": false
     }
   ],
   "top": [
@@ -942,20 +1044,20 @@
       "date": "2026-12-21"
     },
     {
+      "id": "18380043853243700",
+      "title": "One saint had 24 gurus... and one of them was a bee! 🐝\r",
+      "views": 13,
+      "likes": 0,
+      "url": "https://www.threads.com/@puranojas/post/DhH9VJWjIRI",
+      "date": "2026-12-19"
+    },
+    {
       "id": "18024987635954647",
       "title": "One dance... and the whole universe stopped to watch. 🔥",
       "views": 12,
       "likes": 0,
       "url": "https://www.threads.com/@puranojas/post/DhLHpE_E2PT",
       "date": "2026-12-20"
-    },
-    {
-      "id": "18380043853243700",
-      "title": "One saint had 24 gurus... and one of them was a bee! 🐝\r",
-      "views": 12,
-      "likes": 0,
-      "url": "https://www.threads.com/@puranojas/post/DhH9VJWjIRI",
-      "date": "2026-12-19"
     },
     {
       "id": "18119879678113277",
@@ -1014,6 +1116,14 @@
       "date": "2026-12-17"
     },
     {
+      "id": "17999635863116128",
+      "title": "Ravana was once tied up by a king with 1000 ARMS! 😱🙏",
+      "views": 5,
+      "likes": 0,
+      "url": "https://www.threads.com/@puranojas/post/DhSJNe0kpgn",
+      "date": "2026-12-23"
+    },
+    {
       "id": "18005706213054797",
       "title": "A king saved a tiny fish from the big fish.",
       "views": 5,
@@ -1046,28 +1156,20 @@
       "date": "2026-12-20"
     },
     {
+      "id": "18135880879836541",
+      "title": "Three gods came to test a mother. She turned them into babies! 👶👶👶\r",
+      "views": 2,
+      "likes": 0,
+      "url": "https://www.threads.com/@puranojas/post/DhC8Id-ktHu",
+      "date": "2026-12-17"
+    },
+    {
       "id": "17994982776097632",
       "title": "A king laughed at Lord Shiva and was cursed by Goddess Parvati. 🔱",
       "views": 2,
       "likes": 0,
       "url": "https://www.threads.com/@puranojas/post/Dgw-_1QEaab",
       "date": "2026-12-10"
-    },
-    {
-      "id": "18487521970116230",
-      "title": "A little boy reached the door of Death... and came back with its greatest secret. 🔥\r",
-      "views": 1,
-      "likes": 0,
-      "url": "https://www.threads.com/@puranojas/post/DhKgJS0EjLc",
-      "date": "2026-12-20"
-    },
-    {
-      "id": "18135880879836541",
-      "title": "Three gods came to test a mother. She turned them into babies! 👶👶👶\r",
-      "views": 1,
-      "likes": 0,
-      "url": "https://www.threads.com/@puranojas/post/DhC8Id-ktHu",
-      "date": "2026-12-17"
     }
   ]
 }
