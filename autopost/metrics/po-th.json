@@ -1,13 +1,9 @@
 {
   "platform": "threads",
-  "fetched_at": "2026-12-23T09:06:12+00:00",
+  "fetched_at": "2026-12-24T09:21:51+00:00",
   "missing": [],
   "name": "@puranojas",
   "daily": [
-    {
-      "date": "2026-11-22",
-      "views": 0
-    },
     {
       "date": "2026-11-23",
       "views": 0
@@ -127,9 +123,13 @@
     {
       "date": "2026-12-22",
       "views": 5
+    },
+    {
+      "date": "2026-12-23",
+      "views": 37
     }
   ],
-  "views_total": 185,
+  "views_total": 222,
   "followers": 0,
   "posts": 25,
   "video_hist": {
@@ -177,6 +177,10 @@
       [
         "2026-12-23T09:06+00:00",
         2
+      ],
+      [
+        "2026-12-24T09:22+00:00",
+        2
       ]
     ],
     "18109354079454399": [
@@ -223,98 +227,10 @@
       [
         "2026-12-23T09:06+00:00",
         0
-      ]
-    ],
-    "18021109823951422": [
+      ],
       [
-        "2026-12-15T09:48+00:00",
+        "2026-12-24T09:22+00:00",
         0
-      ],
-      [
-        "2026-12-15T10:42+00:00",
-        0
-      ],
-      [
-        "2026-12-15T22:09+00:00",
-        0
-      ],
-      [
-        "2026-12-16T13:44+00:00",
-        0
-      ],
-      [
-        "2026-12-17T08:52+00:00",
-        0
-      ],
-      [
-        "2026-12-18T08:46+00:00",
-        0
-      ],
-      [
-        "2026-12-19T08:34+00:00",
-        0
-      ],
-      [
-        "2026-12-20T08:44+00:00",
-        0
-      ],
-      [
-        "2026-12-21T09:39+00:00",
-        0
-      ],
-      [
-        "2026-12-22T09:33+00:00",
-        0
-      ],
-      [
-        "2026-12-23T09:06+00:00",
-        0
-      ]
-    ],
-    "18084616304386163": [
-      [
-        "2026-12-15T09:48+00:00",
-        9
-      ],
-      [
-        "2026-12-15T10:42+00:00",
-        9
-      ],
-      [
-        "2026-12-15T22:09+00:00",
-        9
-      ],
-      [
-        "2026-12-16T13:44+00:00",
-        9
-      ],
-      [
-        "2026-12-17T08:52+00:00",
-        9
-      ],
-      [
-        "2026-12-18T08:46+00:00",
-        9
-      ],
-      [
-        "2026-12-19T08:34+00:00",
-        9
-      ],
-      [
-        "2026-12-20T08:44+00:00",
-        9
-      ],
-      [
-        "2026-12-21T09:39+00:00",
-        9
-      ],
-      [
-        "2026-12-22T09:33+00:00",
-        9
-      ],
-      [
-        "2026-12-23T09:06+00:00",
-        9
       ]
     ],
     "18109024928383230": [
@@ -345,6 +261,10 @@
       [
         "2026-12-23T09:06+00:00",
         25
+      ],
+      [
+        "2026-12-24T09:22+00:00",
+        25
       ]
     ],
     "17922877692524518": [
@@ -370,6 +290,10 @@
       ],
       [
         "2026-12-23T09:06+00:00",
+        16
+      ],
+      [
+        "2026-12-24T09:22+00:00",
         16
       ]
     ],
@@ -397,6 +321,10 @@
       [
         "2026-12-23T09:06+00:00",
         6
+      ],
+      [
+        "2026-12-24T09:22+00:00",
+        6
       ]
     ],
     "18135880879836541": [
@@ -423,6 +351,10 @@
       [
         "2026-12-23T09:06+00:00",
         2
+      ],
+      [
+        "2026-12-24T09:22+00:00",
+        2
       ]
     ],
     "17876805717644203": [
@@ -444,6 +376,10 @@
       ],
       [
         "2026-12-23T09:06+00:00",
+        6
+      ],
+      [
+        "2026-12-24T09:22+00:00",
         6
       ]
     ],
@@ -467,6 +403,10 @@
       [
         "2026-12-23T09:06+00:00",
         19
+      ],
+      [
+        "2026-12-24T09:22+00:00",
+        19
       ]
     ],
     "18487521970116230": [
@@ -484,6 +424,10 @@
       ],
       [
         "2026-12-23T09:06+00:00",
+        1
+      ],
+      [
+        "2026-12-24T09:22+00:00",
         1
       ]
     ],
@@ -503,6 +447,10 @@
       [
         "2026-12-23T09:06+00:00",
         9
+      ],
+      [
+        "2026-12-24T09:22+00:00",
+        10
       ]
     ],
     "18005706213054797": [
@@ -520,6 +468,10 @@
       ],
       [
         "2026-12-23T09:06+00:00",
+        5
+      ],
+      [
+        "2026-12-24T09:22+00:00",
         5
       ]
     ],
@@ -539,6 +491,10 @@
       [
         "2026-12-23T09:06+00:00",
         13
+      ],
+      [
+        "2026-12-24T09:22+00:00",
+        13
       ]
     ],
     "17948429784092572": [
@@ -552,6 +508,10 @@
       ],
       [
         "2026-12-23T09:06+00:00",
+        8
+      ],
+      [
+        "2026-12-24T09:22+00:00",
         8
       ]
     ],
@@ -567,6 +527,10 @@
       [
         "2026-12-23T09:06+00:00",
         2
+      ],
+      [
+        "2026-12-24T09:22+00:00",
+        2
       ]
     ],
     "18236233363328174": [
@@ -580,6 +544,10 @@
       ],
       [
         "2026-12-23T09:06+00:00",
+        7
+      ],
+      [
+        "2026-12-24T09:22+00:00",
         7
       ]
     ],
@@ -595,6 +563,10 @@
       [
         "2026-12-23T09:06+00:00",
         12
+      ],
+      [
+        "2026-12-24T09:22+00:00",
+        12
       ]
     ],
     "18401375731230735": [
@@ -608,6 +580,10 @@
       ],
       [
         "2026-12-23T09:06+00:00",
+        2
+      ],
+      [
+        "2026-12-24T09:22+00:00",
         2
       ]
     ],
@@ -623,6 +599,10 @@
       [
         "2026-12-23T09:06+00:00",
         11
+      ],
+      [
+        "2026-12-24T09:22+00:00",
+        11
       ]
     ],
     "18108973547368046": [
@@ -632,6 +612,10 @@
       ],
       [
         "2026-12-23T09:06+00:00",
+        1
+      ],
+      [
+        "2026-12-24T09:22+00:00",
         1
       ]
     ],
@@ -643,6 +627,10 @@
       [
         "2026-12-23T09:06+00:00",
         2
+      ],
+      [
+        "2026-12-24T09:22+00:00",
+        2
       ]
     ],
     "18026681693869227": [
@@ -653,16 +641,84 @@
       [
         "2026-12-23T09:06+00:00",
         15
+      ],
+      [
+        "2026-12-24T09:22+00:00",
+        15
       ]
     ],
     "17999635863116128": [
       [
         "2026-12-23T09:06+00:00",
         5
+      ],
+      [
+        "2026-12-24T09:22+00:00",
+        5
+      ]
+    ],
+    "17997698493079329": [
+      [
+        "2026-12-24T09:22+00:00",
+        1
+      ]
+    ],
+    "18054735677826592": [
+      [
+        "2026-12-24T09:22+00:00",
+        30
+      ]
+    ],
+    "18238408477335265": [
+      [
+        "2026-12-24T09:22+00:00",
+        2
       ]
     ]
   },
   "videos": [
+    {
+      "id": "17997698493079329",
+      "title": "His first boon was not for himself. It was for the father who gave him away. 🔥",
+      "text": "His first boon was not for himself. It was for the father who gave him away. 🔥\n\nNachiketa and Yama, Part 6 of 14. Part 7 comes next. Follow PuranOjas so you don’t miss it 🔔\n\nFull story on our channel. Which part are you on? Comment below 🙏\n\n#Nachiketa #Yamraj #KathaUpanishad #HinduMythology #Reels",
+      "views": 1,
+      "url": "https://www.threads.com/@puranojas/post/DhS26Hekr2U",
+      "date": "2026-12-23",
+      "at": "2026-12-23T14:36:51+0000",
+      "video": true,
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "shares": 0
+    },
+    {
+      "id": "18054735677826592",
+      "title": "Lord Balaji is still repaying a loan, and he took it from Kuber! 😱🙏",
+      "text": "Lord Balaji is still repaying a loan, and he took it from Kuber! 😱🙏\n\nSage Bhrigu kicked Vishnu's chest. Vishnu only smiled and pressed his feet. But Mata Lakshmi left Vaikuntha. To marry Padmavati, Srinivasa took a huge loan from Kuber.\n\nThat is why devotees give at Tirupati.\n\nHave you had Balaji's darshan? Comment Govinda Govinda 🙏\n\nFollow PuranOjas for a new story every day 🔔\n\n#TirupatiBalaji #Balaji #Venkateswara #Govinda #Reels",
+      "views": 30,
+      "url": "https://www.threads.com/@puranojas/post/DhSk0TpDH01",
+      "date": "2026-12-23",
+      "at": "2026-12-23T11:58:47+0000",
+      "video": true,
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "shares": 0
+    },
+    {
+      "id": "18238408477335265",
+      "title": "For three nights he waited at Yama's door, without eating anything. 🔥",
+      "text": "For three nights he waited at Yama's door, without eating anything. 🔥\n\nNachiketa and Yama, Part 5 of 14. Part 6 comes next. Follow PuranOjas so you don’t miss it 🔔\n\nFull story on our channel. Which part are you on? Comment below 🙏\n\n#Nachiketa #Yamraj #KathaUpanishad #HinduMythology #Reels",
+      "views": 2,
+      "url": "https://www.threads.com/@puranojas/post/DhSWCh2kYwu",
+      "date": "2026-12-23",
+      "at": "2026-12-23T09:49:39+0000",
+      "video": true,
+      "likes": 0,
+      "comments": 0,
+      "reposts": 0,
+      "shares": 0
+    },
     {
       "id": "17999635863116128",
       "title": "Ravana was once tied up by a king with 1000 ARMS! 😱🙏",
@@ -821,7 +877,7 @@
       "id": "17993173133878039",
       "title": "Ravana took Sita Mata away... and only ONE old bird came to stop him. 🦅\r",
       "text": "Ravana took Sita Mata away... and only ONE old bird came to stop him. 🦅\r\n\r\nJatayu broke Ravana's bow, threw down his charioteer and smashed his chariot. Ravana cut his wings.\r\n\r\nWith his last breath he told Shri Ram: \"Lord, he went south.\"\r\n\r\nShri Ram gave him the last rites like his own father.\r\n\r\nJatayu lost the battle, but became immortal.\r\n\r\nIf you were there, what would you do? Comment Jai Shri Ram 🙏\r\n\r\n#Jatayu #Ramayana #ShriRam #Ravana #Reels",
-      "views": 9,
+      "views": 10,
       "url": "https://www.threads.com/@puranojas/post/DhIehqhCZOP",
       "date": "2026-12-19",
       "at": "2026-12-19T13:51:25+0000",
@@ -970,47 +1026,17 @@
       "comments": 0,
       "reposts": 0,
       "shares": 0
-    },
-    {
-      "id": "18021109823951422",
-      "title": "Why is Goddess Lakshmi worshipped every Thursday during Margashirsha? 🪷",
-      "text": "Why is Goddess Lakshmi worshipped every Thursday during Margashirsha? 🪷\n\nThe traditional story of Queen Surat Chandrika and Princess Shyambala teaches us a powerful lesson.\n\nWealth without humility is incomplete. True prosperity begins with gratitude and devotion.\n\n🙏 Jai Mata Mahalakshmi!\n\n#Mahalakshmi #Margashirsha #LakshmiVrat #HinduMythology #PuranOjas",
-      "views": 0,
-      "url": "https://www.threads.com/@puranojas/post/DguN8dnES5u",
-      "date": "2026-12-09",
-      "at": "2026-12-09T09:06:42+0000",
-      "video": true,
-      "likes": 1,
-      "comments": 0,
-      "reposts": 0,
-      "shares": 0
-    },
-    {
-      "id": "18084616304386163",
-      "title": "Why did Goddess Lakshmi choose Lord Vishnu? 🪷",
-      "text": "Why did Goddess Lakshmi choose Lord Vishnu? 🪷\n\nDuring Samudra Manthan, many possessed power and knowledge, but lacked perfect self-control and freedom from attachment.\n\nGoddess Lakshmi chose Lord Vishnu for his divine virtues.\n\nThe lesson? True character is more valuable than wealth.\n\n🙏 Jai Mata Lakshmi!\n\n#GoddessLakshmi #LordVishnu #SamudraManthan #HinduMythology #PuranOjas",
-      "views": 9,
-      "url": "https://www.threads.com/@puranojas/post/DgsWlOKkd7T",
-      "date": "2026-12-08",
-      "at": "2026-12-08T15:43:59+0000",
-      "video": true,
-      "likes": 1,
-      "comments": 0,
-      "reposts": 0,
-      "shares": 0
-    },
-    {
-      "id": "18131209096946777",
-      "title": "",
-      "text": "",
-      "views": null,
-      "url": "https://www.threads.com/@puranojas/post/DgsWmnTETjJ",
-      "date": "2026-12-08",
-      "at": "2026-12-08T15:43:24+0000",
-      "video": false
     }
   ],
   "top": [
+    {
+      "id": "18054735677826592",
+      "title": "Lord Balaji is still repaying a loan, and he took it from Kuber! 😱🙏",
+      "views": 30,
+      "likes": 0,
+      "url": "https://www.threads.com/@puranojas/post/DhSk0TpDH01",
+      "date": "2026-12-23"
+    },
     {
       "id": "18109024928383230",
       "title": "Why do donkeys pull Surya Dev's chariot in Kharmas? 🌞",
@@ -1070,18 +1096,10 @@
     {
       "id": "17993173133878039",
       "title": "Ravana took Sita Mata away... and only ONE old bird came to stop him. 🦅\r",
-      "views": 9,
+      "views": 10,
       "likes": 0,
       "url": "https://www.threads.com/@puranojas/post/DhIehqhCZOP",
       "date": "2026-12-19"
-    },
-    {
-      "id": "18084616304386163",
-      "title": "Why did Goddess Lakshmi choose Lord Vishnu? 🪷",
-      "views": 9,
-      "likes": 1,
-      "url": "https://www.threads.com/@puranojas/post/DgsWlOKkd7T",
-      "date": "2026-12-08"
     },
     {
       "id": "17948429784092572",
@@ -1132,6 +1150,14 @@
       "date": "2026-12-19"
     },
     {
+      "id": "18238408477335265",
+      "title": "For three nights he waited at Yama's door, without eating anything. 🔥",
+      "views": 2,
+      "likes": 0,
+      "url": "https://www.threads.com/@puranojas/post/DhSWCh2kYwu",
+      "date": "2026-12-23"
+    },
+    {
       "id": "18040862039853390",
       "title": "In anger, the father said: \"I give you to Death!\" And the boy was not afraid. 🔥",
       "views": 2,
@@ -1162,14 +1188,6 @@
       "likes": 0,
       "url": "https://www.threads.com/@puranojas/post/DhC8Id-ktHu",
       "date": "2026-12-17"
-    },
-    {
-      "id": "17994982776097632",
-      "title": "A king laughed at Lord Shiva and was cursed by Goddess Parvati. 🔱",
-      "views": 2,
-      "likes": 0,
-      "url": "https://www.threads.com/@puranojas/post/Dgw-_1QEaab",
-      "date": "2026-12-10"
     }
   ]
 }

@@ -1,14 +1,10 @@
 {
   "platform": "facebook",
-  "fetched_at": "2026-12-23T09:06:28+00:00",
+  "fetched_at": "2026-12-24T09:21:47+00:00",
   "missing": [],
   "name": "PuranOjas",
   "followers": 5,
   "daily": [
-    {
-      "date": "2026-11-24",
-      "views": 0
-    },
     {
       "date": "2026-11-25",
       "views": 0
@@ -124,9 +120,13 @@
     {
       "date": "2026-12-23",
       "views": 12
+    },
+    {
+      "date": "2026-12-24",
+      "views": 133
     }
   ],
-  "views_total": 2267,
+  "views_total": 2400,
   "video_hist": {
     "2710904596039780": [
       [
@@ -167,6 +167,10 @@
       ],
       [
         "2026-12-23T09:06+00:00",
+        37
+      ],
+      [
+        "2026-12-24T09:22+00:00",
         37
       ]
     ],
@@ -210,6 +214,10 @@
       [
         "2026-12-23T09:06+00:00",
         63
+      ],
+      [
+        "2026-12-24T09:22+00:00",
+        63
       ]
     ],
     "1189561470254212": [
@@ -251,6 +259,10 @@
       ],
       [
         "2026-12-23T09:06+00:00",
+        61
+      ],
+      [
+        "2026-12-24T09:22+00:00",
         61
       ]
     ],
@@ -294,6 +306,10 @@
       [
         "2026-12-23T09:06+00:00",
         14
+      ],
+      [
+        "2026-12-24T09:22+00:00",
+        14
       ]
     ],
     "2462973854522323": [
@@ -335,6 +351,10 @@
       ],
       [
         "2026-12-23T09:06+00:00",
+        180
+      ],
+      [
+        "2026-12-24T09:22+00:00",
         180
       ]
     ],
@@ -378,6 +398,10 @@
       [
         "2026-12-23T09:06+00:00",
         92
+      ],
+      [
+        "2026-12-24T09:22+00:00",
+        92
       ]
     ],
     "1103565582709764": [
@@ -420,132 +444,10 @@
       [
         "2026-12-23T09:06+00:00",
         222
-      ]
-    ],
-    "1507526561442827": [
-      [
-        "2026-12-15T10:42+00:00",
-        204
       ],
       [
-        "2026-12-15T22:09+00:00",
-        204
-      ],
-      [
-        "2026-12-16T13:44+00:00",
-        204
-      ],
-      [
-        "2026-12-17T08:52+00:00",
-        204
-      ],
-      [
-        "2026-12-18T08:46+00:00",
-        204
-      ],
-      [
-        "2026-12-19T08:34+00:00",
-        204
-      ],
-      [
-        "2026-12-20T08:44+00:00",
-        204
-      ],
-      [
-        "2026-12-21T09:40+00:00",
-        204
-      ],
-      [
-        "2026-12-22T09:33+00:00",
-        204
-      ],
-      [
-        "2026-12-23T09:06+00:00",
-        204
-      ]
-    ],
-    "1194473966861280": [
-      [
-        "2026-12-15T10:42+00:00",
-        122
-      ],
-      [
-        "2026-12-15T22:09+00:00",
-        122
-      ],
-      [
-        "2026-12-16T13:44+00:00",
-        122
-      ],
-      [
-        "2026-12-17T08:52+00:00",
-        122
-      ],
-      [
-        "2026-12-18T08:46+00:00",
-        122
-      ],
-      [
-        "2026-12-19T08:34+00:00",
-        122
-      ],
-      [
-        "2026-12-20T08:44+00:00",
-        122
-      ],
-      [
-        "2026-12-21T09:40+00:00",
-        122
-      ],
-      [
-        "2026-12-22T09:33+00:00",
-        122
-      ],
-      [
-        "2026-12-23T09:06+00:00",
-        122
-      ]
-    ],
-    "1633988334722218": [
-      [
-        "2026-12-15T10:42+00:00",
-        176
-      ],
-      [
-        "2026-12-15T22:09+00:00",
-        176
-      ],
-      [
-        "2026-12-16T13:44+00:00",
-        176
-      ],
-      [
-        "2026-12-17T08:52+00:00",
-        176
-      ],
-      [
-        "2026-12-18T08:46+00:00",
-        177
-      ],
-      [
-        "2026-12-19T08:34+00:00",
-        178
-      ],
-      [
-        "2026-12-20T08:44+00:00",
-        178
-      ],
-      [
-        "2026-12-21T09:40+00:00",
-        178
-      ],
-      [
-        "2026-12-22T09:33+00:00",
-        178
-      ],
-      [
-        "2026-12-23T09:06+00:00",
-        178
+        "2026-12-24T09:22+00:00",
+        222
       ]
     ],
     "1762364132260141": [
@@ -576,6 +478,10 @@
       [
         "2026-12-23T09:06+00:00",
         50
+      ],
+      [
+        "2026-12-24T09:22+00:00",
+        50
       ]
     ],
     "1480966426942971": [
@@ -601,6 +507,10 @@
       ],
       [
         "2026-12-23T09:06+00:00",
+        15
+      ],
+      [
+        "2026-12-24T09:22+00:00",
         15
       ]
     ],
@@ -628,6 +538,10 @@
       [
         "2026-12-23T09:06+00:00",
         35
+      ],
+      [
+        "2026-12-24T09:22+00:00",
+        36
       ]
     ],
     "2209412989688954": [
@@ -649,6 +563,10 @@
       ],
       [
         "2026-12-23T09:06+00:00",
+        94
+      ],
+      [
+        "2026-12-24T09:22+00:00",
         94
       ]
     ],
@@ -672,6 +590,10 @@
       [
         "2026-12-23T09:06+00:00",
         56
+      ],
+      [
+        "2026-12-24T09:22+00:00",
+        56
       ]
     ],
     "2680569745723365": [
@@ -693,6 +615,10 @@
       ],
       [
         "2026-12-23T09:06+00:00",
+        9
+      ],
+      [
+        "2026-12-24T09:22+00:00",
         9
       ]
     ],
@@ -716,6 +642,10 @@
       [
         "2026-12-23T09:06+00:00",
         0
+      ],
+      [
+        "2026-12-24T09:22+00:00",
+        0
       ]
     ],
     "4559338974379987": [
@@ -733,6 +663,10 @@
       ],
       [
         "2026-12-23T09:06+00:00",
+        14
+      ],
+      [
+        "2026-12-24T09:22+00:00",
         14
       ]
     ],
@@ -752,6 +686,10 @@
       [
         "2026-12-23T09:06+00:00",
         26
+      ],
+      [
+        "2026-12-24T09:22+00:00",
+        26
       ]
     ],
     "1225267023163453": [
@@ -769,6 +707,10 @@
       ],
       [
         "2026-12-23T09:06+00:00",
+        575
+      ],
+      [
+        "2026-12-24T09:22+00:00",
         575
       ]
     ],
@@ -788,6 +730,10 @@
       [
         "2026-12-23T09:06+00:00",
         27
+      ],
+      [
+        "2026-12-24T09:22+00:00",
+        28
       ]
     ],
     "1959143888405171": [
@@ -801,6 +747,10 @@
       ],
       [
         "2026-12-23T09:06+00:00",
+        71
+      ],
+      [
+        "2026-12-24T09:22+00:00",
         71
       ]
     ],
@@ -816,6 +766,10 @@
       [
         "2026-12-23T09:06+00:00",
         44
+      ],
+      [
+        "2026-12-24T09:22+00:00",
+        44
       ]
     ],
     "1039315019218340": [
@@ -829,6 +783,10 @@
       ],
       [
         "2026-12-23T09:06+00:00",
+        8
+      ],
+      [
+        "2026-12-24T09:22+00:00",
         8
       ]
     ],
@@ -844,6 +802,10 @@
       [
         "2026-12-23T09:06+00:00",
         13
+      ],
+      [
+        "2026-12-24T09:22+00:00",
+        13
       ]
     ],
     "2393587291392013": [
@@ -857,6 +819,10 @@
       ],
       [
         "2026-12-23T09:06+00:00",
+        16
+      ],
+      [
+        "2026-12-24T09:22+00:00",
         16
       ]
     ],
@@ -872,6 +838,10 @@
       [
         "2026-12-23T09:06+00:00",
         1
+      ],
+      [
+        "2026-12-24T09:22+00:00",
+        1
       ]
     ],
     "1909383343840851": [
@@ -881,6 +851,10 @@
       ],
       [
         "2026-12-23T09:06+00:00",
+        10
+      ],
+      [
+        "2026-12-24T09:22+00:00",
         10
       ]
     ],
@@ -892,6 +866,10 @@
       [
         "2026-12-23T09:06+00:00",
         16
+      ],
+      [
+        "2026-12-24T09:22+00:00",
+        16
       ]
     ],
     "1330801112534954": [
@@ -902,25 +880,81 @@
       [
         "2026-12-23T09:06+00:00",
         10
+      ],
+      [
+        "2026-12-24T09:22+00:00",
+        10
       ]
     ],
     "1608662628989237": [
       [
         "2026-12-23T09:06+00:00",
         3
+      ],
+      [
+        "2026-12-24T09:22+00:00",
+        43
+      ]
+    ],
+    "2382084902570598": [
+      [
+        "2026-12-24T09:22+00:00",
+        50
+      ]
+    ],
+    "2356526605192760": [
+      [
+        "2026-12-24T09:22+00:00",
+        8
+      ]
+    ],
+    "2481359722697109": [
+      [
+        "2026-12-24T09:22+00:00",
+        30
       ]
     ]
   },
   "videos": [
     {
+      "id": "2382084902570598",
+      "title": "His first boon was not for himself. It was for the father who gave him away. 🔥",
+      "text": "His first boon was not for himself. It was for the father who gave him away. 🔥\n\nNachiketa and Yama, Part 6 of 14. Part 7 comes next. Follow PuranOjas so you don’t miss it 🔔\n\nFull story on our channel. Which part are you on? Comment below 🙏\n\n#Nachiketa #Yamraj #KathaUpanishad #HinduMythology #Reels",
+      "views": 50,
+      "url": "https://www.facebook.com/reel/2382084902570598/",
+      "date": "2026-12-23",
+      "at": "2026-12-23T14:36:49+0000",
+      "likes": 0
+    },
+    {
+      "id": "2356526605192760",
+      "title": "Lord Balaji is still repaying a loan, and he took it from Kuber! 😱🙏",
+      "text": "Lord Balaji is still repaying a loan, and he took it from Kuber! 😱🙏\n\nSage Bhrigu kicked Vishnu's chest. Vishnu only smiled and pressed his feet. But Mata Lakshmi left Vaikuntha. To marry Padmavati, Srinivasa took a huge loan from Kuber.\n\nThat is why devotees give at Tirupati.\n\nHave you had Balaji's darshan? Comment Govinda Govinda 🙏\n\nFollow PuranOjas for a new story every day 🔔\n\n#TirupatiBalaji #Balaji #Venkateswara #Govinda #Reels",
+      "views": 8,
+      "url": "https://www.facebook.com/reel/2356526605192760/",
+      "date": "2026-12-23",
+      "at": "2026-12-23T11:58:44+0000",
+      "likes": 0
+    },
+    {
+      "id": "2481359722697109",
+      "title": "For three nights he waited at Yama's door, without eating anything. 🔥",
+      "text": "For three nights he waited at Yama's door, without eating anything. 🔥\n\nNachiketa and Yama, Part 5 of 14. Part 6 comes next. Follow PuranOjas so you don’t miss it 🔔\n\nFull story on our channel. Which part are you on? Comment below 🙏\n\n#Nachiketa #Yamraj #KathaUpanishad #HinduMythology #Reels",
+      "views": 30,
+      "url": "https://www.facebook.com/reel/2481359722697109/",
+      "date": "2026-12-23",
+      "at": "2026-12-23T09:49:36+0000",
+      "likes": 0
+    },
+    {
       "id": "1608662628989237",
       "title": "Ravana was once tied up by a king with 1000 ARMS! 😱🙏",
       "text": "Ravana was once tied up by a king with 1000 ARMS! 😱🙏\n\nSahasrarjun served Guru Dattatreya with a true heart, and the Guru gave him one thousand arms. He stopped the whole Narmada river, and even Ravana had no chance.\n\nWith the Guru's grace, the impossible becomes possible.\n\nWho is the Guru of your life? Comment Jai Gurudev Datta 🙏\n\nFollow PuranOjas for a new story every day 🔔\n\n#Dattatreya #DattaJayanti #Ravana #GurudevDatta #Reels",
-      "views": 3,
+      "views": 43,
       "url": "https://www.facebook.com/reel/1608662628989237/",
       "date": "2026-12-23",
       "at": "2026-12-23T07:57:30+0000",
-      "likes": 0
+      "likes": 1
     },
     {
       "id": "1909383343840851",
@@ -1046,7 +1080,7 @@
       "id": "1470862991321537",
       "title": "One saint had 24 gurus... and one of them was a bee! 🐝",
       "text": "One saint had 24 gurus... and one of them was a bee! 🐝\n\nFrom the earth: patience. From the bee: hoarding brings sorrow. From the pigeon: too much attachment hurts. From the moth: chasing glitter burns you. From the spider: God weaves the world and takes it back.\n\nWhen your eyes are open, the whole world is a school.\n\nThis Datta Jayanti, who is your guru? Comment Shri Gurudev Datta 🙏\n\n#Dattatreya #DattaJayanti #Guru #HinduMythology #Reels",
-      "views": 27,
+      "views": 28,
       "url": "https://www.facebook.com/reel/1470862991321537/",
       "date": "2026-12-19",
       "at": "2026-12-19T09:01:17+0000",
@@ -1106,7 +1140,7 @@
       "id": "1194683263075927",
       "title": "Dattatreya Birth Story: When Brahma, Vishnu and Shiva Became Babies",
       "text": "Dattatreya Birth Story: When Brahma, Vishnu and Shiva Became Babies\n\nBrahma, Vishnu and Shiva came to test Mata Anasuya. With one sprinkle of holy water, she turned all three into little babies!\n\nThis is the birth story of Lord Dattatreya, and why Datta has three faces.\n\nShare it with your family before Datta Jayanti, and write Jai Gurudev Datta 🙏\n\n#Dattatreya #DattaJayanti #Anasuya #HinduMythology #GurudevDatta",
-      "views": 35,
+      "views": 36,
       "url": "https://www.facebook.com/reel/1194683263075927/",
       "date": "2026-12-17",
       "at": "2026-12-17T10:08:41+0000",
@@ -1191,36 +1225,6 @@
       "date": "2026-12-09",
       "at": "2026-12-09T09:04:40+0000",
       "likes": 2
-    },
-    {
-      "id": "1507526561442827",
-      "title": "Why Did Goddess Lakshmi Choose Lord Vishnu? The Divine Story of Samudra Manthan!",
-      "text": "Why Did Goddess Lakshmi Choose Lord Vishnu? The Divine Story of Samudra Manthan!\n\nHave you ever wondered why Goddess Lakshmi chose Lord Vishnu over all the gods and demons? 🪷\n\nAccording to Hindu mythology, Goddess Lakshmi emerged during Samudra Manthan, the legendary churning of the cosmic ocean.\n\nEvery god and demon desired her, but Goddess Lakshmi was searching for someone who possessed true divine virtues.\n\nShe ultimately chose Lord Vishnu for his wisdom, self-control and extraordinary divine qualities.\n\nThis beautiful story teaches us that character and virtues are more valuable than material wealth.\n\n🙏 Comment \"Jai Mata Lakshmi\" and share this divine story with your family and friends.\n\nFollow PuranOjas for more Hindu mythology, Sanatan Dharma, spiritual wisdom and ancient Indian legends.\n\n#MataLakshmi #LordVishnu #SamudraManthan #HinduMythology #PuranOjas",
-      "views": 204,
-      "url": "https://www.facebook.com/reel/1507526561442827/",
-      "date": "2026-12-08",
-      "at": "2026-12-08T15:40:52+0000",
-      "likes": 7
-    },
-    {
-      "id": "1194473966861280",
-      "title": "Why Does Lord Jagannath Change His Body? The Secret of Brahma Padartha!",
-      "text": "Why Does Lord Jagannath Change His Body? The Secret of Brahma Padartha!\n\nThere is a sacred temple in India where the divine idols are ceremonially given new bodies. 🛕\n\nThis extraordinary tradition is called Nabakalebara and takes place at the Puri Jagannath Temple.\n\nDuring this ritual, new idols are carved from sacred neem wood, and a mysterious sacred element called Brahma Padartha is transferred from the old idols to the new ones.\n\nAccording to traditional beliefs, this sacred element is associated with Lord Krishna's divine remains. Its actual identity, however, remains a closely guarded secret.\n\nThis ancient Hindu tradition symbolizes the eternal nature of the soul.\n\nWhat do you believe Brahma Padartha could be?\n\n🙏 Comment \"Jai Jagannath\" and share this fascinating story with your family and friends.\n\nFollow PuranOjas for Hindu mythology, spiritual wisdom and ancient Indian temple mysteries.\n\n#LordJagannath #JagannathTemple #SanatanDharma #Nabakalebara #PuranOjas",
-      "views": 122,
-      "url": "https://www.facebook.com/reel/1194473966861280/",
-      "date": "2026-12-08",
-      "at": "2026-12-08T12:18:49+0000",
-      "likes": 1
-    },
-    {
-      "id": "1633988334722218",
-      "title": "Why Is Lord Jagannath's Idol Incomplete? The Incredible Ancient Legend!",
-      "text": "Why Is Lord Jagannath's Idol Incomplete? The Incredible Ancient Legend!\n\nHave you ever wondered why Lord Jagannath's idol does not have fully formed hands and feet? 🛕\n\nAccording to a traditional legend, Lord Vishwakarma appeared as an elderly sculptor to create the sacred idols for King Indradyumna.\n\nBut when the king opened the forbidden door, the sculptor disappeared, leaving the idols unfinished.\n\nDiscover the incredible story behind Lord Jagannath, Balabhadra and Subhadra at the famous Puri Jagannath Temple.\n\n🙏 Have you ever visited this sacred temple?\n\nComment \"Jai Jagannath\" and share this story with your family and friends.\n\nFollow PuranOjas for more Hindu mythology stories, ancient mysteries and spiritual wisdom.\n\n#LordJagannath #JagannathTemple #HinduMythology #SanatanDharma #PuranOjas",
-      "views": 178,
-      "url": "https://www.facebook.com/reel/1633988334722218/",
-      "date": "2026-12-08",
-      "at": "2026-12-08T10:11:57+0000",
-      "likes": 6
     }
   ],
   "top": [
@@ -1241,36 +1245,12 @@
       "date": "2026-12-09"
     },
     {
-      "id": "1507526561442827",
-      "title": "Why Did Goddess Lakshmi Choose Lord Vishnu? The Divine Story of Samudra Manthan!",
-      "views": 204,
-      "likes": 7,
-      "url": "https://www.facebook.com/reel/1507526561442827/",
-      "date": "2026-12-08"
-    },
-    {
       "id": "2462973854522323",
       "title": "The King Who Laughed at Lord Shiva and Was Cursed by Goddess Parvati!",
       "views": 180,
       "likes": 3,
       "url": "https://www.facebook.com/reel/2462973854522323/",
       "date": "2026-12-10"
-    },
-    {
-      "id": "1633988334722218",
-      "title": "Why Is Lord Jagannath's Idol Incomplete? The Incredible Ancient Legend!",
-      "views": 178,
-      "likes": 6,
-      "url": "https://www.facebook.com/reel/1633988334722218/",
-      "date": "2026-12-08"
-    },
-    {
-      "id": "1194473966861280",
-      "title": "Why Does Lord Jagannath Change His Body? The Secret of Brahma Padartha!",
-      "views": 122,
-      "likes": 1,
-      "url": "https://www.facebook.com/reel/1194473966861280/",
-      "date": "2026-12-08"
     },
     {
       "id": "2209412989688954",
@@ -1321,6 +1301,14 @@
       "date": "2026-12-18"
     },
     {
+      "id": "2382084902570598",
+      "title": "His first boon was not for himself. It was for the father who gave him away. 🔥",
+      "views": 50,
+      "likes": 0,
+      "url": "https://www.facebook.com/reel/2382084902570598/",
+      "date": "2026-12-23"
+    },
+    {
       "id": "1762364132260141",
       "title": "Kharmas Story: Why Donkeys Pull Surya Dev's Chariot",
       "views": 50,
@@ -1337,6 +1325,14 @@
       "date": "2026-12-21"
     },
     {
+      "id": "1608662628989237",
+      "title": "Ravana was once tied up by a king with 1000 ARMS! 😱🙏",
+      "views": 43,
+      "likes": 1,
+      "url": "https://www.facebook.com/reel/1608662628989237/",
+      "date": "2026-12-23"
+    },
+    {
       "id": "2710904596039780",
       "title": "Untitled Video",
       "views": 37,
@@ -1347,15 +1343,23 @@
     {
       "id": "1194683263075927",
       "title": "Dattatreya Birth Story: When Brahma, Vishnu and Shiva Became Babies",
-      "views": 35,
+      "views": 36,
       "likes": 1,
       "url": "https://www.facebook.com/reel/1194683263075927/",
       "date": "2026-12-17"
     },
     {
+      "id": "2481359722697109",
+      "title": "For three nights he waited at Yama's door, without eating anything. 🔥",
+      "views": 30,
+      "likes": 0,
+      "url": "https://www.facebook.com/reel/2481359722697109/",
+      "date": "2026-12-23"
+    },
+    {
       "id": "1470862991321537",
       "title": "One saint had 24 gurus... and one of them was a bee! 🐝",
-      "views": 27,
+      "views": 28,
       "likes": 1,
       "url": "https://www.facebook.com/reel/1470862991321537/",
       "date": "2026-12-19"
