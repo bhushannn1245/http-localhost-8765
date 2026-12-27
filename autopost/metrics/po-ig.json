@@ -1,11 +1,193 @@
 {
   "platform": "instagram",
-  "fetched_at": "2026-12-27T13:07:14+00:00",
+  "fetched_at": "2026-12-27T13:55:05+00:00",
   "missing": [],
   "name": "@puranojas",
   "followers": 16,
   "posts": 38,
-  "views_total": 21961,
+  "views_total": 27253,
+  "daily": [
+    {
+      "date": "2026-11-28",
+      "views": 0,
+      "reach": 0,
+      "interactions": 0
+    },
+    {
+      "date": "2026-11-29",
+      "views": 1,
+      "reach": 0,
+      "interactions": 0
+    },
+    {
+      "date": "2026-11-30",
+      "views": 0,
+      "reach": 0,
+      "interactions": 0
+    },
+    {
+      "date": "2026-12-01",
+      "views": 0,
+      "reach": 0,
+      "interactions": 0
+    },
+    {
+      "date": "2026-12-02",
+      "views": 0,
+      "reach": 0,
+      "interactions": 0
+    },
+    {
+      "date": "2026-12-03",
+      "views": 0,
+      "reach": 0,
+      "interactions": 0
+    },
+    {
+      "date": "2026-12-04",
+      "views": 0,
+      "reach": 0,
+      "interactions": 0
+    },
+    {
+      "date": "2026-12-05",
+      "views": 0,
+      "reach": 0,
+      "interactions": 0
+    },
+    {
+      "date": "2026-12-06",
+      "views": 2,
+      "reach": 0,
+      "interactions": 0
+    },
+    {
+      "date": "2026-12-07",
+      "views": 0,
+      "reach": 0,
+      "interactions": 0
+    },
+    {
+      "date": "2026-12-08",
+      "views": 2869,
+      "reach": 2480,
+      "interactions": 309
+    },
+    {
+      "date": "2026-12-09",
+      "views": 186,
+      "reach": 162,
+      "interactions": 31
+    },
+    {
+      "date": "2026-12-10",
+      "views": 554,
+      "reach": 468,
+      "interactions": 33
+    },
+    {
+      "date": "2026-12-11",
+      "views": 17,
+      "reach": 11,
+      "interactions": 0
+    },
+    {
+      "date": "2026-12-12",
+      "views": 1358,
+      "reach": 1175,
+      "interactions": 74
+    },
+    {
+      "date": "2026-12-13",
+      "views": 0,
+      "reach": 1,
+      "interactions": 1
+    },
+    {
+      "date": "2026-12-14",
+      "views": 524,
+      "reach": 349,
+      "interactions": 47
+    },
+    {
+      "date": "2026-12-15",
+      "views": 154,
+      "reach": 130,
+      "interactions": 12
+    },
+    {
+      "date": "2026-12-16",
+      "views": 167,
+      "reach": 135,
+      "interactions": 13
+    },
+    {
+      "date": "2026-12-17",
+      "views": 3592,
+      "reach": 3206,
+      "interactions": 310
+    },
+    {
+      "date": "2026-12-18",
+      "views": 3147,
+      "reach": 2734,
+      "interactions": 295
+    },
+    {
+      "date": "2026-12-19",
+      "views": 3499,
+      "reach": 3159,
+      "interactions": 217
+    },
+    {
+      "date": "2026-12-20",
+      "views": 4424,
+      "reach": 3934,
+      "interactions": 347
+    },
+    {
+      "date": "2026-12-21",
+      "views": 1493,
+      "reach": 1238,
+      "interactions": 93
+    },
+    {
+      "date": "2026-12-22",
+      "views": 105,
+      "reach": 71,
+      "interactions": 11
+    },
+    {
+      "date": "2026-12-23",
+      "views": 2019,
+      "reach": 1735,
+      "interactions": 98
+    },
+    {
+      "date": "2026-12-24",
+      "views": 1668,
+      "reach": 1414,
+      "interactions": 105
+    },
+    {
+      "date": "2026-12-25",
+      "views": 1214,
+      "reach": 1064,
+      "interactions": 87
+    },
+    {
+      "date": "2026-12-26",
+      "views": 6,
+      "reach": 8,
+      "interactions": 0
+    },
+    {
+      "date": "2026-12-27",
+      "views": 60,
+      "reach": 57,
+      "interactions": 1
+    }
+  ],
   "video_hist": {
     "17880714615586260": [
       [
@@ -65,7 +247,7 @@
         317
       ],
       [
-        "2026-12-27T13:07+00:00",
+        "2026-12-27T13:55+00:00",
         317
       ]
     ],
@@ -127,7 +309,7 @@
         213
       ],
       [
-        "2026-12-27T13:07+00:00",
+        "2026-12-27T13:55+00:00",
         213
       ]
     ],
@@ -177,7 +359,7 @@
         248
       ],
       [
-        "2026-12-27T13:07+00:00",
+        "2026-12-27T13:55+00:00",
         248
       ]
     ],
@@ -223,7 +405,7 @@
         1405
       ],
       [
-        "2026-12-27T13:07+00:00",
+        "2026-12-27T13:55+00:00",
         1405
       ]
     ],
@@ -269,7 +451,7 @@
         1506
       ],
       [
-        "2026-12-27T13:07+00:00",
+        "2026-12-27T13:55+00:00",
         1506
       ]
     ],
@@ -315,7 +497,7 @@
         2183
       ],
       [
-        "2026-12-27T13:07+00:00",
+        "2026-12-27T13:55+00:00",
         2183
       ]
     ],
@@ -357,7 +539,7 @@
         1255
       ],
       [
-        "2026-12-27T13:07+00:00",
+        "2026-12-27T13:55+00:00",
         1255
       ]
     ],
@@ -399,7 +581,7 @@
         464
       ],
       [
-        "2026-12-27T13:07+00:00",
+        "2026-12-27T13:55+00:00",
         464
       ]
     ],
@@ -437,7 +619,7 @@
         574
       ],
       [
-        "2026-12-27T13:07+00:00",
+        "2026-12-27T13:55+00:00",
         574
       ]
     ],
@@ -475,7 +657,7 @@
         1477
       ],
       [
-        "2026-12-27T13:07+00:00",
+        "2026-12-27T13:55+00:00",
         1477
       ]
     ],
@@ -513,7 +695,7 @@
         928
       ],
       [
-        "2026-12-27T13:07+00:00",
+        "2026-12-27T13:55+00:00",
         928
       ]
     ],
@@ -551,7 +733,7 @@
         1185
       ],
       [
-        "2026-12-27T13:07+00:00",
+        "2026-12-27T13:55+00:00",
         1185
       ]
     ],
@@ -585,7 +767,7 @@
         614
       ],
       [
-        "2026-12-27T13:07+00:00",
+        "2026-12-27T13:55+00:00",
         614
       ]
     ],
@@ -619,7 +801,7 @@
         413
       ],
       [
-        "2026-12-27T13:07+00:00",
+        "2026-12-27T13:55+00:00",
         413
       ]
     ],
@@ -653,7 +835,7 @@
         680
       ],
       [
-        "2026-12-27T13:07+00:00",
+        "2026-12-27T13:55+00:00",
         680
       ]
     ],
@@ -687,7 +869,7 @@
         1513
       ],
       [
-        "2026-12-27T13:07+00:00",
+        "2026-12-27T13:55+00:00",
         1513
       ]
     ],
@@ -721,7 +903,7 @@
         251
       ],
       [
-        "2026-12-27T13:07+00:00",
+        "2026-12-27T13:55+00:00",
         251
       ]
     ],
@@ -755,7 +937,7 @@
         1221
       ],
       [
-        "2026-12-27T13:07+00:00",
+        "2026-12-27T13:55+00:00",
         1221
       ]
     ],
@@ -785,7 +967,7 @@
         168
       ],
       [
-        "2026-12-27T13:07+00:00",
+        "2026-12-27T13:55+00:00",
         168
       ]
     ],
@@ -815,7 +997,7 @@
         155
       ],
       [
-        "2026-12-27T13:07+00:00",
+        "2026-12-27T13:55+00:00",
         155
       ]
     ],
@@ -845,7 +1027,7 @@
         316
       ],
       [
-        "2026-12-27T13:07+00:00",
+        "2026-12-27T13:55+00:00",
         316
       ]
     ],
@@ -871,7 +1053,7 @@
         1264
       ],
       [
-        "2026-12-27T13:07+00:00",
+        "2026-12-27T13:55+00:00",
         1264
       ]
     ],
@@ -893,7 +1075,7 @@
         189
       ],
       [
-        "2026-12-27T13:07+00:00",
+        "2026-12-27T13:55+00:00",
         190
       ]
     ],
@@ -915,7 +1097,7 @@
         300
       ],
       [
-        "2026-12-27T13:07+00:00",
+        "2026-12-27T13:55+00:00",
         300
       ]
     ],
@@ -937,7 +1119,7 @@
         271
       ],
       [
-        "2026-12-27T13:07+00:00",
+        "2026-12-27T13:55+00:00",
         271
       ]
     ],
@@ -955,7 +1137,7 @@
         1244
       ],
       [
-        "2026-12-27T13:07+00:00",
+        "2026-12-27T13:55+00:00",
         1246
       ]
     ],
@@ -973,7 +1155,7 @@
         233
       ],
       [
-        "2026-12-27T13:07+00:00",
+        "2026-12-27T13:55+00:00",
         233
       ]
     ],
@@ -991,7 +1173,7 @@
         117
       ],
       [
-        "2026-12-27T13:07+00:00",
+        "2026-12-27T13:55+00:00",
         117
       ]
     ],
@@ -1009,14 +1191,62 @@
         1254
       ],
       [
-        "2026-12-27T13:07+00:00",
+        "2026-12-27T13:55+00:00",
         1254
       ]
     ],
     "18088844546374053": [
       [
-        "2026-12-27T13:07+00:00",
-        0
+        "2026-12-27T13:55+00:00",
+        92
+      ]
+    ],
+    "18095765723679975": [
+      [
+        "2026-12-27T13:55+00:00",
+        167
+      ]
+    ],
+    "17997144831069722": [
+      [
+        "2026-12-27T13:55+00:00",
+        1368
+      ]
+    ],
+    "18184786933450239": [
+      [
+        "2026-12-27T13:55+00:00",
+        303
+      ]
+    ],
+    "18070047029630647": [
+      [
+        "2026-12-27T13:55+00:00",
+        280
+      ]
+    ],
+    "18081434693425225": [
+      [
+        "2026-12-27T13:55+00:00",
+        136
+      ]
+    ],
+    "18579820378072898": [
+      [
+        "2026-12-27T13:55+00:00",
+        1387
+      ]
+    ],
+    "18407193391206320": [
+      [
+        "2026-12-27T13:55+00:00",
+        1414
+      ]
+    ],
+    "18028482995948085": [
+      [
+        "2026-12-27T13:55+00:00",
+        145
       ]
     ]
   },
@@ -1025,13 +1255,13 @@
       "id": "18088844546374053",
       "title": "Gold, kingdoms, apsaras, a long life... the boy said no to all of it. 🔥",
       "text": "Gold, kingdoms, apsaras, a long life... the boy said no to all of it. 🔥\n\nNachiketa and Yama, Part 9 of 14. Part 10 comes next. Follow PuranOjas so you don’t miss it 🔔\n\nFull story on our channel. Which part are you on? Comment below 🙏\n\n#Nachiketa #Yamraj #KathaUpanishad #HinduMythology #Reels",
-      "views": 0,
-      "likes": 0,
+      "views": 92,
+      "likes": 4,
       "comments": 0,
       "url": "https://www.instagram.com/reel/Dhc-iAXArR3/",
       "date": "2026-12-27",
       "at": "2026-12-27T12:56:43+0000",
-      "reach": 0,
+      "reach": 54,
       "shares": 0,
       "saves": 0
     },
@@ -1440,6 +1670,118 @@
       "reach": 189,
       "shares": 2,
       "saves": 1
+    },
+    {
+      "id": "18095765723679975",
+      "title": "He could cross the ocean in one leap... yet he had forgotten his own power 😱🙏",
+      "text": "He could cross the ocean in one leap... yet he had forgotten his own power 😱🙏\n\nAs a child, Hanuman leapt at the sun. Indra's thunderbolt struck his jaw, the gods gave him boons, and the sages' curse made him forget his strength... until Jambavan reminded him on the seashore.\n\nWho is the Jambavan in your life? Tell us in the comments 👇\nJai Bajrangbali 🙏\n\n#Hanuman #Bajrangbali #HinduMythology #Sanatan #PuranOjas",
+      "views": 167,
+      "likes": 13,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/Dg66-_-JskE/",
+      "date": "2026-12-14",
+      "at": "2026-12-14T07:32:21+0000",
+      "reach": 145,
+      "shares": 0,
+      "saves": 1
+    },
+    {
+      "id": "17997144831069722",
+      "title": "5,000 men could barely pull it... Sri Ram broke it with a smile 🏹⚡",
+      "text": "5,000 men could barely pull it... Sri Ram broke it with a smile 🏹⚡\n\nThe true story from the Valmiki Ramayana (Bala Kanda 67): Lord Shiva's bow, King Janaka's vow and the sacred wedding of Sri Ram and Sita. All four brothers were married on the same day!\n\nVivah Panchami • 14 December 🌸\nDid you know this? Comment: Jai Siya Ram 🙏\nSave it and send it to a friend who loves the Ramayana.\n\n#VivahPanchami #JaiSiyaRam #Ramayana #ShivaDhanush #HinduMythology",
+      "views": 1368,
+      "likes": 64,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/Dg2eEIxAId8/",
+      "date": "2026-12-12",
+      "at": "2026-12-12T14:01:56+0000",
+      "reach": 1180,
+      "shares": 2,
+      "saves": 4
+    },
+    {
+      "id": "18184786933450239",
+      "title": "A king laughed at Lord Shiva, and Goddess Parvati cursed him to become an Asura! 😱🔱",
+      "text": "A king laughed at Lord Shiva, and Goddess Parvati cursed him to become an Asura! 😱🔱\n\nBut what happened next revealed the extraordinary power of true devotion.\n\nKing Chitraketu was a devoted follower of Lord Vishnu. When Goddess Parvati cursed him, he accepted his fate with humility instead of anger.\n\nHe was reborn as Vritrasura, yet his devotion to Lord Vishnu never changed.\n\nEven Mahadev acknowledged the greatness of his devotion.\n\nThis incredible Hindu mythological story teaches us that true devotion belongs to the soul, not the body.\n\n🙏 Comment \"Har Har Mahadev\"!\n\nSave this Reel and share this powerful story with your loved ones.\n\nFollow @puranojas for Lord Shiva stories, Hindu mythology, ancient scriptures and timeless spiritual wisdom.\n\nAncient Stories. Eternal Wisdom.\n\n#Mahadev #HarHarMahadev #LordShiva #HinduMythology #PuranOjas",
+      "views": 303,
+      "likes": 16,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/Dgw-oaOgvHv/",
+      "date": "2026-12-10",
+      "at": "2026-12-10T10:52:56+0000",
+      "reach": 251,
+      "shares": 1,
+      "saves": 1
+    },
+    {
+      "id": "18070047029630647",
+      "title": "Did you know Lord Krishna brought back his six dead brothers? 😱🦚",
+      "text": "Did you know Lord Krishna brought back his six dead brothers? 😱🦚\n\nBefore Krishna's birth, Kansa killed six of Mother Devaki's sons.\n\nYears later, Devaki expressed her deepest wish — to see her lost children once again.\n\nLord Krishna and Balarama travelled to Sutala Loka, met King Bali and brought their six brothers back to Dwarka.\n\nMother Devaki finally embraced her beloved children, and through Krishna's divine grace, they were liberated from their curse.\n\nAn extraordinary story of divine compassion, a mother's unconditional love and the grace of Lord Krishna. ❤️\n\nDid you know this untold story of Shri Krishna?\n\n🙏 Comment \"Jai Shri Krishna\"!\n\nSave this Reel and share this beautiful story with your loved ones.\n\nFollow @puranojas for Hindu mythology, Lord Krishna stories, ancient scriptures and timeless spiritual wisdom.\n\nAncient Stories. Eternal Wisdom.\n\n#LordKrishna #RadheKrishna #KrishnaStories #HinduMythology #PuranOjas",
+      "views": 280,
+      "likes": 15,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DgwmC6FtZ7v/",
+      "date": "2026-12-10",
+      "at": "2026-12-10T07:17:12+0000",
+      "reach": 245,
+      "shares": 1,
+      "saves": 0
+    },
+    {
+      "id": "18081434693425225",
+      "title": "Why is Goddess Lakshmi worshipped every Thursday during Margashirsha? 🪷✨",
+      "text": "Why is Goddess Lakshmi worshipped every Thursday during Margashirsha? 🪷✨\n\nA wealthy queen, a humble princess and a divine visitor who changed their lives forever!\n\nAccording to the traditional Mahalakshmi Vrat Katha, Goddess Lakshmi appeared as an elderly woman to teach a powerful lesson about pride, humility and devotion.\n\nWhile Queen Surat Chandrika disrespected her, Princess Shyambala welcomed her with kindness and learned about the sacred Margashirsha Thursday Vrat.\n\nThis timeless story reminds us that true prosperity comes with humility and gratitude.\n\n🙏 Comment \"Jai Mata Mahalakshmi\"!\n\nSave this Reel and share this beautiful story with your family before Margashirsha Thursday.\n\nFollow @puranojas for Hindu mythology, sacred traditions, Indian festivals and spiritual wisdom.\n\nAncient Stories. Eternal Wisdom.\n\n#Mahalakshmi #MargashirshaGuruvar #LakshmiPuja #SanatanDharma #PuranOjas",
+      "views": 136,
+      "likes": 20,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DguNg8wqhr8/",
+      "date": "2026-12-09",
+      "at": "2026-12-09T09:04:36+0000",
+      "reach": 117,
+      "shares": 2,
+      "saves": 4
+    },
+    {
+      "id": "18579820378072898",
+      "title": "Why did Goddess Lakshmi choose Lord Vishnu when all the gods and demons desired her? 🪷✨",
+      "text": "Why did Goddess Lakshmi choose Lord Vishnu when all the gods and demons desired her? 🪷✨\n\nDuring Samudra Manthan, Goddess Lakshmi emerged from the cosmic ocean carrying a divine garland.\n\nSome possessed extraordinary power, while others possessed immense knowledge. Yet they lacked the perfect balance of divine virtues.\n\nGoddess Lakshmi chose Lord Vishnu for his wisdom, self-control and divine qualities.\n\nThis timeless Hindu mythological story reminds us that true virtues are more valuable than wealth.\n\n🙏 Comment \"Jai Mata Lakshmi\"!\n\nSave this Reel and share this beautiful story with your loved ones.\n\nFollow @puranojas for Hindu mythology, ancient wisdom and incredible divine stories.\n\nAncient Stories. Eternal Wisdom.\n\n#GoddessLakshmi #LordVishnu #SamudraManthan #SanatanDharma #PuranOjas",
+      "views": 1387,
+      "likes": 60,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DgsWO4hqS_P/",
+      "date": "2026-12-08",
+      "at": "2026-12-08T15:42:52+0000",
+      "reach": 1204,
+      "shares": 3,
+      "saves": 2
+    },
+    {
+      "id": "18407193391206320",
+      "title": "Did you know that Lord Jagannath leaves his old body and takes a new one? 😱🛕",
+      "text": "Did you know that Lord Jagannath leaves his old body and takes a new one? 😱🛕\n\nThis sacred tradition at the Puri Jagannath Temple is known as Nabakalebara.\n\nBut the most mysterious part is the secret transfer of Brahma Padartha — a sacred element whose true identity remains unknown to the public.\n\nAccording to traditional beliefs, it is connected to the divine remains of Lord Krishna.\n\nA timeless tradition reminding us that the body changes, but the soul remains eternal.\n\nWhat do you think Brahma Padartha could be? Let us know in the comments!\n\n🙏 Jai Jagannath!\n\nSave this Reel and share it with someone who loves Hindu mythology.\n\nFollow @puranojas for ancient temple mysteries, Sanatan Dharma and incredible mythological stories.\n\n#Jagannath #JagannathPuri #Nabakalebara #HinduMythology #PuranOjas",
+      "views": 1414,
+      "likes": 209,
+      "comments": 2,
+      "url": "https://www.instagram.com/reel/Dgr_FJQKgy4/",
+      "date": "2026-12-08",
+      "at": "2026-12-08T12:19:52+0000",
+      "reach": 1234,
+      "shares": 2,
+      "saves": 7
+    },
+    {
+      "id": "18028482995948085",
+      "title": "Why is Lord Jagannath's idol incomplete? 😱🛕",
+      "text": "Why is Lord Jagannath's idol incomplete? 😱🛕\n\nA mysterious sculptor, a closed door and a king's unexpected mistake!\n\nAccording to a traditional Hindu legend, King Indradyumna broke a sacred promise made to Lord Vishwakarma, leaving the divine idols of Jagannath, Balabhadra and Subhadra unfinished.\n\nDiscover the fascinating mystery behind the Puri Jagannath Temple and its unique divine idols.\n\n🙏 Have you ever visited Jagannath Temple?\n\nComment \"Jai Jagannath\" and share this incredible story with your friends!\n\nFollow @puranojas for Hindu mythology, ancient temple mysteries and timeless spiritual wisdom.\n\nAncient Stories. Eternal Wisdom.\n\n#Jagannath #JagannathPuri #HinduMythology #SanatanDharma #PuranOjas",
+      "views": 145,
+      "likes": 18,
+      "comments": 0,
+      "url": "https://www.instagram.com/reel/DgrwPgwqH0V/",
+      "date": "2026-12-08",
+      "at": "2026-12-08T10:10:13+0000",
+      "reach": 121,
+      "shares": 0,
+      "saves": 3
     }
   ],
   "top": [
@@ -1476,12 +1818,36 @@
       "date": "2026-12-19"
     },
     {
+      "id": "18407193391206320",
+      "title": "Did you know that Lord Jagannath leaves his old body and takes a new one? 😱🛕",
+      "views": 1414,
+      "likes": 209,
+      "url": "https://www.instagram.com/reel/Dgr_FJQKgy4/",
+      "date": "2026-12-08"
+    },
+    {
       "id": "18138302104757343",
       "title": "No one lit a fire. No one shot an arrow. Still, Arjuna's chariot burned to ash! 🔥\r",
       "views": 1405,
       "likes": 100,
       "url": "https://www.instagram.com/reel/DhFVtI5g-gD/",
       "date": "2026-12-18"
+    },
+    {
+      "id": "18579820378072898",
+      "title": "Why did Goddess Lakshmi choose Lord Vishnu when all the gods and demons desired her? 🪷✨",
+      "views": 1387,
+      "likes": 60,
+      "url": "https://www.instagram.com/reel/DgsWO4hqS_P/",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "17997144831069722",
+      "title": "5,000 men could barely pull it... Sri Ram broke it with a smile 🏹⚡",
+      "views": 1368,
+      "likes": 64,
+      "url": "https://www.instagram.com/reel/Dg2eEIxAId8/",
+      "date": "2026-12-12"
     },
     {
       "id": "18215499895317511",
@@ -1578,30 +1944,6 @@
       "likes": 14,
       "url": "https://www.instagram.com/reel/DhM1r2Jg0aH/",
       "date": "2026-12-21"
-    },
-    {
-      "id": "17880714615586260",
-      "title": "One of Lord Shiva's names comes from a demon's name 😱🔥",
-      "views": 317,
-      "likes": 26,
-      "url": "https://www.instagram.com/reel/Dg7n5fTi3ra/",
-      "date": "2026-12-14"
-    },
-    {
-      "id": "17933259252444240",
-      "title": "Shiva's own boon... turned against him. 🔥",
-      "views": 316,
-      "likes": 25,
-      "url": "https://www.instagram.com/reel/DhNWpPQABHu/",
-      "date": "2026-12-21"
-    },
-    {
-      "id": "18184365592453241",
-      "title": "Lord Balaji is still repaying a loan, and he took it from Kuber! 😱🙏",
-      "views": 300,
-      "likes": 12,
-      "url": "https://www.instagram.com/reel/DhSkYuXARWz/",
-      "date": "2026-12-23"
     }
   ]
 }
