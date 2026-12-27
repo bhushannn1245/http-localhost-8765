@@ -640,6 +640,7 @@ def main():
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--only", help="post only this queue id")
     ap.add_argument("--account", help="work on this account id only")
+    ap.add_argument("--timed", action="store_true", help="timed.py already checked the time (a YouTube upload can be earlier than the post)")
     ap.add_argument("--seo", action="store_true", help="apply autopost/seo/apply.json and log the results")
     ap.add_argument("--metrics", action="store_true", help="save followers/views from the official APIs to autopost/metrics")
     ap.add_argument("--refresh-threads", metavar="OUT", help="refresh Threads tokens and write the new secrets JSON to OUT")
@@ -691,7 +692,7 @@ def main():
         if args.only and pid != args.only:
             continue
         due = dt.datetime.fromisoformat(post["due"]) if post.get("due") else None
-        if post.get("hold") or (due and due > now()):
+        if post.get("hold") or (due and due > now() and not args.timed):
             continue
         st = load_json(STATUS / f"{pid}.json", {"id": pid, "targets": {}})
         for aid, t in post.get("targets", {}).items():
@@ -703,7 +704,7 @@ def main():
                 continue
             if done.get("tries", 0) >= 3:
                 continue  # stop retrying after 3 failures; fix and reset in status to try again
-            if t.get("due") and dt.datetime.fromisoformat(t["due"]) > now():
+            if t.get("due") and dt.datetime.fromisoformat(t["due"]) > now() and not args.timed:
                 continue  # this platform has its own (later) peak time
             p = acc["platform"]
             if args.dry_run:

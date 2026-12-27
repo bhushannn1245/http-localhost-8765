@@ -79,7 +79,7 @@ def main():
         key = os.environ.get("AP_" + aid.upper().replace("-", "_"), "")
         env = {k: v for k, v in os.environ.items() if not k.startswith("AP_")}
         env.update(ACCOUNT_ID=aid, ACCOUNT_KEY=key)
-        sh(sys.executable, "autopost/autopost.py", "--account", aid, "--only", pid, env=env)
+        sh(sys.executable, "autopost/autopost.py", "--account", aid, "--only", pid, "--timed", env=env)
         sf = ROOT / "status" / f"{pid}.json"
         st = json.loads(sf.read_text(encoding="utf-8")) if sf.exists() else {"id": pid, "targets": {}}
         if aid not in st["targets"]:  # it stopped half way: a person must look before any retry

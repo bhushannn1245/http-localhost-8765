@@ -4,9 +4,10 @@ name: Timed post
 on:
   schedule:
     - cron: "23 * * * *"
+    - cron: "53 * * * *"
   push:
     branches: [main]
-    paths: ["autopost/queue/**"]
+    paths: ["autopost/queue/**", "autopost/timed.py"]
   workflow_dispatch:
 permissions:
   contents: write
