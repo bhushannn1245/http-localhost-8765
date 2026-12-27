@@ -408,6 +408,17 @@ def fetch_metrics(acc, tok):
             m["daily"] = [{"date": r[0], "views": int(r[1]), "minutes": int(r[2]), "avg": int(r[3]), "followers": int(r[4]) - int(r[5]),
                            "interactions": int(r[6]) + int(r[7])} for r in rep.get("rows") or [] if any(r[1:])]
             m["watch"] = {"minutes": sum(d["minutes"] for d in m["daily"]), "since": start}
+            by = {d["date"]: d for d in m["daily"]}
+            for r in check(requests.get(AN, timeout=TIMEOUT, headers=H, params={
+                    "ids": "channel==MINE", "startDate": start, "endDate": until.isoformat(), "dimensions": "day,creatorContentType",
+                    "sort": "day", "metrics": "estimatedMinutesWatched"})).get("rows") or []:
+                if r[0] in by:
+                    d = by[r[0]]
+                    d.setdefault("long", 0)
+                    d.setdefault("shorts", 0)
+                    k = {"shorts": "shorts", "videoOnDemand": "long"}.get(r[1])
+                    if k:
+                        d[k] += int(r[2])
             for r in check(requests.get(AN, timeout=TIMEOUT, headers=H, params={
                     "ids": "channel==MINE", "startDate": start, "endDate": until.isoformat(), "dimensions": "creatorContentType",
                     "metrics": "estimatedMinutesWatched,averageViewDuration"})).get("rows") or []:
