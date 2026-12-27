@@ -1,0 +1,33 @@
+name: Test post (private YouTube only)
+# Runs only on the test-part-9 branch. Uploads one queued video to YouTube as private.
+on:
+  push:
+    branches: [test-part-9]
+    paths: ["autopost/queue/**"]
+permissions:
+  contents: write
+concurrency:
+  group: test-post
+  cancel-in-progress: false
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      ACCOUNT_ID: po-yt
+      ACCOUNT_KEY: ${{ secrets.AP_PO_YT }}
+      AUTOPOST_YOUTUBE: ${{ secrets.AUTOPOST_YOUTUBE }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests==2.32.3
+      - run: python autopost/autopost.py --account po-yt --only nachiketa-part-09
+      - name: Save status
+        if: always()
+        run: |
+          if [ -f autopost/status/nachiketa-part-09.json ]; then
+            git config user.name "PuranOjas"; git config user.email "bot@puranojas"
+            git add autopost/status/nachiketa-part-09.json && git commit -m "Test post status" && git push
+          fi
