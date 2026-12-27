@@ -1,4 +1,12 @@
 {
   "id": "nachiketa-part-11",
-  "targets": {}
+  "targets": {
+    "po-yt": {
+      "status": "posted",
+      "at": "2026-12-27T15:36:52+00:00",
+      "tries": 1,
+      "media_id": "MLSviRiQrRY",
+      "url": "https://youtube.com/shorts/MLSviRiQrRY"
+    }
+  }
 }
