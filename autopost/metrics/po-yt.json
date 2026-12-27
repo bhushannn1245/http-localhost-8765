@@ -1,6 +1,6 @@
 {
   "platform": "youtube",
-  "fetched_at": "2026-12-27T15:42:51+00:00",
+  "fetched_at": "2026-12-27T15:45:45+00:00",
   "missing": [],
   "name": "PuranOjas",
   "followers": 27,
@@ -13,7 +13,9 @@
       "minutes": 1,
       "avg": 15,
       "followers": 0,
-      "interactions": 2
+      "interactions": 2,
+      "long": 0,
+      "shorts": 1
     },
     {
       "date": "2026-12-09",
@@ -21,7 +23,9 @@
       "minutes": 35,
       "avg": 15,
       "followers": 0,
-      "interactions": 5
+      "interactions": 5,
+      "long": 0,
+      "shorts": 35
     },
     {
       "date": "2026-12-10",
@@ -29,7 +33,9 @@
       "minutes": 552,
       "avg": 30,
       "followers": 4,
-      "interactions": 60
+      "interactions": 60,
+      "long": 0,
+      "shorts": 552
     },
     {
       "date": "2026-12-11",
@@ -37,7 +43,9 @@
       "minutes": 241,
       "avg": 32,
       "followers": 0,
-      "interactions": 16
+      "interactions": 16,
+      "long": 0,
+      "shorts": 241
     },
     {
       "date": "2026-12-12",
@@ -45,7 +53,9 @@
       "minutes": 345,
       "avg": 31,
       "followers": 3,
-      "interactions": 22
+      "interactions": 22,
+      "long": 0,
+      "shorts": 345
     },
     {
       "date": "2026-12-13",
@@ -53,7 +63,9 @@
       "minutes": 32,
       "avg": 38,
       "followers": 1,
-      "interactions": 2
+      "interactions": 2,
+      "long": 0,
+      "shorts": 32
     },
     {
       "date": "2026-12-14",
@@ -61,7 +73,9 @@
       "minutes": 432,
       "avg": 34,
       "followers": 1,
-      "interactions": 19
+      "interactions": 19,
+      "long": 0,
+      "shorts": 432
     },
     {
       "date": "2026-12-15",
@@ -69,7 +83,9 @@
       "minutes": 52,
       "avg": 40,
       "followers": 0,
-      "interactions": 8
+      "interactions": 8,
+      "long": 0,
+      "shorts": 52
     },
     {
       "date": "2026-12-16",
@@ -77,7 +93,9 @@
       "minutes": 803,
       "avg": 51,
       "followers": 3,
-      "interactions": 36
+      "interactions": 36,
+      "long": 15,
+      "shorts": 788
     },
     {
       "date": "2026-12-17",
@@ -85,7 +103,9 @@
       "minutes": 155,
       "avg": 54,
       "followers": -1,
-      "interactions": 6
+      "interactions": 6,
+      "long": 1,
+      "shorts": 154
     },
     {
       "date": "2026-12-18",
@@ -93,7 +113,9 @@
       "minutes": 1016,
       "avg": 56,
       "followers": 4,
-      "interactions": 42
+      "interactions": 42,
+      "long": 5,
+      "shorts": 1003
     },
     {
       "date": "2026-12-19",
@@ -101,7 +123,9 @@
       "minutes": 970,
       "avg": 46,
       "followers": 5,
-      "interactions": 68
+      "interactions": 68,
+      "long": 0,
+      "shorts": 969
     },
     {
       "date": "2026-12-20",
@@ -109,7 +133,9 @@
       "minutes": 957,
       "avg": 36,
       "followers": 1,
-      "interactions": 96
+      "interactions": 96,
+      "long": 48,
+      "shorts": 909
     },
     {
       "date": "2026-12-21",
@@ -117,7 +143,9 @@
       "minutes": 332,
       "avg": 28,
       "followers": 5,
-      "interactions": 30
+      "interactions": 30,
+      "long": 45,
+      "shorts": 287
     },
     {
       "date": "2026-12-22",
@@ -125,7 +153,9 @@
       "minutes": 81,
       "avg": 52,
       "followers": 0,
-      "interactions": 7
+      "interactions": 7,
+      "long": 12,
+      "shorts": 68
     },
     {
       "date": "2026-12-23",
@@ -133,7 +163,9 @@
       "minutes": 287,
       "avg": 29,
       "followers": 1,
-      "interactions": 30
+      "interactions": 30,
+      "long": 25,
+      "shorts": 262
     },
     {
       "date": "2026-12-24",
@@ -141,7 +173,9 @@
       "minutes": 69,
       "avg": 51,
       "followers": 0,
-      "interactions": 4
+      "interactions": 4,
+      "long": 24,
+      "shorts": 44
     }
   ],
   "watch": {
@@ -222,7 +256,7 @@
         571
       ],
       [
-        "2026-12-27T15:42+00:00",
+        "2026-12-27T15:45+00:00",
         571
       ]
     ],
@@ -296,7 +330,7 @@
         1229
       ],
       [
-        "2026-12-27T15:42+00:00",
+        "2026-12-27T15:45+00:00",
         1229
       ]
     ],
@@ -370,7 +404,7 @@
         3
       ],
       [
-        "2026-12-27T15:42+00:00",
+        "2026-12-27T15:45+00:00",
         3
       ]
     ],
@@ -444,7 +478,7 @@
         1258
       ],
       [
-        "2026-12-27T15:42+00:00",
+        "2026-12-27T15:45+00:00",
         1258
       ]
     ],
@@ -518,7 +552,7 @@
         1349
       ],
       [
-        "2026-12-27T15:42+00:00",
+        "2026-12-27T15:45+00:00",
         1349
       ]
     ],
@@ -592,7 +626,7 @@
         1310
       ],
       [
-        "2026-12-27T15:42+00:00",
+        "2026-12-27T15:45+00:00",
         1310
       ]
     ],
@@ -666,7 +700,7 @@
         1147
       ],
       [
-        "2026-12-27T15:42+00:00",
+        "2026-12-27T15:45+00:00",
         1147
       ]
     ],
@@ -740,7 +774,7 @@
         10
       ],
       [
-        "2026-12-27T15:42+00:00",
+        "2026-12-27T15:45+00:00",
         10
       ]
     ],
@@ -814,7 +848,7 @@
         36
       ],
       [
-        "2026-12-27T15:42+00:00",
+        "2026-12-27T15:45+00:00",
         36
       ]
     ],
@@ -888,7 +922,7 @@
         12
       ],
       [
-        "2026-12-27T15:42+00:00",
+        "2026-12-27T15:45+00:00",
         12
       ]
     ],
@@ -946,7 +980,7 @@
         55
       ],
       [
-        "2026-12-27T15:42+00:00",
+        "2026-12-27T15:45+00:00",
         55
       ]
     ],
@@ -1004,7 +1038,7 @@
         3416
       ],
       [
-        "2026-12-27T15:42+00:00",
+        "2026-12-27T15:45+00:00",
         3416
       ]
     ],
@@ -1058,7 +1092,7 @@
         32
       ],
       [
-        "2026-12-27T15:42+00:00",
+        "2026-12-27T15:45+00:00",
         32
       ]
     ],
@@ -1112,7 +1146,7 @@
         32
       ],
       [
-        "2026-12-27T15:42+00:00",
+        "2026-12-27T15:45+00:00",
         32
       ]
     ],
@@ -1166,7 +1200,7 @@
         114
       ],
       [
-        "2026-12-27T15:42+00:00",
+        "2026-12-27T15:45+00:00",
         114
       ]
     ],
@@ -1216,7 +1250,7 @@
         53
       ],
       [
-        "2026-12-27T15:42+00:00",
+        "2026-12-27T15:45+00:00",
         53
       ]
     ],
@@ -1266,7 +1300,7 @@
         35
       ],
       [
-        "2026-12-27T15:42+00:00",
+        "2026-12-27T15:45+00:00",
         35
       ]
     ],
@@ -1312,7 +1346,7 @@
         16
       ],
       [
-        "2026-12-27T15:42+00:00",
+        "2026-12-27T15:45+00:00",
         16
       ]
     ],
@@ -1358,7 +1392,7 @@
         1351
       ],
       [
-        "2026-12-27T15:42+00:00",
+        "2026-12-27T15:45+00:00",
         1351
       ]
     ],
@@ -1404,7 +1438,7 @@
         263
       ],
       [
-        "2026-12-27T15:42+00:00",
+        "2026-12-27T15:45+00:00",
         263
       ]
     ],
@@ -1446,7 +1480,7 @@
         6
       ],
       [
-        "2026-12-27T15:42+00:00",
+        "2026-12-27T15:45+00:00",
         6
       ]
     ],
@@ -1488,7 +1522,7 @@
         1304
       ],
       [
-        "2026-12-27T15:42+00:00",
+        "2026-12-27T15:45+00:00",
         1304
       ]
     ],
@@ -1530,7 +1564,7 @@
         848
       ],
       [
-        "2026-12-27T15:42+00:00",
+        "2026-12-27T15:45+00:00",
         848
       ]
     ],
@@ -1572,7 +1606,7 @@
         43
       ],
       [
-        "2026-12-27T15:42+00:00",
+        "2026-12-27T15:45+00:00",
         43
       ]
     ],
@@ -1614,7 +1648,7 @@
         261
       ],
       [
-        "2026-12-27T15:42+00:00",
+        "2026-12-27T15:45+00:00",
         261
       ]
     ],
@@ -1656,7 +1690,7 @@
         12
       ],
       [
-        "2026-12-27T15:42+00:00",
+        "2026-12-27T15:45+00:00",
         12
       ]
     ],
@@ -1698,7 +1732,7 @@
         1342
       ],
       [
-        "2026-12-27T15:42+00:00",
+        "2026-12-27T15:45+00:00",
         1342
       ]
     ],
@@ -1736,7 +1770,7 @@
         21
       ],
       [
-        "2026-12-27T15:42+00:00",
+        "2026-12-27T15:45+00:00",
         21
       ]
     ],
@@ -1774,7 +1808,7 @@
         401
       ],
       [
-        "2026-12-27T15:42+00:00",
+        "2026-12-27T15:45+00:00",
         401
       ]
     ],
@@ -1812,7 +1846,7 @@
         6
       ],
       [
-        "2026-12-27T15:42+00:00",
+        "2026-12-27T15:45+00:00",
         6
       ]
     ],
@@ -1846,7 +1880,7 @@
         315
       ],
       [
-        "2026-12-27T15:42+00:00",
+        "2026-12-27T15:45+00:00",
         315
       ]
     ],
@@ -1876,7 +1910,7 @@
         111
       ],
       [
-        "2026-12-27T15:42+00:00",
+        "2026-12-27T15:45+00:00",
         111
       ]
     ],
@@ -1906,7 +1940,7 @@
         3
       ],
       [
-        "2026-12-27T15:42+00:00",
+        "2026-12-27T15:45+00:00",
         3
       ]
     ],
@@ -1936,7 +1970,7 @@
         722
       ],
       [
-        "2026-12-27T15:42+00:00",
+        "2026-12-27T15:45+00:00",
         722
       ]
     ],
@@ -1962,8 +1996,8 @@
         3
       ],
       [
-        "2026-12-27T15:42+00:00",
-        3
+        "2026-12-27T15:45+00:00",
+        4
       ]
     ],
     "gE6B-IzzYGE": [
@@ -1988,7 +2022,7 @@
         22
       ],
       [
-        "2026-12-27T15:42+00:00",
+        "2026-12-27T15:45+00:00",
         22
       ]
     ],
@@ -2014,7 +2048,7 @@
         13
       ],
       [
-        "2026-12-27T15:42+00:00",
+        "2026-12-27T15:45+00:00",
         13
       ]
     ],
@@ -2040,7 +2074,7 @@
         7
       ],
       [
-        "2026-12-27T15:42+00:00",
+        "2026-12-27T15:45+00:00",
         7
       ]
     ],
@@ -2054,25 +2088,25 @@
         0
       ],
       [
-        "2026-12-27T15:42+00:00",
+        "2026-12-27T15:45+00:00",
         0
       ]
     ],
     "MLSviRiQrRY": [
       [
-        "2026-12-27T15:42+00:00",
+        "2026-12-27T15:45+00:00",
         0
       ]
     ],
     "roEE-TMQs2c": [
       [
-        "2026-12-27T15:42+00:00",
+        "2026-12-27T15:45+00:00",
         0
       ]
     ],
     "GemjIFTqrm4": [
       [
-        "2026-12-27T15:42+00:00",
+        "2026-12-27T15:45+00:00",
         0
       ]
     ]
@@ -2251,7 +2285,7 @@
       "title": "Narada Cursed Lord Vishnu! Why Ram Lost Sita | Narada Moh Story",
       "text": "Sage Narada once cursed Lord Vishnu himself, and because of that curse Shri Ram was separated from Sita!\n\nNarada did deep penance in the Himalayas. Indra sent Kamadev, but Narada's meditation did not break. Narada grew proud and told Shiva and Vishnu: \"I have conquered Kamadev!\" To break his devotee's pride, the Lord created a Maya: a beautiful city where Princess Vishwamohini was choosing her husband. Narada was enchanted and asked Vishnu for his beautiful form. The Lord gave him the form of Hari, but Hari also means monkey! Narada got a monkey's face, the whole assembly laughed, and the princess garlanded Vishnu. In anger Narada cursed: \"You too will suffer separation from your wife, and only monkeys will help you!\" The Lord smiled and accepted the curse. When the Maya lifted, Narada cried.\n\nThat is why, in the Ram avatar, Sita was separated from Ram and the Vanar Sena helped him. Did you know this story? Write: Jai Shri Ram!\n\nSource: Ramcharitmanas, Bal Kand (Narada Moh), dohas 125 to 139.\n\n#Narada #Vishnu #JaiShriRam #Ramayana #Shorts",
       "tags": [],
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "comments": 0,
       "privacy": "public",
