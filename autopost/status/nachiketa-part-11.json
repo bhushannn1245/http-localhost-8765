@@ -1,11 +1,4 @@
 {
   "id": "nachiketa-part-11",
-  "targets": {
-    "po-yt": {
-      "status": "failed",
-      "at": "2026-12-27T15:33:00+00:00",
-      "tries": 1,
-      "error": "HTTP 503: \n<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn reached</title>\n  </head>\n  <body>\n    <h1>Error 503 Backend.max_conn reached</h1>\n    <p>Backend.max"
-    }
-  }
+  "targets": {}
 }

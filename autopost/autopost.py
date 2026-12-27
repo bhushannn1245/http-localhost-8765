@@ -231,10 +231,19 @@ def post_youtube(acc, cred, post, t):
         yt_report(tok, res["id"])
         return res["id"], f"https://youtube.com/shorts/{res['id']}"
     with tempfile.NamedTemporaryFile(suffix=".mp4") as f:
-        with requests.get(post["video_url"], stream=True, timeout=TIMEOUT) as v:
-            check(v) if not v.ok else None
-            for chunk in v.iter_content(1 << 20):
-                f.write(chunk)
+        for n in range(6):  # the file host can be busy for a moment; nothing is uploaded yet, so trying again is safe
+            f.seek(0)
+            f.truncate()
+            try:
+                with requests.get(post["video_url"], stream=True, timeout=TIMEOUT) as v:
+                    check(v) if not v.ok else None
+                    for chunk in v.iter_content(1 << 20):
+                        f.write(chunk)
+                break
+            except (PostError, requests.RequestException):
+                if n == 5:
+                    raise
+                time.sleep(10 * (n + 1))
         f.flush()
         size = os.path.getsize(f.name)
         init = requests.post("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
