@@ -1,4 +1,15 @@
-# PuranOjas Studio
+# Hidden Stone Autopost · PuranOjas Studio
+
+[![Uses YouTube API Services](https://img.shields.io/badge/Uses-YouTube%20API%20Services-FF0000?logo=youtube&logoColor=white)](https://developers.google.com/youtube)
+
+**[Privacy Policy](docs/PRIVACY.md)** · **[Terms of Service](docs/TERMS.md)** · [YouTube Terms of Service](https://www.youtube.com/t/terms) · [Google Privacy Policy](https://policies.google.com/privacy)
+
+Private tool used only by the owner to upload his own videos to his own YouTube channel (PuranOjas)
+and read his own channel's numbers.
+
+---
+
+## PuranOjas Studio
 
 Engine and assets for the PuranOjas Hindi mythology channel.
 
