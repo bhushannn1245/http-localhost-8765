@@ -6,7 +6,8 @@
       "at": "2026-12-27T15:05:00+00:00",
       "tries": 1,
       "media_id": "1735321231455551",
-      "url": "https://www.facebook.com/reel/1735321231455551"
+      "url": "https://www.facebook.com/reel/1735321231455551",
+      "cover": "ok"
     },
     "po-ig": {
       "status": "posted",
@@ -27,7 +28,8 @@
       "at": "2026-12-27T15:08:18+00:00",
       "tries": 1,
       "media_id": "GemjIFTqrm4",
-      "url": "https://youtube.com/shorts/GemjIFTqrm4"
+      "url": "https://youtube.com/shorts/GemjIFTqrm4",
+      "cover": "ok"
     }
   }
 }
