@@ -1,4 +1,12 @@
 {
   "id": "nachiketa-part-12",
-  "targets": {}
+  "targets": {
+    "po-yt": {
+      "status": "posted",
+      "at": "2026-12-27T15:33:03+00:00",
+      "tries": 1,
+      "media_id": "roEE-TMQs2c",
+      "url": "https://youtube.com/shorts/roEE-TMQs2c"
+    }
+  }
 }
