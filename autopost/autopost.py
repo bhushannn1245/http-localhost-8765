@@ -136,10 +136,17 @@ def wait_until(fn, what, every=10):
 # ---------------------------------------------------------------- Instagram (Reels)
 def post_instagram(acc, tok, post, t):
     ig = acc["ig_user_id"]
-    r = check(requests.post(f"{GRAPH}/{ig}/media", timeout=TIMEOUT, data={
-        "media_type": "REELS", "video_url": post["video_url"], "caption": t.get("caption", ""),
-        "share_to_feed": "true", "access_token": tok,
-        **({"cover_url": post["cover_url"]} if post.get("cover_url") else {})}))
+    data = {"media_type": "REELS", "video_url": post["video_url"], "caption": t.get("caption", ""),
+            "share_to_feed": "true", "access_token": tok,
+            **({"cover_url": post["cover_url"]} if post.get("cover_url") else {})}
+    try:
+        r = check(requests.post(f"{GRAPH}/{ig}/media", timeout=TIMEOUT, data={
+            **data, **({"is_ai_generated": "true"} if t.get("ai_generated", True) else {})}))
+    except PostError as e:
+        if "is_ai_generated" not in str(e):
+            raise
+        log("Instagram did not take the AI label; posting without it")  # nothing is published yet here
+        r = check(requests.post(f"{GRAPH}/{ig}/media", timeout=TIMEOUT, data=data))
     cid = r["id"]
 
     def ready():
@@ -178,7 +185,8 @@ def post_facebook(acc, tok, post, t):
 
 # ---------------------------------------------------------------- Threads (video)
 def post_threads(acc, tok, post, t):
-    uid = acc["threads_user_id"]
+    # the id that belongs to this key (an old id in accounts.json made posts fail on 14 Dec 2026)
+    uid = check(requests.get(f"{THREADS}/me", timeout=TIMEOUT, params={"fields": "id", "access_token": tok}))["id"]
     cid = check(requests.post(f"{THREADS}/{uid}/threads", timeout=TIMEOUT, data={
         "media_type": "VIDEO", "video_url": post["video_url"], "text": t.get("text", "")[:500], "access_token": tok}))["id"]
 
@@ -210,6 +218,18 @@ def post_youtube(acc, cred, post, t):
         "status": {"privacyStatus": t.get("privacy", "public"), "selfDeclaredMadeForKids": False,
                    "containsSyntheticMedia": bool(t.get("ai_generated", True))},
     }
+    if t.get("publish_at"):  # YouTube itself makes it public at this time
+        at = dt.datetime.fromisoformat(t["publish_at"]).astimezone(dt.timezone.utc)
+        if at > now() + dt.timedelta(minutes=5):
+            meta["status"].update(privacyStatus="private", publishAt=at.strftime("%Y-%m-%dT%H:%M:%SZ"))
+    if t.get("existing_id"):  # already uploaded: only change its text and privacy
+        res = check(requests.put("https://www.googleapis.com/youtube/v3/videos", timeout=TIMEOUT,
+                                 params={"part": "snippet,status"}, headers={"Authorization": f"Bearer {tok}"},
+                                 json={"id": t["existing_id"], "snippet": meta["snippet"],
+                                       "status": {**meta["status"], "embeddable": True, "license": "youtube",
+                                                  "publicStatsViewable": True}}))
+        yt_report(tok, res["id"])
+        return res["id"], f"https://youtube.com/shorts/{res['id']}"
     with tempfile.NamedTemporaryFile(suffix=".mp4") as f:
         with requests.get(post["video_url"], stream=True, timeout=TIMEOUT) as v:
             check(v) if not v.ok else None
@@ -224,7 +244,19 @@ def post_youtube(acc, cred, post, t):
         f.seek(0)
         res = check(requests.put(init.headers["Location"], data=f, timeout=600,
                                  headers={"Authorization": f"Bearer {tok}", "Content-Type": "video/mp4"}))
+    yt_report(tok, res["id"])
     return res["id"], f"https://youtube.com/shorts/{res['id']}"
+
+
+def yt_report(tok, vid):
+    """Log what YouTube really did with the video (public, private, scheduled)."""
+    try:
+        time.sleep(20)
+        r = check(requests.get("https://www.googleapis.com/youtube/v3/videos", timeout=TIMEOUT,
+                               params={"part": "status", "id": vid}, headers={"Authorization": f"Bearer {tok}"}))
+        log("YouTube says:", json.dumps((r.get("items") or [{}])[0].get("status")))
+    except (PostError, requests.RequestException) as e:
+        log(f"could not read the video back: {e}")
 
 
 def fill_ids(acc, tok):

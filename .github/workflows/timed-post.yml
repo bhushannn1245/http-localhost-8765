@@ -1,0 +1,38 @@
+name: Timed post
+# Posts queue files marked "timed": true at their exact time. Starts early and waits,
+# because GitHub starts scheduled jobs late. Does nothing when the queue is empty.
+on:
+  schedule:
+    - cron: "23 * * * *"
+  push:
+    branches: [main]
+    paths: ["autopost/queue/**"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: timed-post
+  cancel-in-progress: false
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests==2.32.3
+      - name: Wait and post
+        env:
+          AP_PO_YT: ${{ secrets.AP_PO_YT }}
+          AP_PO_IG: ${{ secrets.AP_PO_IG }}
+          AP_PO_FB: ${{ secrets.AP_PO_FB }}
+          AP_PO_TH: ${{ secrets.AP_PO_TH }}
+          AUTOPOST_YOUTUBE: ${{ secrets.AUTOPOST_YOUTUBE }}
+          AUTOPOST_SECRETS: ${{ secrets.AUTOPOST_SECRETS }}
+        run: |
+          git config user.name "PuranOjas"; git config user.email "bot@puranojas"
+          python autopost/timed.py
