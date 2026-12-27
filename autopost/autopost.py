@@ -343,6 +343,18 @@ def fetch_metrics(acc, tok):
         except (TypeError, ValueError):
             return None
 
+    def pages(url, params, headers=None, most=500):
+        """Every row of a list, page after page."""
+        rows, params = [], dict(params)
+        while len(rows) < most:
+            r = check(requests.get(url, timeout=TIMEOUT, params=params, headers=headers))
+            rows += r.get("items") or r.get("data") or []
+            nxt = r.get("nextPageToken") or (((r.get("paging") or {}).get("cursors") or {}).get("after") if (r.get("paging") or {}).get("next") else None)
+            if not nxt:
+                break
+            params["pageToken" if "nextPageToken" in r else "after"] = nxt
+        return rows
+
     vids = []
     if p == "youtube":
         tk = yt_access_token(tok)
@@ -354,24 +366,24 @@ def fetch_metrics(acc, tok):
         m.update(name=ch["snippet"]["title"], followers=int(st.get("subscriberCount", 0)),
                  views_total=int(st.get("viewCount", 0)), posts=int(st.get("videoCount", 0)))
         up = ch["contentDetails"]["relatedPlaylists"]["uploads"]
-        items = check(requests.get(f"{YT}/playlistItems", timeout=TIMEOUT, headers=H,
-                                   params={"part": "contentDetails", "playlistId": up, "maxResults": 50})).get("items", [])
+        items = pages(f"{YT}/playlistItems", {"part": "contentDetails", "playlistId": up, "maxResults": 50}, H)
         ids = [i["contentDetails"]["videoId"] for i in items]
-        if ids:
+        for k in range(0, len(ids), 50):
             for v in check(requests.get(f"{YT}/videos", timeout=TIMEOUT, headers=H,
-                                        params={"part": "snippet,statistics,status", "id": ",".join(ids)})).get("items", []):
+                                        params={"part": "snippet,statistics,status,contentDetails", "id": ",".join(ids[k:k + 50])})).get("items", []):
                 sn, s2 = v["snippet"], v["statistics"]
                 vids.append({"id": v["id"], "title": sn.get("title", ""), "text": sn.get("description", ""), "tags": sn.get("tags", []),
                              "views": ival(s2.get("viewCount")), "likes": ival(s2.get("likeCount")), "comments": ival(s2.get("commentCount")),
                              "privacy": (v.get("status") or {}).get("privacyStatus"),
+                             "length": (v.get("contentDetails") or {}).get("duration"),
                              "url": f"https://youtube.com/shorts/{v['id']}", "date": sn["publishedAt"][:10], "at": sn["publishedAt"]})
     elif p == "instagram":
         fill_ids(acc, tok)
         ig = acc["ig_user_id"]
         me = check(requests.get(f"{GRAPH}/{ig}", timeout=TIMEOUT, params={"fields": "username,followers_count,media_count", "access_token": tok}))
         m.update(name="@" + str(me.get("username")), followers=int(me.get("followers_count", 0)), posts=int(me.get("media_count", 0)))
-        media = check(requests.get(f"{GRAPH}/{ig}/media", timeout=TIMEOUT, params={
-            "fields": "id,caption,permalink,timestamp,like_count,comments_count,media_product_type", "limit": 30, "access_token": tok})).get("data", [])
+        media = pages(f"{GRAPH}/{ig}/media", {
+            "fields": "id,caption,permalink,timestamp,like_count,comments_count,media_product_type", "limit": 50, "access_token": tok})
         ok = True
         for x in media:
             cap = x.get("caption") or ""
@@ -389,6 +401,19 @@ def fetch_metrics(acc, tok):
             vids.append(row)
         if ok and vids:
             m["views_total"] = sum(v["views"] or 0 for v in vids)
+        try:  # views of the whole account, day by day
+            daily = []
+            for k in range(29, -1, -1):
+                a = dt.datetime.combine(until - k * day, dt.time(), dt.timezone.utc)
+                ins = check(requests.get(f"{GRAPH}/{ig}/insights", timeout=TIMEOUT, params={
+                    "metric": "views,reach,total_interactions", "metric_type": "total_value", "period": "day",
+                    "since": int(a.timestamp()), "until": int((a + day).timestamp()) - 1, "access_token": tok}))
+                got = {x["name"]: ival((x.get("total_value") or {}).get("value")) or 0 for x in ins.get("data", [])}
+                daily.append({"date": a.date().isoformat(), "views": got.get("views", 0), "reach": got.get("reach", 0),
+                              "interactions": got.get("total_interactions", 0)})
+            m["daily"] = daily
+        except PostError as e:
+            m.setdefault("notes", []).append(f"daily views: {str(e)[:160]}")
     elif p == "facebook":
         fill_ids(acc, tok)
         pg = acc["page_id"]
@@ -414,8 +439,8 @@ def fetch_metrics(acc, tok):
         seen, ok = set(), True
         for edge in ("video_reels", "videos"):
             try:
-                rows = check(requests.get(f"{GRAPH}/{pg}/{edge}", timeout=TIMEOUT, params={
-                    "fields": "id,title,description,permalink_url,created_time", "limit": 30, "access_token": tok})).get("data", [])
+                rows = pages(f"{GRAPH}/{pg}/{edge}", {
+                    "fields": "id,title,description,permalink_url,created_time", "limit": 50, "access_token": tok})
             except PostError as e:
                 m.setdefault("notes", []).append(f"{edge}: {str(e)[:160]}")
                 continue
@@ -443,6 +468,7 @@ def fetch_metrics(acc, tok):
                         if row["views"] is not None:
                             break
                 vids.append(row)
+        m["posts"] = len(vids)
     elif p == "threads":
         fill_ids(acc, tok)
         me = check(requests.get(f"{THREADS}/me", timeout=TIMEOUT, params={"fields": "username", "access_token": tok}))
@@ -459,8 +485,8 @@ def fetch_metrics(acc, tok):
                     m["views_total"] = sum(x["views"] for x in m["daily"])
         except PostError:
             need("followers and views", "threads_manage_insights")
-        posts = check(requests.get(f"{THREADS}/me/threads", timeout=TIMEOUT, params={
-            "fields": "id,text,permalink,timestamp,media_type", "limit": 25, "access_token": tok})).get("data", [])
+        posts = pages(f"{THREADS}/me/threads", {
+            "fields": "id,text,permalink,timestamp,media_type", "limit": 50, "access_token": tok})
         m["posts"] = len(posts)
         ok = True
         for x in posts:
