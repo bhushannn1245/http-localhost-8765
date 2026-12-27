@@ -377,6 +377,23 @@ def fetch_metrics(acc, tok):
                              "privacy": (v.get("status") or {}).get("privacyStatus"),
                              "length": (v.get("contentDetails") or {}).get("duration"),
                              "url": f"https://youtube.com/shorts/{v['id']}", "date": sn["publishedAt"][:10], "at": sn["publishedAt"]})
+        # watch time comes from a second Google service, which needs its own permission on the key
+        AN, start = "https://youtubeanalytics.googleapis.com/v2/reports", (until - 364 * day).isoformat()
+        try:
+            rep = check(requests.get(AN, timeout=TIMEOUT, headers=H, params={
+                "ids": "channel==MINE", "startDate": start, "endDate": until.isoformat(), "dimensions": "day", "sort": "day",
+                "metrics": "views,estimatedMinutesWatched,averageViewDuration,subscribersGained,subscribersLost,likes,comments"}))
+            m["daily"] = [{"date": r[0], "views": int(r[1]), "minutes": int(r[2]), "avg": int(r[3]), "followers": int(r[4]) - int(r[5]),
+                           "interactions": int(r[6]) + int(r[7])} for r in rep.get("rows") or [] if any(r[1:])]
+            m["watch"] = {"minutes": sum(d["minutes"] for d in m["daily"]), "since": start}
+            for r in check(requests.get(AN, timeout=TIMEOUT, headers=H, params={
+                    "ids": "channel==MINE", "startDate": start, "endDate": until.isoformat(), "dimensions": "creatorContentType",
+                    "metrics": "estimatedMinutesWatched,averageViewDuration"})).get("rows") or []:
+                m["watch"][{"shorts": "shorts", "videoOnDemand": "long"}.get(r[0], r[0])] = int(r[1])
+        except PostError as e:
+            m.setdefault("notes", []).append(f"watch time: {str(e)[:200]}")
+            if "watch" not in m:
+                need("watch hours", "yt-analytics.readonly")
     elif p == "instagram":
         fill_ids(acc, tok)
         ig = acc["ig_user_id"]
