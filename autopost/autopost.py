@@ -283,6 +283,19 @@ def fill_ids(acc, tok):
         acc["threads_user_id"] = check(requests.get(f"{THREADS}/me", timeout=TIMEOUT, params={"fields": "id", "access_token": tok}))["id"]
 
 
+def set_cover(acc, cred, post, media_id):
+    """Put the 9:16 cover on a posted video. Instagram gets its cover while posting; Threads has no cover setting."""
+    img = requests.get(post["cover_url"], timeout=TIMEOUT)
+    if not img.ok:
+        raise PostError(f"cover picture: HTTP {img.status_code}")
+    if acc["platform"] == "youtube":
+        check(requests.post("https://www.googleapis.com/upload/youtube/v3/thumbnails/set", timeout=120, params={"videoId": media_id},
+                            headers={"Authorization": f"Bearer {yt_access_token(cred)}", "Content-Type": "image/jpeg"}, data=img.content))
+    elif acc["platform"] == "facebook":
+        check(requests.post(f"{GRAPH}/{media_id}/thumbnails", timeout=120, data={"is_preferred": "true", "access_token": cred},
+                            files={"source": ("cover.jpg", img.content, "image/jpeg")}))
+
+
 POSTERS = {"instagram": post_instagram, "facebook": post_facebook, "threads": post_threads, "youtube": post_youtube}
 
 
@@ -649,6 +662,7 @@ def main():
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--only", help="post only this queue id")
     ap.add_argument("--account", help="work on this account id only")
+    ap.add_argument("--covers", action="store_true", help="put the cover picture on posted YouTube and Facebook videos")
     ap.add_argument("--timed", action="store_true", help="timed.py already checked the time (a YouTube upload can be earlier than the post)")
     ap.add_argument("--seo", action="store_true", help="apply autopost/seo/apply.json and log the results")
     ap.add_argument("--metrics", action="store_true", help="save followers/views from the official APIs to autopost/metrics")
@@ -668,6 +682,27 @@ def main():
         return
     if args.seo:
         apply_seo(accounts, sec)
+        return
+    if args.covers:
+        toks = sec.get("tokens", {})
+        for qf in sorted(QUEUE.glob("*.json")):
+            post = load_json(qf)
+            sf = STATUS / f"{post.get('id')}.json"
+            st = load_json(sf)
+            if not st or not post.get("cover_url"):
+                continue
+            for aid, rec in st["targets"].items():
+                acc = by_id.get(aid)
+                if not acc or acc["platform"] not in ("youtube", "facebook") or rec.get("status") != "posted" or rec.get("cover") == "ok" or rec.get("cover_tries", 0) >= 3:
+                    continue
+                try:
+                    set_cover(acc, toks[aid], post, rec["media_id"])
+                    rec["cover"] = "ok"
+                    rec.pop("cover_error", None)
+                except (PostError, requests.RequestException, KeyError) as e:
+                    rec.update(cover_tries=rec.get("cover_tries", 0) + 1, cover_error=str(e)[:200])
+                log(f"cover {post['id']} -> {aid}: {rec.get('cover') or rec['cover_error']}")
+                save_json(sf, st)
         return
     if args.refresh_threads:
         # Writes {secret name: new value} for every secret that changed; the workflow saves them.

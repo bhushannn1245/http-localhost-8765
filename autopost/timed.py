@@ -55,6 +55,27 @@ def save(pid):
     sys.exit("could not save the result; stopping so nothing posts twice")
 
 
+def keys(aid):
+    env = {k: v for k, v in os.environ.items() if not k.startswith("AP_")}
+    env.update(ACCOUNT_ID=aid, ACCOUNT_KEY=os.environ.get("AP_" + aid.upper().replace("-", "_"), ""))
+    return env
+
+
+def covers():
+    """Give every posted YouTube and Facebook video its cover picture (a missing cover never blocks a post)."""
+    for a in json.loads((ROOT / "accounts.json").read_text())["accounts"]:
+        if a["platform"] in ("youtube", "facebook") and a.get("enabled", True):
+            sh(sys.executable, "autopost/autopost.py", "--account", a["id"], "--covers", env=keys(a["id"]))
+    if sh("git", "status", "--porcelain", "autopost/status", capture_output=True, text=True).stdout.strip():
+        for f in sorted((ROOT / "status").glob("nachiketa-*.json")):
+            sh("git", "add", str(f.relative_to(ROOT.parent)))
+        sh("git", "commit", "-qam", "Covers added")
+        for i in range(5):
+            if sh("git", "pull", "-q", "--rebase").returncode == 0 and sh("git", "push", "-q").returncode == 0:
+                return
+            time.sleep(5 * (i + 1))
+
+
 def main():
     dry = "--dry-run" in sys.argv
     tried = set()
@@ -68,6 +89,7 @@ def main():
                 print(pid, aid, dt.datetime.fromtimestamp(due, dt.timezone(dt.timedelta(hours=5.5))))
             return
         if not todo or todo[0][0] - now > LOOK_AHEAD:
+            covers()
             print("nothing due soon", flush=True)
             return
         due, pid, aid = todo[0]
@@ -76,9 +98,7 @@ def main():
             time.sleep(min(due - now, 300) + .5)
             continue
         tried.add((pid, aid))
-        key = os.environ.get("AP_" + aid.upper().replace("-", "_"), "")
-        env = {k: v for k, v in os.environ.items() if not k.startswith("AP_")}
-        env.update(ACCOUNT_ID=aid, ACCOUNT_KEY=key)
+        env = keys(aid)
         sh(sys.executable, "autopost/autopost.py", "--account", aid, "--only", pid, "--timed", env=env)
         sf = ROOT / "status" / f"{pid}.json"
         st = json.loads(sf.read_text(encoding="utf-8")) if sf.exists() else {"id": pid, "targets": {}}
@@ -86,7 +106,8 @@ def main():
             st["targets"][aid] = {"status": "failed", "tries": 1, "error": "stopped without a result; check the app"}
             sf.write_text(json.dumps(st, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         save(pid)
+        if not any(x[0] <= time.time() and (x[1], x[2]) not in tried for x in targets()):
+            covers()
 
 
 main()
-# end
