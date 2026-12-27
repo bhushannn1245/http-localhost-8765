@@ -1,0 +1,10 @@
+{
+  "id": "nachiketa-part-12",
+  "targets": {
+    "po-yt": {
+      "status": "failed",
+      "tries": 1,
+      "error": "stopped without a result; check the app"
+    }
+  }
+}
