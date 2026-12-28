@@ -8,6 +8,13 @@
       "media_id": "MLSviRiQrRY",
       "url": "https://youtube.com/shorts/MLSviRiQrRY",
       "cover": "ok"
+    },
+    "po-fb": {
+      "status": "posted",
+      "at": "2026-12-28T07:30:00+00:00",
+      "tries": 1,
+      "media_id": "1691689182447048",
+      "url": "https://www.facebook.com/reel/1691689182447048"
     }
   }
 }
