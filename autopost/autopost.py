@@ -162,8 +162,7 @@ def post_instagram(acc, tok, post, t):
 
 
 # ---------------------------------------------------------------- Facebook Page (Reels)
-def post_facebook(acc, tok, post, t):
-    page = acc["page_id"]
+def _fb_reel(page, tok, post, t):
     start = check(requests.post(f"{GRAPH}/{page}/video_reels", timeout=TIMEOUT, data={"upload_phase": "start", "access_token": tok}))
     vid = start["video_id"]
     up = requests.post(start.get("upload_url") or f"https://rupload.facebook.com/video-upload/{GRAPH.rsplit('/', 1)[1]}/{vid}",
@@ -172,6 +171,23 @@ def post_facebook(acc, tok, post, t):
     check(requests.post(f"{GRAPH}/{page}/video_reels", timeout=TIMEOUT, data={
         "upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED",
         "description": t.get("description", t.get("caption", "")), "access_token": tok}))
+    return vid
+
+
+def post_facebook(acc, tok, post, t):
+    page = acc["page_id"]
+    if float(post.get("seconds") or 0) > 90:
+        # The Reels API takes 3 to 90 seconds only; longer videos go through the Page videos API.
+        when = {"published": "true"}
+        if t.get("publish_at"):  # Facebook itself makes it public at this time
+            at = dt.datetime.fromisoformat(t["publish_at"])
+            if at > now() + dt.timedelta(minutes=15):
+                when = {"published": "false", "scheduled_publish_time": str(int(at.timestamp()))}
+        vid = check(requests.post(f"{GRAPH.replace('graph.facebook', 'graph-video.facebook')}/{page}/videos", timeout=300, data={
+            "file_url": post["video_url"], "description": t.get("description", t.get("caption", "")),
+            "access_token": tok, **when}))["id"]
+    else:
+        vid = _fb_reel(page, tok, post, t)
 
     def ready():
         # the reel is already sent here; right after sending, Facebook may answer "does not exist" for a while
