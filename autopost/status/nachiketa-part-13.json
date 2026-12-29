@@ -8,6 +8,12 @@
       "media_id": "5VoqDJkbHpY",
       "url": "https://youtube.com/shorts/5VoqDJkbHpY",
       "cover": "ok"
+    },
+    "po-fb": {
+      "status": "failed",
+      "at": "2026-12-29T07:30:00+00:00",
+      "tries": 1,
+      "error": "HTTP 400: Unsupported get request. Object with ID '1882377726417465' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
     }
   }
 }
