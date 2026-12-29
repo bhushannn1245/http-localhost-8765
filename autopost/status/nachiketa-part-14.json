@@ -8,6 +8,13 @@
       "media_id": "6Z7odMxZ6rM",
       "url": "https://youtube.com/shorts/6Z7odMxZ6rM",
       "cover": "ok"
+    },
+    "po-fb": {
+      "status": "posted",
+      "at": "2026-12-29T14:00:00+00:00",
+      "tries": 1,
+      "media_id": "2382347282603741",
+      "url": "https://www.facebook.com/reel/2382347282603741"
     }
   }
 }
