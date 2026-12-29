@@ -174,7 +174,11 @@ def post_facebook(acc, tok, post, t):
         "description": t.get("description", t.get("caption", "")), "access_token": tok}))
 
     def ready():
-        s = check(requests.get(f"{GRAPH}/{vid}", timeout=TIMEOUT, params={"fields": "status", "access_token": tok})).get("status", {})
+        # the reel is already sent here; right after sending, Facebook may answer "does not exist" for a while
+        r = requests.get(f"{GRAPH}/{vid}", timeout=TIMEOUT, params={"fields": "status", "access_token": tok})
+        if r.status_code >= 400:
+            return None
+        s = r.json().get("status", {})
         if s.get("video_status") in ("ready", "published") or (s.get("publishing_phase") or {}).get("status") == "complete":
             return True
         if s.get("video_status") == "error":
