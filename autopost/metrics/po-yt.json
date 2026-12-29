@@ -1,10 +1,10 @@
 {
   "platform": "youtube",
-  "fetched_at": "2026-12-28T14:05:45+00:00",
+  "fetched_at": "2026-12-29T02:21:14+00:00",
   "missing": [],
   "name": "PuranOjas",
   "followers": 27,
-  "views_total": 18017,
+  "views_total": 18049,
   "posts": 42,
   "daily": [
     {
@@ -186,12 +186,22 @@
       "interactions": 1,
       "long": 0,
       "shorts": 13
+    },
+    {
+      "date": "2026-12-26",
+      "views": 53,
+      "minutes": 9,
+      "avg": 22,
+      "followers": 0,
+      "interactions": 3,
+      "long": 0,
+      "shorts": 9
     }
   ],
   "watch": {
-    "minutes": 6373,
-    "since": "2025-12-29",
-    "shorts": 6195,
+    "minutes": 6382,
+    "since": "2025-12-30",
+    "shorts": 6204,
     "long": 178,
     "posts": 7
   },
@@ -284,6 +294,10 @@
       [
         "2026-12-28T14:05+00:00",
         579
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        581
       ]
     ],
     "wJPw6hAK7sU": [
@@ -373,6 +387,10 @@
       ],
       [
         "2026-12-28T14:05+00:00",
+        1229
+      ],
+      [
+        "2026-12-29T02:21+00:00",
         1229
       ]
     ],
@@ -464,6 +482,10 @@
       [
         "2026-12-28T14:05+00:00",
         3
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        3
       ]
     ],
     "4BPW8z-HiTw": [
@@ -553,6 +575,10 @@
       ],
       [
         "2026-12-28T14:05+00:00",
+        1258
+      ],
+      [
+        "2026-12-29T02:21+00:00",
         1258
       ]
     ],
@@ -644,6 +670,10 @@
       [
         "2026-12-28T14:05+00:00",
         1350
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        1351
       ]
     ],
     "biO4OsZw1ew": [
@@ -734,6 +764,10 @@
       [
         "2026-12-28T14:05+00:00",
         1310
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        1311
       ]
     ],
     "gp8RFwTQDTs": [
@@ -823,6 +857,10 @@
       ],
       [
         "2026-12-28T14:05+00:00",
+        1147
+      ],
+      [
+        "2026-12-29T02:21+00:00",
         1147
       ]
     ],
@@ -914,6 +952,10 @@
       [
         "2026-12-28T14:05+00:00",
         11
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        12
       ]
     ],
     "A7FEB3F-O-U": [
@@ -1003,6 +1045,10 @@
       ],
       [
         "2026-12-28T14:05+00:00",
+        36
+      ],
+      [
+        "2026-12-29T02:21+00:00",
         36
       ]
     ],
@@ -1094,6 +1140,10 @@
       [
         "2026-12-28T14:05+00:00",
         12
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        12
       ]
     ],
     "VSnL-vqHok0": [
@@ -1167,6 +1217,10 @@
       ],
       [
         "2026-12-28T14:05+00:00",
+        56
+      ],
+      [
+        "2026-12-29T02:21+00:00",
         56
       ]
     ],
@@ -1242,6 +1296,10 @@
       [
         "2026-12-28T14:05+00:00",
         3416
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        3416
       ]
     ],
     "wjTtSfzNhYE": [
@@ -1311,6 +1369,10 @@
       ],
       [
         "2026-12-28T14:05+00:00",
+        32
+      ],
+      [
+        "2026-12-29T02:21+00:00",
         32
       ]
     ],
@@ -1382,6 +1444,10 @@
       [
         "2026-12-28T14:05+00:00",
         32
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        32
       ]
     ],
     "UIq9Vu_uC98": [
@@ -1452,6 +1518,10 @@
       [
         "2026-12-28T14:05+00:00",
         116
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        118
       ]
     ],
     "R-ausZhVviE": [
@@ -1518,6 +1588,10 @@
       [
         "2026-12-28T14:05+00:00",
         55
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        56
       ]
     ],
     "94VypcpmMDY": [
@@ -1584,6 +1658,10 @@
       [
         "2026-12-28T14:05+00:00",
         35
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        35
       ]
     ],
     "GR-EleH2rv8": [
@@ -1645,6 +1723,10 @@
       ],
       [
         "2026-12-28T14:05+00:00",
+        16
+      ],
+      [
+        "2026-12-29T02:21+00:00",
         16
       ]
     ],
@@ -1708,6 +1790,10 @@
       [
         "2026-12-28T14:05+00:00",
         1351
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        1351
       ]
     ],
     "25Wp8oSAYX8": [
@@ -1770,6 +1856,10 @@
       [
         "2026-12-28T14:05+00:00",
         263
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        263
       ]
     ],
     "uKFrXyxx0wA": [
@@ -1827,6 +1917,10 @@
       ],
       [
         "2026-12-28T14:05+00:00",
+        6
+      ],
+      [
+        "2026-12-29T02:21+00:00",
         6
       ]
     ],
@@ -1886,6 +1980,10 @@
       [
         "2026-12-28T14:05+00:00",
         1304
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        1304
       ]
     ],
     "YNHhCiuquKY": [
@@ -1943,6 +2041,10 @@
       ],
       [
         "2026-12-28T14:05+00:00",
+        848
+      ],
+      [
+        "2026-12-29T02:21+00:00",
         848
       ]
     ],
@@ -2002,6 +2104,10 @@
       [
         "2026-12-28T14:05+00:00",
         43
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        43
       ]
     ],
     "8N4l3ZlhCA4": [
@@ -2059,6 +2165,10 @@
       ],
       [
         "2026-12-28T14:05+00:00",
+        262
+      ],
+      [
+        "2026-12-29T02:21+00:00",
         262
       ]
     ],
@@ -2118,6 +2228,10 @@
       [
         "2026-12-28T14:05+00:00",
         12
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        12
       ]
     ],
     "IIKTs7zjdU0": [
@@ -2176,6 +2290,10 @@
       [
         "2026-12-28T14:05+00:00",
         1343
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        1344
       ]
     ],
     "V_hFFJ2F2BA": [
@@ -2229,6 +2347,10 @@
       ],
       [
         "2026-12-28T14:05+00:00",
+        22
+      ],
+      [
+        "2026-12-29T02:21+00:00",
         22
       ]
     ],
@@ -2284,6 +2406,10 @@
       [
         "2026-12-28T14:05+00:00",
         401
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        401
       ]
     ],
     "iUyrJ3-y4d4": [
@@ -2338,6 +2464,10 @@
       [
         "2026-12-28T14:05+00:00",
         6
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        6
       ]
     ],
     "lljgrUp12xM": [
@@ -2388,6 +2518,10 @@
       [
         "2026-12-28T14:05+00:00",
         315
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        315
       ]
     ],
     "ENESfxJDfz8": [
@@ -2434,6 +2568,10 @@
       [
         "2026-12-28T14:05+00:00",
         112
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        113
       ]
     ],
     "QIBDa7o9aI0": [
@@ -2479,6 +2617,10 @@
       ],
       [
         "2026-12-28T14:05+00:00",
+        4
+      ],
+      [
+        "2026-12-29T02:21+00:00",
         4
       ]
     ],
@@ -2526,6 +2668,10 @@
       [
         "2026-12-28T14:05+00:00",
         722
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        722
       ]
     ],
     "qp-fo-WedN8": [
@@ -2568,6 +2714,10 @@
       [
         "2026-12-28T14:05+00:00",
         4
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        6
       ]
     ],
     "gE6B-IzzYGE": [
@@ -2609,6 +2759,10 @@
       ],
       [
         "2026-12-28T14:05+00:00",
+        22
+      ],
+      [
+        "2026-12-29T02:21+00:00",
         22
       ]
     ],
@@ -2652,6 +2806,10 @@
       [
         "2026-12-28T14:05+00:00",
         13
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        13
       ]
     ],
     "MTsPESI657Q": [
@@ -2694,6 +2852,10 @@
       [
         "2026-12-28T14:05+00:00",
         7
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        7
       ]
     ],
     "u7sOxfwWBO4": [
@@ -2724,6 +2886,10 @@
       [
         "2026-12-28T14:05+00:00",
         31
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        33
       ]
     ],
     "MLSviRiQrRY": [
@@ -2746,6 +2912,10 @@
       [
         "2026-12-28T14:05+00:00",
         32
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        37
       ]
     ],
     "roEE-TMQs2c": [
@@ -2768,6 +2938,10 @@
       [
         "2026-12-28T14:05+00:00",
         0
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        5
       ]
     ],
     "GemjIFTqrm4": [
@@ -2790,10 +2964,110 @@
       [
         "2026-12-28T14:05+00:00",
         66
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        76
+      ]
+    ],
+    "6Z7odMxZ6rM": [
+      [
+        "2026-12-29T02:21+00:00",
+        0
+      ]
+    ],
+    "5VoqDJkbHpY": [
+      [
+        "2026-12-29T02:21+00:00",
+        0
       ]
     ]
   },
   "videos": [
+    {
+      "id": "6Z7odMxZ6rM",
+      "title": "Nachiketa Part 14 (Final): What Would Your Third Boon Be? | Katha Upanishad",
+      "text": "A little boy reached the door of Yama, the god of death, and asked the greatest question: what happens after we die?\n\nThis is the true story of Nachiketa from the Katha Upanishad, told in 14 short parts. Watch in order, and follow so you don't miss the next part.\n\nWatch the full story: https://youtu.be/VSnL-vqHok0\n\nWhich part are you on? Write in the comments.\n\nSource: Katha Upanishad.\n\n#Nachiketa #Yamraj #KathaUpanishad #HinduMythology #Shorts",
+      "tags": [
+        "arise awake",
+        "atma",
+        "god of death",
+        "hindu mythology",
+        "hindu philosophy",
+        "katha upanishad",
+        "kathopanishad",
+        "kathopanishad in hindi",
+        "mythology shorts",
+        "nachiketa",
+        "nachiketa and yama",
+        "nachiketa ki kahani",
+        "nachiketa story",
+        "nachiketa yamraj",
+        "puranojas",
+        "sanatan dharma",
+        "secret of death",
+        "shreya and preya",
+        "soul never dies",
+        "spiritual story",
+        "upanishad story",
+        "uttishthata jagrata",
+        "vedanta",
+        "what happens after death",
+        "yama",
+        "yamraj",
+        "yamraj aur nachiketa"
+      ],
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "privacy": "private",
+      "length": "PT31S",
+      "url": "https://youtube.com/shorts/6Z7odMxZ6rM",
+      "date": "2026-12-28",
+      "at": "2026-12-28T19:59:24Z"
+    },
+    {
+      "id": "5VoqDJkbHpY",
+      "title": "Nachiketa Part 13: Arise, Awake! Uttishthata Jagrata | Katha Upanishad",
+      "text": "A little boy reached the door of Yama, the god of death, and asked the greatest question: what happens after we die?\n\nThis is the true story of Nachiketa from the Katha Upanishad, told in 14 short parts. Watch in order, and follow so you don't miss the next part.\n\nWatch the full story: https://youtu.be/VSnL-vqHok0\n\nWhich part are you on? Write in the comments.\n\nSource: Katha Upanishad.\n\n#Nachiketa #Yamraj #KathaUpanishad #HinduMythology #Shorts",
+      "tags": [
+        "arise awake",
+        "atma",
+        "god of death",
+        "hindu mythology",
+        "hindu philosophy",
+        "katha upanishad",
+        "kathopanishad",
+        "kathopanishad in hindi",
+        "mythology shorts",
+        "nachiketa",
+        "nachiketa and yama",
+        "nachiketa ki kahani",
+        "nachiketa story",
+        "nachiketa yamraj",
+        "puranojas",
+        "sanatan dharma",
+        "secret of death",
+        "shreya and preya",
+        "soul never dies",
+        "spiritual story",
+        "upanishad story",
+        "uttishthata jagrata",
+        "vedanta",
+        "what happens after death",
+        "yama",
+        "yamraj",
+        "yamraj aur nachiketa"
+      ],
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "privacy": "private",
+      "length": "PT59S",
+      "url": "https://youtube.com/shorts/5VoqDJkbHpY",
+      "date": "2026-12-28",
+      "at": "2026-12-28T19:58:59Z"
+    },
     {
       "id": "roEE-TMQs2c",
       "title": "Nachiketa Part 12: Your Body Is a Chariot | Katha Upanishad",
@@ -2827,7 +3101,7 @@
         "yamraj",
         "yamraj aur nachiketa"
       ],
-      "views": 0,
+      "views": 5,
       "likes": 0,
       "comments": 0,
       "privacy": "public",
@@ -2869,7 +3143,7 @@
         "yamraj",
         "yamraj aur nachiketa"
       ],
-      "views": 32,
+      "views": 37,
       "likes": 2,
       "comments": 0,
       "privacy": "public",
@@ -2911,7 +3185,7 @@
         "yamraj",
         "yamraj aur nachiketa"
       ],
-      "views": 66,
+      "views": 76,
       "likes": 0,
       "comments": 0,
       "privacy": "public",
@@ -2953,7 +3227,7 @@
         "yamraj",
         "yamraj aur nachiketa"
       ],
-      "views": 31,
+      "views": 33,
       "likes": 0,
       "comments": 0,
       "privacy": "public",
@@ -2967,7 +3241,7 @@
       "title": "Narada Cursed Lord Vishnu! Why Ram Lost Sita | Narada Moh Story",
       "text": "Sage Narada once cursed Lord Vishnu himself, and because of that curse Shri Ram was separated from Sita!\n\nNarada did deep penance in the Himalayas. Indra sent Kamadev, but Narada's meditation did not break. Narada grew proud and told Shiva and Vishnu: \"I have conquered Kamadev!\" To break his devotee's pride, the Lord created a Maya: a beautiful city where Princess Vishwamohini was choosing her husband. Narada was enchanted and asked Vishnu for his beautiful form. The Lord gave him the form of Hari, but Hari also means monkey! Narada got a monkey's face, the whole assembly laughed, and the princess garlanded Vishnu. In anger Narada cursed: \"You too will suffer separation from your wife, and only monkeys will help you!\" The Lord smiled and accepted the curse. When the Maya lifted, Narada cried.\n\nThat is why, in the Ram avatar, Sita was separated from Ram and the Vanar Sena helped him. Did you know this story? Write: Jai Shri Ram!\n\nSource: Ramcharitmanas, Bal Kand (Narada Moh), dohas 125 to 139.\n\n#Narada #Vishnu #JaiShriRam #Ramayana #Shorts",
       "tags": [],
-      "views": 4,
+      "views": 6,
       "likes": 0,
       "comments": 0,
       "privacy": "public",
@@ -3023,7 +3297,7 @@
       "title": "Nachiketa Part 6: The First Boon: Peace for His Father | Katha Upanishad #hindumythology #animation",
       "text": "A little boy reached the door of Yama, the god of death, and asked the greatest question: what happens after we die?\n\nThis is the true story of Nachiketa from the Katha Upanishad, told in 14 short parts. Watch in order, and follow so you don't miss the next part. The full story is on our channel: Nachiketa and Yama.\n\nWhich part are you on? Write in the comments.\n\nSource: Katha Upanishad.\n\n#Nachiketa #Yamraj #KathaUpanishad #HinduMythology #Shorts",
       "tags": [],
-      "views": 112,
+      "views": 113,
       "likes": 3,
       "comments": 0,
       "privacy": "public",
@@ -3205,7 +3479,7 @@
       "title": "Nachiketa Part 1: The Boy Who Reached the Door of Death | Katha Upanishad #hindumythology #animation",
       "text": "A little boy reached the door of Yama, the god of death, and asked the greatest question: what happens after we die?\r\n\r\nThis is the true story of Nachiketa from the Katha Upanishad, told in 14 short parts. Watch in order, and follow so you don't miss the next part. The full story is on our channel: Nachiketa and Yama.\r\n\r\nWhich part are you on? Write in the comments.\r\n\r\nSource: Katha Upanishad.\r\n\r\n#Nachiketa #Yamraj #KathaUpanishad #HinduMythology #Shorts",
       "tags": [],
-      "views": 1343,
+      "views": 1344,
       "likes": 23,
       "comments": 0,
       "privacy": "public",
@@ -3339,7 +3613,7 @@
         "har har mahadev",
         "puranojas"
       ],
-      "views": 55,
+      "views": 56,
       "likes": 4,
       "comments": 0,
       "privacy": "public",
@@ -3499,7 +3773,7 @@
         "puranic stories",
         "puranojas"
       ],
-      "views": 116,
+      "views": 118,
       "likes": 0,
       "comments": 0,
       "privacy": "public",
@@ -3609,7 +3883,7 @@
         "Skanda Shashti",
         "Yelkot Yelkot Jai Malhar"
       ],
-      "views": 579,
+      "views": 581,
       "likes": 9,
       "comments": 2,
       "privacy": "public",
@@ -3709,7 +3983,7 @@
         "shiva shorts",
         "puranojas"
       ],
-      "views": 1350,
+      "views": 1351,
       "likes": 44,
       "comments": 0,
       "privacy": "public",
@@ -3739,7 +4013,7 @@
         "krishna shorts",
         "puranojas"
       ],
-      "views": 1310,
+      "views": 1311,
       "likes": 35,
       "comments": 0,
       "privacy": "public",
@@ -3798,7 +4072,7 @@
         "shrimad bhagavatam stories",
         "why lakshmi chose vishnu"
       ],
-      "views": 11,
+      "views": 12,
       "likes": 0,
       "comments": 0,
       "privacy": "public",
@@ -3888,7 +4162,7 @@
     {
       "id": "NB7-jJWZ3m0",
       "title": "King Chitraketu Curse Story: What Happened When He Laughed at Lord Shiva #mahabharatha #shivatandava",
-      "views": 1350,
+      "views": 1351,
       "likes": 44,
       "url": "https://youtube.com/shorts/NB7-jJWZ3m0",
       "date": "2026-12-10"
@@ -3896,7 +4170,7 @@
     {
       "id": "IIKTs7zjdU0",
       "title": "Nachiketa Part 1: The Boy Who Reached the Door of Death | Katha Upanishad #hindumythology #animation",
-      "views": 1343,
+      "views": 1344,
       "likes": 23,
       "url": "https://youtube.com/shorts/IIKTs7zjdU0",
       "date": "2026-12-20"
@@ -3904,7 +4178,7 @@
     {
       "id": "biO4OsZw1ew",
       "title": "Lord Krishna Six Brothers Story: How Krishna Brought Them Back From Death! 😱 #krishnabirth #rambai",
-      "views": 1310,
+      "views": 1311,
       "likes": 35,
       "url": "https://youtube.com/shorts/biO4OsZw1ew",
       "date": "2026-12-10"
@@ -3960,7 +4234,7 @@
     {
       "id": "db9dnBKv9Nc",
       "title": "Why Is Lord Shiva Called Malhari? Khandoba vs Mani-Malla | Champa Shashti Story #Shorts",
-      "views": 579,
+      "views": 581,
       "likes": 9,
       "url": "https://youtube.com/shorts/db9dnBKv9Nc",
       "date": "2026-12-14"
@@ -4000,7 +4274,7 @@
     {
       "id": "UIq9Vu_uC98",
       "title": "Mata Anasuya Turned Brahma, Vishnu, Shiva Into Babies | Dattatreya Story",
-      "views": 116,
+      "views": 118,
       "likes": 0,
       "url": "https://youtube.com/shorts/UIq9Vu_uC98",
       "date": "2026-12-17"
@@ -4008,7 +4282,7 @@
     {
       "id": "ENESfxJDfz8",
       "title": "Nachiketa Part 6: The First Boon: Peace for His Father | Katha Upanishad #hindumythology #animation",
-      "views": 112,
+      "views": 113,
       "likes": 3,
       "url": "https://youtube.com/shorts/ENESfxJDfz8",
       "date": "2026-12-23"
@@ -4016,18 +4290,18 @@
     {
       "id": "GemjIFTqrm4",
       "title": "Nachiketa Part 10: Shreya vs Preya: The Two Paths | Katha Upanishad",
-      "views": 66,
+      "views": 76,
       "likes": 0,
       "url": "https://youtube.com/shorts/GemjIFTqrm4",
       "date": "2026-12-27"
     },
     {
-      "id": "VSnL-vqHok0",
-      "title": "Nachiketa and Yama Full Story | The Boy Who Asked Death One Question",
+      "id": "R-ausZhVviE",
+      "title": "When Mahadev Asked for Food: Maa Annapurna Story | Annapurna Jayanti #hindumythology #animation",
       "views": 56,
-      "likes": 1,
-      "url": "https://youtube.com/shorts/VSnL-vqHok0",
-      "date": "2026-12-17"
+      "likes": 4,
+      "url": "https://youtube.com/shorts/R-ausZhVviE",
+      "date": "2026-12-18"
     }
   ]
 }

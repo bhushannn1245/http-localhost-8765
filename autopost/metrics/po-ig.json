@@ -1,18 +1,12 @@
 {
   "platform": "instagram",
-  "fetched_at": "2026-12-28T14:06:06+00:00",
+  "fetched_at": "2026-12-29T02:21:15+00:00",
   "missing": [],
   "name": "@puranojas",
   "followers": 16,
   "posts": 41,
-  "views_total": 27678,
+  "views_total": 27829,
   "daily": [
-    {
-      "date": "2026-11-29",
-      "views": 1,
-      "reach": 0,
-      "interactions": 0
-    },
     {
       "date": "2026-11-30",
       "views": 0,
@@ -183,9 +177,15 @@
     },
     {
       "date": "2026-12-28",
-      "views": 157,
-      "reach": 141,
-      "interactions": 5
+      "views": 308,
+      "reach": 258,
+      "interactions": 14
+    },
+    {
+      "date": "2026-12-29",
+      "views": 0,
+      "reach": 0,
+      "interactions": 0
     }
   ],
   "video_hist": {
@@ -273,6 +273,10 @@
       [
         "2026-12-28T14:06+00:00",
         317
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        317
       ]
     ],
     "18350072329283794": [
@@ -359,6 +363,10 @@
       [
         "2026-12-28T14:06+00:00",
         213
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        213
       ]
     ],
     "18220825072364478": [
@@ -433,6 +441,10 @@
       [
         "2026-12-28T14:06+00:00",
         248
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        248
       ]
     ],
     "18138302104757343": [
@@ -502,6 +514,10 @@
       ],
       [
         "2026-12-28T14:06+00:00",
+        1405
+      ],
+      [
+        "2026-12-29T02:21+00:00",
         1405
       ]
     ],
@@ -573,6 +589,10 @@
       [
         "2026-12-28T14:06+00:00",
         1506
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        1506
       ]
     ],
     "18156897640527774": [
@@ -643,6 +663,10 @@
       [
         "2026-12-28T14:06+00:00",
         2184
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        2184
       ]
     ],
     "18108840575010467": [
@@ -708,6 +732,10 @@
       ],
       [
         "2026-12-28T14:06+00:00",
+        1255
+      ],
+      [
+        "2026-12-29T02:21+00:00",
         1255
       ]
     ],
@@ -775,6 +803,10 @@
       [
         "2026-12-28T14:06+00:00",
         464
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        464
       ]
     ],
     "18487180033116308": [
@@ -836,6 +868,10 @@
       ],
       [
         "2026-12-28T14:06+00:00",
+        574
+      ],
+      [
+        "2026-12-29T02:21+00:00",
         574
       ]
     ],
@@ -899,6 +935,10 @@
       [
         "2026-12-28T14:06+00:00",
         1477
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        1477
       ]
     ],
     "18473500591184650": [
@@ -960,6 +1000,10 @@
       ],
       [
         "2026-12-28T14:06+00:00",
+        928
+      ],
+      [
+        "2026-12-29T02:21+00:00",
         928
       ]
     ],
@@ -1023,6 +1067,10 @@
       [
         "2026-12-28T14:06+00:00",
         1185
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        1185
       ]
     ],
     "18139700911587404": [
@@ -1080,6 +1128,10 @@
       ],
       [
         "2026-12-28T14:06+00:00",
+        614
+      ],
+      [
+        "2026-12-29T02:21+00:00",
         614
       ]
     ],
@@ -1139,6 +1191,10 @@
       [
         "2026-12-28T14:06+00:00",
         413
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        413
       ]
     ],
     "18107435705380676": [
@@ -1196,6 +1252,10 @@
       ],
       [
         "2026-12-28T14:06+00:00",
+        680
+      ],
+      [
+        "2026-12-29T02:21+00:00",
         680
       ]
     ],
@@ -1255,6 +1315,10 @@
       [
         "2026-12-28T14:06+00:00",
         1513
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        1513
       ]
     ],
     "18087731699356755": [
@@ -1312,6 +1376,10 @@
       ],
       [
         "2026-12-28T14:06+00:00",
+        251
+      ],
+      [
+        "2026-12-29T02:21+00:00",
         251
       ]
     ],
@@ -1371,6 +1439,10 @@
       [
         "2026-12-28T14:06+00:00",
         1221
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        1221
       ]
     ],
     "18006628559992012": [
@@ -1424,6 +1496,10 @@
       ],
       [
         "2026-12-28T14:06+00:00",
+        168
+      ],
+      [
+        "2026-12-29T02:21+00:00",
         168
       ]
     ],
@@ -1479,6 +1555,10 @@
       [
         "2026-12-28T14:06+00:00",
         155
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        155
       ]
     ],
     "17933259252444240": [
@@ -1533,6 +1613,10 @@
       [
         "2026-12-28T14:06+00:00",
         316
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        316
       ]
     ],
     "18215499895317511": [
@@ -1583,6 +1667,10 @@
       [
         "2026-12-28T14:06+00:00",
         1264
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        1265
       ]
     ],
     "18116899754622672": [
@@ -1628,6 +1716,10 @@
       ],
       [
         "2026-12-28T14:06+00:00",
+        190
+      ],
+      [
+        "2026-12-29T02:21+00:00",
         190
       ]
     ],
@@ -1675,6 +1767,10 @@
       [
         "2026-12-28T14:06+00:00",
         300
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        300
       ]
     ],
     "18121378445614496": [
@@ -1721,6 +1817,10 @@
       [
         "2026-12-28T14:06+00:00",
         271
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        271
       ]
     ],
     "18114045218190400": [
@@ -1762,6 +1862,10 @@
       ],
       [
         "2026-12-28T14:06+00:00",
+        1246
+      ],
+      [
+        "2026-12-29T02:21+00:00",
         1246
       ]
     ],
@@ -1805,6 +1909,10 @@
       [
         "2026-12-28T14:06+00:00",
         233
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        233
       ]
     ],
     "17963683971297107": [
@@ -1846,6 +1954,10 @@
       ],
       [
         "2026-12-28T14:06+00:00",
+        118
+      ],
+      [
+        "2026-12-29T02:21+00:00",
         118
       ]
     ],
@@ -1889,6 +2001,10 @@
       [
         "2026-12-28T14:06+00:00",
         1254
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        1254
       ]
     ],
     "18088844546374053": [
@@ -1919,6 +2035,10 @@
       [
         "2026-12-28T14:06+00:00",
         166
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        170
       ]
     ],
     "18095765723679975": [
@@ -1948,6 +2068,10 @@
       ],
       [
         "2026-12-28T14:06+00:00",
+        167
+      ],
+      [
+        "2026-12-29T02:21+00:00",
         167
       ]
     ],
@@ -1979,6 +2103,10 @@
       [
         "2026-12-28T14:06+00:00",
         1368
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        1368
       ]
     ],
     "18184786933450239": [
@@ -2008,6 +2136,10 @@
       ],
       [
         "2026-12-28T14:06+00:00",
+        303
+      ],
+      [
+        "2026-12-29T02:21+00:00",
         303
       ]
     ],
@@ -2039,6 +2171,10 @@
       [
         "2026-12-28T14:06+00:00",
         280
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        280
       ]
     ],
     "18081434693425225": [
@@ -2068,6 +2204,10 @@
       ],
       [
         "2026-12-28T14:06+00:00",
+        136
+      ],
+      [
+        "2026-12-29T02:21+00:00",
         136
       ]
     ],
@@ -2099,6 +2239,10 @@
       [
         "2026-12-28T14:06+00:00",
         1387
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        1387
       ]
     ],
     "18407193391206320": [
@@ -2128,6 +2272,10 @@
       ],
       [
         "2026-12-28T14:06+00:00",
+        1414
+      ],
+      [
+        "2026-12-29T02:21+00:00",
         1414
       ]
     ],
@@ -2159,6 +2307,10 @@
       [
         "2026-12-28T14:06+00:00",
         145
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        145
       ]
     ],
     "18004478159824362": [
@@ -2181,6 +2333,10 @@
       [
         "2026-12-28T14:06+00:00",
         192
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        195
       ]
     ],
     "18433571164153067": [
@@ -2191,12 +2347,20 @@
       [
         "2026-12-28T14:06+00:00",
         157
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        164
       ]
     ],
     "18045880448647516": [
       [
         "2026-12-28T14:06+00:00",
         0
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        136
       ]
     ]
   },
@@ -2205,27 +2369,27 @@
       "id": "18045880448647516",
       "title": "Your body is a chariot. The mind is the reins. Who is driving yours? 🔥",
       "text": "Your body is a chariot. The mind is the reins. Who is driving yours? 🔥\n\nNachiketa and Yama, Part 12 of 14. Part 13 comes next. Follow PuranOjas so you don’t miss it 🔔\n\nFull story on our channel. Which part are you on? Comment below 🙏\n\n#Nachiketa #Yamraj #KathaUpanishad #HinduMythology #Reels",
-      "views": 0,
-      "likes": 0,
+      "views": 136,
+      "likes": 7,
       "comments": 0,
       "url": "https://www.instagram.com/reel/Dhfqwxwo7om/",
       "date": "2026-12-28",
       "at": "2026-12-28T14:01:37+0000",
-      "reach": 0,
+      "reach": 121,
       "shares": 0,
-      "saves": 0
+      "saves": 1
     },
     {
       "id": "18433571164153067",
       "title": "The Self is never born, and it never dies. Krishna says the same in the Gita. 🔥",
       "text": "The Self is never born, and it never dies. Krishna says the same in the Gita. 🔥\n\nNachiketa and Yama, Part 11 of 14. Part 12 comes next. Follow PuranOjas so you don’t miss it 🔔\n\nFull story on our channel. Which part are you on? Comment below 🙏\n\n#Nachiketa #Yamraj #KathaUpanishad #HinduMythology #Reels",
-      "views": 157,
+      "views": 164,
       "likes": 7,
       "comments": 0,
       "url": "https://www.instagram.com/reel/Dhe-JtyiZbb/",
       "date": "2026-12-28",
       "at": "2026-12-28T07:31:40+0000",
-      "reach": 141,
+      "reach": 148,
       "shares": 0,
       "saves": 0
     },
@@ -2233,13 +2397,13 @@
       "id": "18004478159824362",
       "title": "Two paths: the good and the pleasant. Which one do you choose every day? 🔥",
       "text": "Two paths: the good and the pleasant. Which one do you choose every day? 🔥\n\nNachiketa and Yama, Part 10 of 14. Part 11 comes next. Follow PuranOjas so you don’t miss it 🔔\n\nFull story on our channel. Which part are you on? Comment below 🙏\n\n#Nachiketa #Yamraj #KathaUpanishad #HinduMythology #Reels",
-      "views": 192,
+      "views": 195,
       "likes": 9,
       "comments": 0,
       "url": "https://www.instagram.com/reel/DhdNcaCAcjx/",
       "date": "2026-12-27",
       "at": "2026-12-27T15:06:53+0000",
-      "reach": 165,
+      "reach": 168,
       "shares": 1,
       "saves": 0
     },
@@ -2247,13 +2411,13 @@
       "id": "18088844546374053",
       "title": "Gold, kingdoms, apsaras, a long life... the boy said no to all of it. 🔥",
       "text": "Gold, kingdoms, apsaras, a long life... the boy said no to all of it. 🔥\n\nNachiketa and Yama, Part 9 of 14. Part 10 comes next. Follow PuranOjas so you don’t miss it 🔔\n\nFull story on our channel. Which part are you on? Comment below 🙏\n\n#Nachiketa #Yamraj #KathaUpanishad #HinduMythology #Reels",
-      "views": 166,
+      "views": 170,
       "likes": 12,
       "comments": 0,
       "url": "https://www.instagram.com/reel/Dhc-iAXArR3/",
       "date": "2026-12-27",
       "at": "2026-12-27T12:56:43+0000",
-      "reach": 152,
+      "reach": 154,
       "shares": 0,
       "saves": 0
     },
@@ -2359,13 +2523,13 @@
       "id": "18215499895317511",
       "title": "Ravana was once tied up by a king with 1000 ARMS! 😱🙏",
       "text": "Ravana was once tied up by a king with 1000 ARMS! 😱🙏\n\nSahasrarjun served Guru Dattatreya with a true heart, and the Guru gave him one thousand arms. He stopped the whole Narmada river, and even Ravana had no chance.\n\nWith the Guru's grace, the impossible becomes possible.\n\nWho is the Guru of your life? Comment Jai Gurudev Datta 🙏\n\nFollow PuranOjas for a new story every day 🔔\n\n#Dattatreya #DattaJayanti #Ravana #GurudevDatta #Reels",
-      "views": 1264,
+      "views": 1265,
       "likes": 56,
       "comments": 1,
       "url": "https://www.instagram.com/reel/DhSGRIygNqP/",
       "date": "2026-12-23",
       "at": "2026-12-23T07:57:17+0000",
-      "reach": 1137,
+      "reach": 1138,
       "shares": 0,
       "saves": 2
     },
@@ -2844,7 +3008,7 @@
     {
       "id": "18215499895317511",
       "title": "Ravana was once tied up by a king with 1000 ARMS! 😱🙏",
-      "views": 1264,
+      "views": 1265,
       "likes": 56,
       "url": "https://www.instagram.com/reel/DhSGRIygNqP/",
       "date": "2026-12-23"

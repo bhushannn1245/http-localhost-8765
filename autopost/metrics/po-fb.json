@@ -1,14 +1,10 @@
 {
   "platform": "facebook",
-  "fetched_at": "2026-12-28T14:05:44+00:00",
+  "fetched_at": "2026-12-29T02:21:16+00:00",
   "missing": [],
   "name": "PuranOjas",
   "followers": 5,
   "daily": [
-    {
-      "date": "2026-11-29",
-      "views": 0
-    },
     {
       "date": "2026-11-30",
       "views": 0
@@ -124,9 +120,13 @@
     {
       "date": "2026-12-28",
       "views": 4
+    },
+    {
+      "date": "2026-12-29",
+      "views": 12
     }
   ],
-  "views_total": 2658,
+  "views_total": 2670,
   "posts": 42,
   "video_hist": {
     "2710904596039780": [
@@ -212,6 +212,10 @@
       ],
       [
         "2026-12-28T14:05+00:00",
+        37
+      ],
+      [
+        "2026-12-29T02:21+00:00",
         37
       ]
     ],
@@ -299,6 +303,10 @@
       [
         "2026-12-28T14:05+00:00",
         63
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        63
       ]
     ],
     "1762364132260141": [
@@ -373,6 +381,10 @@
       [
         "2026-12-28T14:05+00:00",
         51
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        51
       ]
     ],
     "1480966426942971": [
@@ -442,6 +454,10 @@
       ],
       [
         "2026-12-28T14:05+00:00",
+        16
+      ],
+      [
+        "2026-12-29T02:21+00:00",
         16
       ]
     ],
@@ -513,6 +529,10 @@
       [
         "2026-12-28T14:05+00:00",
         36
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        36
       ]
     ],
     "2209412989688954": [
@@ -578,6 +598,10 @@
       ],
       [
         "2026-12-28T14:05+00:00",
+        94
+      ],
+      [
+        "2026-12-29T02:21+00:00",
         94
       ]
     ],
@@ -645,6 +669,10 @@
       [
         "2026-12-28T14:05+00:00",
         56
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        56
       ]
     ],
     "2680569745723365": [
@@ -710,6 +738,10 @@
       ],
       [
         "2026-12-28T14:05+00:00",
+        9
+      ],
+      [
+        "2026-12-29T02:21+00:00",
         9
       ]
     ],
@@ -777,6 +809,10 @@
       [
         "2026-12-28T14:05+00:00",
         0
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        0
       ]
     ],
     "4559338974379987": [
@@ -838,6 +874,10 @@
       ],
       [
         "2026-12-28T14:05+00:00",
+        14
+      ],
+      [
+        "2026-12-29T02:21+00:00",
         14
       ]
     ],
@@ -901,6 +941,10 @@
       [
         "2026-12-28T14:05+00:00",
         26
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        26
       ]
     ],
     "1225267023163453": [
@@ -962,6 +1006,10 @@
       ],
       [
         "2026-12-28T14:05+00:00",
+        575
+      ],
+      [
+        "2026-12-29T02:21+00:00",
         575
       ]
     ],
@@ -1025,6 +1073,10 @@
       [
         "2026-12-28T14:05+00:00",
         28
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        28
       ]
     ],
     "1959143888405171": [
@@ -1082,6 +1134,10 @@
       ],
       [
         "2026-12-28T14:05+00:00",
+        72
+      ],
+      [
+        "2026-12-29T02:21+00:00",
         72
       ]
     ],
@@ -1141,6 +1197,10 @@
       [
         "2026-12-28T14:05+00:00",
         44
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        44
       ]
     ],
     "1039315019218340": [
@@ -1198,6 +1258,10 @@
       ],
       [
         "2026-12-28T14:05+00:00",
+        8
+      ],
+      [
+        "2026-12-29T02:21+00:00",
         8
       ]
     ],
@@ -1257,6 +1321,10 @@
       [
         "2026-12-28T14:05+00:00",
         13
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        13
       ]
     ],
     "2393587291392013": [
@@ -1314,6 +1382,10 @@
       ],
       [
         "2026-12-28T14:05+00:00",
+        16
+      ],
+      [
+        "2026-12-29T02:21+00:00",
         16
       ]
     ],
@@ -1373,6 +1445,10 @@
       [
         "2026-12-28T14:05+00:00",
         1
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        1
       ]
     ],
     "1909383343840851": [
@@ -1426,6 +1502,10 @@
       ],
       [
         "2026-12-28T14:05+00:00",
+        10
+      ],
+      [
+        "2026-12-29T02:21+00:00",
         10
       ]
     ],
@@ -1481,6 +1561,10 @@
       [
         "2026-12-28T14:05+00:00",
         16
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        16
       ]
     ],
     "1330801112534954": [
@@ -1535,6 +1619,10 @@
       [
         "2026-12-28T14:05+00:00",
         10
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        10
       ]
     ],
     "1608662628989237": [
@@ -1585,6 +1673,10 @@
       [
         "2026-12-28T14:05+00:00",
         45
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        47
       ]
     ],
     "2382084902570598": [
@@ -1631,6 +1723,10 @@
       [
         "2026-12-28T14:05+00:00",
         52
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        53
       ]
     ],
     "2356526605192760": [
@@ -1676,6 +1772,10 @@
       ],
       [
         "2026-12-28T14:05+00:00",
+        9
+      ],
+      [
+        "2026-12-29T02:21+00:00",
         9
       ]
     ],
@@ -1723,6 +1823,10 @@
       [
         "2026-12-28T14:05+00:00",
         30
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        30
       ]
     ],
     "1454269050113861": [
@@ -1765,6 +1869,10 @@
       [
         "2026-12-28T14:05+00:00",
         206
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        207
       ]
     ],
     "1791228622666334": [
@@ -1807,6 +1915,10 @@
       [
         "2026-12-28T14:05+00:00",
         25
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        26
       ]
     ],
     "1171554048910576": [
@@ -1849,6 +1961,10 @@
       [
         "2026-12-28T14:05+00:00",
         1
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        2
       ]
     ],
     "1710858484033452": [
@@ -1891,6 +2007,10 @@
       [
         "2026-12-28T14:05+00:00",
         15
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        16
       ]
     ],
     "4190565461249479": [
@@ -1921,6 +2041,10 @@
       [
         "2026-12-28T14:05+00:00",
         0
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        1
       ]
     ],
     "1189561470254212": [
@@ -1950,6 +2074,10 @@
       ],
       [
         "2026-12-28T14:05+00:00",
+        61
+      ],
+      [
+        "2026-12-29T02:21+00:00",
         61
       ]
     ],
@@ -1981,6 +2109,10 @@
       [
         "2026-12-28T14:05+00:00",
         14
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        14
       ]
     ],
     "2462973854522323": [
@@ -2010,6 +2142,10 @@
       ],
       [
         "2026-12-28T14:05+00:00",
+        180
+      ],
+      [
+        "2026-12-29T02:21+00:00",
         180
       ]
     ],
@@ -2041,6 +2177,10 @@
       [
         "2026-12-28T14:05+00:00",
         93
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        93
       ]
     ],
     "1103565582709764": [
@@ -2070,6 +2210,10 @@
       ],
       [
         "2026-12-28T14:05+00:00",
+        223
+      ],
+      [
+        "2026-12-29T02:21+00:00",
         223
       ]
     ],
@@ -2101,6 +2245,10 @@
       [
         "2026-12-28T14:05+00:00",
         204
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        204
       ]
     ],
     "1194473966861280": [
@@ -2131,6 +2279,10 @@
       [
         "2026-12-28T14:05+00:00",
         122
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        123
       ]
     ],
     "1633988334722218": [
@@ -2161,6 +2313,10 @@
       [
         "2026-12-28T14:05+00:00",
         178
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        178
       ]
     ],
     "1735321231455551": [
@@ -2183,6 +2339,10 @@
       [
         "2026-12-28T14:05+00:00",
         0
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        1
       ]
     ],
     "1691689182447048": [
@@ -2193,12 +2353,20 @@
       [
         "2026-12-28T14:05+00:00",
         0
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        1
       ]
     ],
     "1959951002107408": [
       [
         "2026-12-28T14:05+00:00",
         0
+      ],
+      [
+        "2026-12-29T02:21+00:00",
+        1
       ]
     ]
   },
@@ -2207,87 +2375,87 @@
       "id": "1959951002107408",
       "title": "Your body is a chariot. The mind is the reins. Who is driving yours? 🔥",
       "text": "Your body is a chariot. The mind is the reins. Who is driving yours? 🔥\n\nNachiketa and Yama, Part 12 of 14. Part 13 comes next. Follow PuranOjas so you don’t miss it 🔔\n\nFull story on our channel. Which part are you on? Comment below 🙏\n\n#Nachiketa #Yamraj #KathaUpanishad #HinduMythology #Reels",
-      "views": 0,
+      "views": 1,
       "url": "https://www.facebook.com/reel/1959951002107408/",
       "date": "2026-12-28",
       "at": "2026-12-28T14:00:00+0000",
-      "likes": 0
+      "likes": 1
     },
     {
       "id": "1691689182447048",
       "title": "The Self is never born, and it never dies. Krishna says the same in the Gita. 🔥",
       "text": "The Self is never born, and it never dies. Krishna says the same in the Gita. 🔥\n\nNachiketa and Yama, Part 11 of 14. Part 12 comes next. Follow PuranOjas so you don’t miss it 🔔\n\nFull story on our channel. Which part are you on? Comment below 🙏\n\n#Nachiketa #Yamraj #KathaUpanishad #HinduMythology #Reels",
-      "views": 0,
+      "views": 1,
       "url": "https://www.facebook.com/reel/1691689182447048/",
       "date": "2026-12-28",
       "at": "2026-12-28T07:30:01+0000",
-      "likes": 0
+      "likes": 1
     },
     {
       "id": "1735321231455551",
       "title": "Two paths: the good and the pleasant. Which one do you choose every day? 🔥",
       "text": "Two paths: the good and the pleasant. Which one do you choose every day? 🔥\n\nNachiketa and Yama, Part 10 of 14. Part 11 comes next. Follow PuranOjas so you don’t miss it 🔔\n\nFull story on our channel. Which part are you on? Comment below 🙏\n\n#Nachiketa #Yamraj #KathaUpanishad #HinduMythology #Reels",
-      "views": 0,
+      "views": 1,
       "url": "https://www.facebook.com/reel/1735321231455551/",
       "date": "2026-12-27",
       "at": "2026-12-27T15:05:00+0000",
-      "likes": 0
+      "likes": 1
     },
     {
       "id": "4190565461249479",
       "title": "Gold, kingdoms, apsaras, a long life... the boy said no to all of it. 🔥",
       "text": "Gold, kingdoms, apsaras, a long life... the boy said no to all of it. 🔥\n\nNachiketa and Yama, Part 9 of 14. Part 10 comes next. Follow PuranOjas so you don’t miss it 🔔\n\nFull story on our channel. Which part are you on? Comment below 🙏\n\n#Nachiketa #Yamraj #KathaUpanishad #HinduMythology #Reels",
-      "views": 0,
+      "views": 1,
       "url": "https://www.facebook.com/reel/4190565461249479/",
       "date": "2026-12-27",
       "at": "2026-12-27T12:55:02+0000",
-      "likes": 0
+      "likes": 1
     },
     {
       "id": "1454269050113861",
       "title": "Narada once cursed Lord Vishnu himself! 😱🙏",
       "text": "Narada once cursed Lord Vishnu himself! 😱🙏\n\nHe grew proud after defeating Kamadev. So the Lord made a Maya: a princess, a swayamvar... and Narada got a monkey's face! Everyone laughed, and in anger he cursed Vishnu.\n\nThat curse is why Ram lost Sita, and the Vanar Sena helped him.\n\nDid you know this? Comment Jai Shri Ram 🙏\n\nFollow PuranOjas for a new story every day 🔔\n\n#Narada #Vishnu #JaiShriRam #Ramayana #Reels",
-      "views": 206,
+      "views": 207,
       "url": "https://www.facebook.com/reel/1454269050113861/",
       "date": "2026-12-25",
       "at": "2026-12-25T07:26:44+0000",
-      "likes": 1
+      "likes": 2
     },
     {
       "id": "1791228622666334",
       "title": "The third boon: what happens after we die? Even the gods had doubts. 🔥",
       "text": "The third boon: what happens after we die? Even the gods had doubts. 🔥\n\nNachiketa and Yama, Part 8 of 14. Part 9 comes next. Follow PuranOjas so you don’t miss it 🔔\n\nFull story on our channel. Which part are you on? Comment below 🙏\n\n#Nachiketa #Yamraj #KathaUpanishad #HinduMythology #Reels",
-      "views": 25,
+      "views": 26,
       "url": "https://www.facebook.com/reel/1791228622666334/",
       "date": "2026-12-24",
       "at": "2026-12-24T15:30:56+0000",
-      "likes": 1
+      "likes": 2
     },
     {
       "id": "1171554048910576",
       "title": "Yama taught him the sacred fire, and named it after the boy. 🔥",
       "text": "Yama taught him the sacred fire, and named it after the boy. 🔥\n\nNachiketa and Yama, Part 7 of 14. Part 8 comes next. Follow PuranOjas so you don’t miss it 🔔\n\nFull story on our channel. Which part are you on? Comment below 🙏\n\n#Nachiketa #Yamraj #KathaUpanishad #HinduMythology #Reels",
-      "views": 1,
+      "views": 2,
       "url": "https://www.facebook.com/reel/1171554048910576/",
       "date": "2026-12-24",
       "at": "2026-12-24T11:55:08+0000",
-      "likes": 0
+      "likes": 1
     },
     {
       "id": "1710858484033452",
       "title": "Brahma once had FIVE heads! 😱🔱",
       "text": "Brahma once had FIVE heads! 😱🔱\n\nThe fifth head grew proud and insulted Mahadev. From Shiva's anger came Kaal Bhairav, with a trishul and a black dog. One nail, and the proud head was gone. The skull stuck to his hand... until he reached Kashi.\n\nPride never lasts long.\n\nHave you seen Kashi's Kaal Bhairav? Comment Jai Kaal Bhairav 🙏\n\nFollow PuranOjas for a new story every day 🔔\n\n#KaalBhairav #Kashi #Mahadev #Brahma #Reels",
-      "views": 15,
+      "views": 16,
       "url": "https://www.facebook.com/reel/1710858484033452/",
       "date": "2026-12-24",
       "at": "2026-12-24T10:04:03+0000",
-      "likes": 0
+      "likes": 1
     },
     {
       "id": "2382084902570598",
       "title": "His first boon was not for himself. It was for the father who gave him away. 🔥",
       "text": "His first boon was not for himself. It was for the father who gave him away. 🔥\n\nNachiketa and Yama, Part 6 of 14. Part 7 comes next. Follow PuranOjas so you don’t miss it 🔔\n\nFull story on our channel. Which part are you on? Comment below 🙏\n\n#Nachiketa #Yamraj #KathaUpanishad #HinduMythology #Reels",
-      "views": 52,
+      "views": 53,
       "url": "https://www.facebook.com/reel/2382084902570598/",
       "date": "2026-12-23",
       "at": "2026-12-23T14:36:49+0000",
@@ -2317,7 +2485,7 @@
       "id": "1608662628989237",
       "title": "Ravana was once tied up by a king with 1000 ARMS! 😱🙏",
       "text": "Ravana was once tied up by a king with 1000 ARMS! 😱🙏\n\nSahasrarjun served Guru Dattatreya with a true heart, and the Guru gave him one thousand arms. He stopped the whole Narmada river, and even Ravana had no chance.\n\nWith the Guru's grace, the impossible becomes possible.\n\nWho is the Guru of your life? Comment Jai Gurudev Datta 🙏\n\nFollow PuranOjas for a new story every day 🔔\n\n#Dattatreya #DattaJayanti #Ravana #GurudevDatta #Reels",
-      "views": 45,
+      "views": 47,
       "url": "https://www.facebook.com/reel/1608662628989237/",
       "date": "2026-12-23",
       "at": "2026-12-23T07:57:30+0000",
@@ -2607,7 +2775,7 @@
       "id": "1194473966861280",
       "title": "Why Does Lord Jagannath Change His Body? The Secret of Brahma Padartha!",
       "text": "Why Does Lord Jagannath Change His Body? The Secret of Brahma Padartha!\n\nThere is a sacred temple in India where the divine idols are ceremonially given new bodies. 🛕\n\nThis extraordinary tradition is called Nabakalebara and takes place at the Puri Jagannath Temple.\n\nDuring this ritual, new idols are carved from sacred neem wood, and a mysterious sacred element called Brahma Padartha is transferred from the old idols to the new ones.\n\nAccording to traditional beliefs, this sacred element is associated with Lord Krishna's divine remains. Its actual identity, however, remains a closely guarded secret.\n\nThis ancient Hindu tradition symbolizes the eternal nature of the soul.\n\nWhat do you believe Brahma Padartha could be?\n\n🙏 Comment \"Jai Jagannath\" and share this fascinating story with your family and friends.\n\nFollow PuranOjas for Hindu mythology, spiritual wisdom and ancient Indian temple mysteries.\n\n#LordJagannath #JagannathTemple #SanatanDharma #Nabakalebara #PuranOjas",
-      "views": 122,
+      "views": 123,
       "url": "https://www.facebook.com/reel/1194473966861280/",
       "date": "2026-12-08",
       "at": "2026-12-08T12:18:49+0000",
@@ -2644,8 +2812,8 @@
     {
       "id": "1454269050113861",
       "title": "Narada once cursed Lord Vishnu himself! 😱🙏",
-      "views": 206,
-      "likes": 1,
+      "views": 207,
+      "likes": 2,
       "url": "https://www.facebook.com/reel/1454269050113861/",
       "date": "2026-12-25"
     },
@@ -2676,7 +2844,7 @@
     {
       "id": "1194473966861280",
       "title": "Why Does Lord Jagannath Change His Body? The Secret of Brahma Padartha!",
-      "views": 122,
+      "views": 123,
       "likes": 1,
       "url": "https://www.facebook.com/reel/1194473966861280/",
       "date": "2026-12-08"
@@ -2732,7 +2900,7 @@
     {
       "id": "2382084902570598",
       "title": "His first boon was not for himself. It was for the father who gave him away. 🔥",
-      "views": 52,
+      "views": 53,
       "likes": 0,
       "url": "https://www.facebook.com/reel/2382084902570598/",
       "date": "2026-12-23"
@@ -2748,7 +2916,7 @@
     {
       "id": "1608662628989237",
       "title": "Ravana was once tied up by a king with 1000 ARMS! 😱🙏",
-      "views": 45,
+      "views": 47,
       "likes": 1,
       "url": "https://www.facebook.com/reel/1608662628989237/",
       "date": "2026-12-23"
