@@ -6,14 +6,16 @@
       "at": "2026-12-30T19:40:00+00:00",
       "tries": 1,
       "media_id": "1880234853020903",
-      "url": "https://www.facebook.com/reel/1880234853020903"
+      "url": "https://www.facebook.com/reel/1880234853020903",
+      "cover": "ok"
     },
     "po-yt": {
       "status": "posted",
       "at": "2026-12-30T19:40:55+00:00",
       "tries": 1,
       "media_id": "RgWr31NYyDQ",
-      "url": "https://youtube.com/shorts/RgWr31NYyDQ"
+      "url": "https://youtube.com/shorts/RgWr31NYyDQ",
+      "cover": "ok"
     }
   }
 }
