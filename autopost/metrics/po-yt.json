@@ -1,11 +1,11 @@
 {
   "platform": "youtube",
-  "fetched_at": "2026-12-31T02:35:00+00:00",
+  "fetched_at": "2026-12-31T10:40:13+00:00",
   "missing": [],
   "name": "PuranOjas",
   "followers": 29,
-  "views_total": 18419,
-  "posts": 46,
+  "views_total": 18627,
+  "posts": 47,
   "daily": [
     {
       "date": "2026-12-08",
@@ -228,10 +228,6 @@
   "video_hist": {
     "db9dnBKv9Nc": [
       [
-        "2026-12-15T09:48+00:00",
-        323
-      ],
-      [
         "2026-12-15T10:42+00:00",
         326
       ],
@@ -346,13 +342,13 @@
       [
         "2026-12-31T02:35+00:00",
         592
+      ],
+      [
+        "2026-12-31T10:40+00:00",
+        594
       ]
     ],
     "wJPw6hAK7sU": [
-      [
-        "2026-12-15T09:48+00:00",
-        1215
-      ],
       [
         "2026-12-15T10:42+00:00",
         1215
@@ -468,13 +464,13 @@
       [
         "2026-12-31T02:35+00:00",
         1229
+      ],
+      [
+        "2026-12-31T10:40+00:00",
+        1229
       ]
     ],
     "0GIG-bu4ZqU": [
-      [
-        "2026-12-15T09:48+00:00",
-        0
-      ],
       [
         "2026-12-15T10:42+00:00",
         0
@@ -590,13 +586,13 @@
       [
         "2026-12-31T02:35+00:00",
         3
+      ],
+      [
+        "2026-12-31T10:40+00:00",
+        3
       ]
     ],
     "4BPW8z-HiTw": [
-      [
-        "2026-12-15T09:48+00:00",
-        1250
-      ],
       [
         "2026-12-15T10:42+00:00",
         1250
@@ -712,13 +708,13 @@
       [
         "2026-12-31T02:35+00:00",
         1258
+      ],
+      [
+        "2026-12-31T10:40+00:00",
+        1258
       ]
     ],
     "NB7-jJWZ3m0": [
-      [
-        "2026-12-15T09:48+00:00",
-        1339
-      ],
       [
         "2026-12-15T10:42+00:00",
         1339
@@ -834,13 +830,13 @@
       [
         "2026-12-31T02:35+00:00",
         1354
+      ],
+      [
+        "2026-12-31T10:40+00:00",
+        1354
       ]
     ],
     "biO4OsZw1ew": [
-      [
-        "2026-12-15T09:48+00:00",
-        1291
-      ],
       [
         "2026-12-15T10:42+00:00",
         1291
@@ -956,13 +952,13 @@
       [
         "2026-12-31T02:35+00:00",
         1316
+      ],
+      [
+        "2026-12-31T10:40+00:00",
+        1316
       ]
     ],
     "gp8RFwTQDTs": [
-      [
-        "2026-12-15T09:48+00:00",
-        1134
-      ],
       [
         "2026-12-15T10:42+00:00",
         1134
@@ -1078,13 +1074,13 @@
       [
         "2026-12-31T02:35+00:00",
         1149
+      ],
+      [
+        "2026-12-31T10:40+00:00",
+        1152
       ]
     ],
     "splNlUI7VbU": [
-      [
-        "2026-12-15T09:48+00:00",
-        3
-      ],
       [
         "2026-12-15T10:42+00:00",
         3
@@ -1200,13 +1196,13 @@
       [
         "2026-12-31T02:35+00:00",
         12
+      ],
+      [
+        "2026-12-31T10:40+00:00",
+        12
       ]
     ],
     "A7FEB3F-O-U": [
-      [
-        "2026-12-15T09:48+00:00",
-        13
-      ],
       [
         "2026-12-15T10:42+00:00",
         13
@@ -1321,15 +1317,15 @@
       ],
       [
         "2026-12-31T02:35+00:00",
+        39
+      ],
+      [
+        "2026-12-31T10:40+00:00",
         39
       ]
     ],
     "4NQVCmKpDJI": [
       [
-        "2026-12-15T09:48+00:00",
-        2
-      ],
-      [
         "2026-12-15T10:42+00:00",
         2
       ],
@@ -1443,6 +1439,10 @@
       ],
       [
         "2026-12-31T02:35+00:00",
+        13
+      ],
+      [
+        "2026-12-31T10:40+00:00",
         13
       ]
     ],
@@ -1550,6 +1550,10 @@
       [
         "2026-12-31T02:35+00:00",
         56
+      ],
+      [
+        "2026-12-31T10:40+00:00",
+        56
       ]
     ],
     "1vUQmZjWtTY": [
@@ -1656,6 +1660,10 @@
       [
         "2026-12-31T02:35+00:00",
         3421
+      ],
+      [
+        "2026-12-31T10:40+00:00",
+        3421
       ]
     ],
     "wjTtSfzNhYE": [
@@ -1757,6 +1765,10 @@
       ],
       [
         "2026-12-31T02:35+00:00",
+        33
+      ],
+      [
+        "2026-12-31T10:40+00:00",
         33
       ]
     ],
@@ -1860,6 +1872,10 @@
       [
         "2026-12-31T02:35+00:00",
         33
+      ],
+      [
+        "2026-12-31T10:40+00:00",
+        33
       ]
     ],
     "UIq9Vu_uC98": [
@@ -1962,6 +1978,10 @@
       [
         "2026-12-31T02:35+00:00",
         131
+      ],
+      [
+        "2026-12-31T10:40+00:00",
+        131
       ]
     ],
     "R-ausZhVviE": [
@@ -2060,6 +2080,10 @@
       [
         "2026-12-31T02:35+00:00",
         65
+      ],
+      [
+        "2026-12-31T10:40+00:00",
+        69
       ]
     ],
     "94VypcpmMDY": [
@@ -2158,6 +2182,10 @@
       [
         "2026-12-31T02:35+00:00",
         36
+      ],
+      [
+        "2026-12-31T10:40+00:00",
+        36
       ]
     ],
     "GR-EleH2rv8": [
@@ -2251,6 +2279,10 @@
       ],
       [
         "2026-12-31T02:35+00:00",
+        16
+      ],
+      [
+        "2026-12-31T10:40+00:00",
         16
       ]
     ],
@@ -2346,6 +2378,10 @@
       [
         "2026-12-31T02:35+00:00",
         1351
+      ],
+      [
+        "2026-12-31T10:40+00:00",
+        1354
       ]
     ],
     "25Wp8oSAYX8": [
@@ -2440,6 +2476,10 @@
       [
         "2026-12-31T02:35+00:00",
         264
+      ],
+      [
+        "2026-12-31T10:40+00:00",
+        264
       ]
     ],
     "uKFrXyxx0wA": [
@@ -2529,6 +2569,10 @@
       ],
       [
         "2026-12-31T02:35+00:00",
+        6
+      ],
+      [
+        "2026-12-31T10:40+00:00",
         6
       ]
     ],
@@ -2620,6 +2664,10 @@
       [
         "2026-12-31T02:35+00:00",
         1304
+      ],
+      [
+        "2026-12-31T10:40+00:00",
+        1304
       ]
     ],
     "YNHhCiuquKY": [
@@ -2709,6 +2757,10 @@
       ],
       [
         "2026-12-31T02:35+00:00",
+        849
+      ],
+      [
+        "2026-12-31T10:40+00:00",
         849
       ]
     ],
@@ -2800,6 +2852,10 @@
       [
         "2026-12-31T02:35+00:00",
         45
+      ],
+      [
+        "2026-12-31T10:40+00:00",
+        45
       ]
     ],
     "8N4l3ZlhCA4": [
@@ -2889,6 +2945,10 @@
       ],
       [
         "2026-12-31T02:35+00:00",
+        264
+      ],
+      [
+        "2026-12-31T10:40+00:00",
         264
       ]
     ],
@@ -2980,6 +3040,10 @@
       [
         "2026-12-31T02:35+00:00",
         13
+      ],
+      [
+        "2026-12-31T10:40+00:00",
+        13
       ]
     ],
     "IIKTs7zjdU0": [
@@ -3070,6 +3134,10 @@
       [
         "2026-12-31T02:35+00:00",
         1344
+      ],
+      [
+        "2026-12-31T10:40+00:00",
+        1344
       ]
     ],
     "V_hFFJ2F2BA": [
@@ -3156,6 +3224,10 @@
       [
         "2026-12-31T02:35+00:00",
         29
+      ],
+      [
+        "2026-12-31T10:40+00:00",
+        30
       ]
     ],
     "RdhysCv9-t8": [
@@ -3241,6 +3313,10 @@
       ],
       [
         "2026-12-31T02:35+00:00",
+        407
+      ],
+      [
+        "2026-12-31T10:40+00:00",
         407
       ]
     ],
@@ -3328,6 +3404,10 @@
       [
         "2026-12-31T02:35+00:00",
         6
+      ],
+      [
+        "2026-12-31T10:40+00:00",
+        6
       ]
     ],
     "lljgrUp12xM": [
@@ -3410,6 +3490,10 @@
       [
         "2026-12-31T02:35+00:00",
         316
+      ],
+      [
+        "2026-12-31T10:40+00:00",
+        316
       ]
     ],
     "ENESfxJDfz8": [
@@ -3487,6 +3571,10 @@
       ],
       [
         "2026-12-31T02:35+00:00",
+        114
+      ],
+      [
+        "2026-12-31T10:40+00:00",
         114
       ]
     ],
@@ -3566,6 +3654,10 @@
       [
         "2026-12-31T02:35+00:00",
         7
+      ],
+      [
+        "2026-12-31T10:40+00:00",
+        7
       ]
     ],
     "sAiXmd10Iyg": [
@@ -3644,6 +3736,10 @@
       [
         "2026-12-31T02:35+00:00",
         724
+      ],
+      [
+        "2026-12-31T10:40+00:00",
+        724
       ]
     ],
     "qp-fo-WedN8": [
@@ -3717,6 +3813,10 @@
       ],
       [
         "2026-12-31T02:35+00:00",
+        7
+      ],
+      [
+        "2026-12-31T10:40+00:00",
         7
       ]
     ],
@@ -3792,6 +3892,10 @@
       [
         "2026-12-31T02:35+00:00",
         23
+      ],
+      [
+        "2026-12-31T10:40+00:00",
+        23
       ]
     ],
     "BC4SiVlrlC8": [
@@ -3865,6 +3969,10 @@
       ],
       [
         "2026-12-31T02:35+00:00",
+        17
+      ],
+      [
+        "2026-12-31T10:40+00:00",
         17
       ]
     ],
@@ -3940,6 +4048,10 @@
       [
         "2026-12-31T02:35+00:00",
         7
+      ],
+      [
+        "2026-12-31T10:40+00:00",
+        7
       ]
     ],
     "u7sOxfwWBO4": [
@@ -4002,6 +4114,10 @@
       [
         "2026-12-31T02:35+00:00",
         38
+      ],
+      [
+        "2026-12-31T10:40+00:00",
+        38
       ]
     ],
     "MLSviRiQrRY": [
@@ -4055,6 +4171,10 @@
       ],
       [
         "2026-12-31T02:35+00:00",
+        51
+      ],
+      [
+        "2026-12-31T10:40+00:00",
         51
       ]
     ],
@@ -4110,6 +4230,10 @@
       [
         "2026-12-31T02:35+00:00",
         10
+      ],
+      [
+        "2026-12-31T10:40+00:00",
+        10
       ]
     ],
     "GemjIFTqrm4": [
@@ -4164,6 +4288,10 @@
       [
         "2026-12-31T02:35+00:00",
         89
+      ],
+      [
+        "2026-12-31T10:40+00:00",
+        89
       ]
     ],
     "6Z7odMxZ6rM": [
@@ -4198,6 +4326,10 @@
       [
         "2026-12-31T02:35+00:00",
         43
+      ],
+      [
+        "2026-12-31T10:40+00:00",
+        47
       ]
     ],
     "5VoqDJkbHpY": [
@@ -4232,6 +4364,10 @@
       [
         "2026-12-31T02:35+00:00",
         25
+      ],
+      [
+        "2026-12-31T10:40+00:00",
+        30
       ]
     ],
     "yPPNrmCx09U": [
@@ -4253,6 +4389,10 @@
       ],
       [
         "2026-12-31T02:35+00:00",
+        0
+      ],
+      [
+        "2026-12-31T10:40+00:00",
         0
       ]
     ],
@@ -4276,11 +4416,19 @@
       [
         "2026-12-31T02:35+00:00",
         337
+      ],
+      [
+        "2026-12-31T10:40+00:00",
+        344
       ]
     ],
     "jntOAQZkedI": [
       [
         "2026-12-31T02:35+00:00",
+        0
+      ],
+      [
+        "2026-12-31T10:40+00:00",
         0
       ]
     ],
@@ -4288,10 +4436,52 @@
       [
         "2026-12-31T02:35+00:00",
         0
+      ],
+      [
+        "2026-12-31T10:40+00:00",
+        1
       ]
     ]
   },
   "videos": [
+    {
+      "id": "RgWr31NYyDQ",
+      "title": "Arjun vs Shiva Yudh: Who Was the Hunter? | Pashupatastra Story | Mahabharat #shorts #mahadev",
+      "text": "Arjun vs Shiva yudh: the Mahabharat story of how Arjun got the Pashupatastra. His arrows were finished, his bow Gandiva was snatched, and his sword broke on the hunter's head. Who was this hunter that even Arjun could not defeat?\n\nDuring his exile, Arjun did hard tapasya in the Himalaya for a divine weapon. Then Mahadev came to test him as a Kirat, a forest hunter.\n\nSource: Mahabharata, Vana Parva (Kairata Parva), chapters 39 to 40\n\nAre you a devotee of Mahadev? Write Har Har Mahadev in the comments!\n\n#Mahadev #Arjun #Mahabharat #Pashupatastra #Shorts",
+      "tags": [
+        "arjun shiv ji yudh",
+        "arjun shiv yudh",
+        "arjun shiv yudh in mahabharat",
+        "arjun tapasya",
+        "arjun vs shiva",
+        "arjuna vs shiva fight",
+        "gandiva",
+        "har har mahadev",
+        "hindu mythology",
+        "kirat avatar",
+        "kirata arjuna",
+        "kiratarjuniya",
+        "lord shiva story",
+        "mahabharat",
+        "mahabharat story",
+        "mahabharata",
+        "mahadev",
+        "mythology shorts",
+        "pashupatastra",
+        "pashupatastra arjun",
+        "pashupatastra mahabharat",
+        "puranojas",
+        "shiva story"
+      ],
+      "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "privacy": "public",
+      "length": "PT1M35S",
+      "url": "https://youtube.com/shorts/RgWr31NYyDQ",
+      "date": "2026-12-31",
+      "at": "2026-12-31T07:30:39Z"
+    },
     {
       "id": "jntOAQZkedI",
       "title": "Bhishma Pitamah: 58 Nights on a Bed of Arrows! | Uttarayan Story | Mahabharat #shorts #krishna",
@@ -4329,44 +4519,6 @@
       "url": "https://youtube.com/shorts/jntOAQZkedI",
       "date": "2026-12-30",
       "at": "2026-12-30T19:42:04Z"
-    },
-    {
-      "id": "RgWr31NYyDQ",
-      "title": "Arjun vs Shiva Yudh: Who Was the Hunter? | Pashupatastra Story | Mahabharat #shorts #mahadev",
-      "text": "Arjun vs Shiva yudh: the Mahabharat story of how Arjun got the Pashupatastra. His arrows were finished, his bow Gandiva was snatched, and his sword broke on the hunter's head. Who was this hunter that even Arjun could not defeat?\n\nDuring his exile, Arjun did hard tapasya in the Himalaya for a divine weapon. Then Mahadev came to test him as a Kirat, a forest hunter.\n\nSource: Mahabharata, Vana Parva (Kairata Parva), chapters 39 to 40\n\nAre you a devotee of Mahadev? Write Har Har Mahadev in the comments!\n\n#Mahadev #Arjun #Mahabharat #Pashupatastra #Shorts",
-      "tags": [
-        "arjun shiv ji yudh",
-        "arjun shiv yudh",
-        "arjun shiv yudh in mahabharat",
-        "arjun tapasya",
-        "arjun vs shiva",
-        "arjuna vs shiva fight",
-        "gandiva",
-        "har har mahadev",
-        "hindu mythology",
-        "kirat avatar",
-        "kirata arjuna",
-        "kiratarjuniya",
-        "lord shiva story",
-        "mahabharat",
-        "mahabharat story",
-        "mahabharata",
-        "mahadev",
-        "mythology shorts",
-        "pashupatastra",
-        "pashupatastra arjun",
-        "pashupatastra mahabharat",
-        "puranojas",
-        "shiva story"
-      ],
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "privacy": "private",
-      "length": "PT1M35S",
-      "url": "https://youtube.com/shorts/RgWr31NYyDQ",
-      "date": "2026-12-30",
-      "at": "2026-12-30T19:40:56Z"
     },
     {
       "id": "yPPNrmCx09U",
@@ -4424,7 +4576,7 @@
         "shiva purana",
         "shiva vs bhima"
       ],
-      "views": 337,
+      "views": 344,
       "likes": 10,
       "comments": 0,
       "privacy": "public",
@@ -4466,7 +4618,7 @@
         "yamraj",
         "yamraj aur nachiketa"
       ],
-      "views": 43,
+      "views": 47,
       "likes": 1,
       "comments": 0,
       "privacy": "public",
@@ -4508,8 +4660,8 @@
         "yamraj",
         "yamraj aur nachiketa"
       ],
-      "views": 25,
-      "likes": 3,
+      "views": 30,
+      "likes": 4,
       "comments": 0,
       "privacy": "public",
       "length": "PT59S",
@@ -4802,7 +4954,7 @@
       "title": "Dhruva: The 5-Year-Old Whose Devotion Made Vishnu Appear | Dhruv Tara Story #hindumythology #cartoon",
       "text": "A five-year-old child whose devotion made Lord Vishnu come himself. Who was he?\n\nKing Uttanapada had two queens, Suniti and Suruchi. Little Dhruva, Suniti's son, came to sit on his father's lap, but his stepmother stopped him: \"This lap is my son's. Ask God for it!\" Crying, he went to his mother, who said: \"Only God can give you everything.\" Dhruva went to the forest; Narada Muni gave him the mantra Om Namo Bhagavate Vasudevaya. He ate fruits, then leaves, then only air, and stood on one leg holding his breath. The three worlds trembled and Lord Vishnu appeared on Garuda, touched his cheek with the conch, and a hymn flowed from his mouth. The boon: a place that never moves. That is Dhruva Tara, the pole star.\n\nHave you seen the pole star at night? Write: Om Namo Bhagavate Vasudevaya!\n\nSource: Bhagavata Purana, Canto 4, chapters 8 and 9.\n\n#Dhruva #DhruvTara #Vishnu #Bhakti #Shorts",
       "tags": [],
-      "views": 29,
+      "views": 30,
       "likes": 1,
       "comments": 0,
       "privacy": "public",
@@ -4982,7 +5134,7 @@
       "title": "Matsya Avatar: When Vishnu Became a Tiny Fish and Saved the World #hindumythology #animation #facts",
       "text": "Matsya Avatar story: Lord Vishnu once became a fish so tiny that it fit in a king's palms, and that fish saved the whole creation.\r\n\r\nKing Satyavrata was offering water in the Kritamala river when a tiny fish asked him to save it. He kept it in his kamandal, then a pot, a pond and a lake, but it kept growing. In the ocean, Lord Vishnu revealed himself: the pralaya would come in seven days. A huge boat came, and a giant golden fish with one horn pulled it through the flood, tied with Vasuki the serpent. Satyavrata became Vaivasvata Manu, and from him we are called manushya.\r\n\r\nMatsya Dwadashi 2026: 21 December.\r\n\r\nDid you know this story? Write in the comments: Om Namo Narayanaya!\r\n\r\nSource: Bhagavata Purana, Canto 8, chapter 24.\r\n\r\n#MatsyaAvatar #Vishnu #Dashavatar #HinduMythology #Shorts",
       "tags": [],
-      "views": 1351,
+      "views": 1354,
       "likes": 64,
       "comments": 0,
       "privacy": "public",
@@ -5062,7 +5214,7 @@
         "har har mahadev",
         "puranojas"
       ],
-      "views": 65,
+      "views": 69,
       "likes": 4,
       "comments": 0,
       "privacy": "public",
@@ -5332,8 +5484,8 @@
         "Skanda Shashti",
         "Yelkot Yelkot Jai Malhar"
       ],
-      "views": 592,
-      "likes": 9,
+      "views": 594,
+      "likes": 10,
       "comments": 2,
       "privacy": "public",
       "length": "PT1M35S",
@@ -5491,7 +5643,7 @@
         "hindu festivals",
         "puranojas"
       ],
-      "views": 1149,
+      "views": 1152,
       "likes": 4,
       "comments": 0,
       "privacy": "public",
@@ -5601,20 +5753,20 @@
       "date": "2026-12-17"
     },
     {
+      "id": "qn-xX6a88Ik",
+      "title": "Matsya Avatar: When Vishnu Became a Tiny Fish and Saved the World #hindumythology #animation #facts",
+      "views": 1354,
+      "likes": 64,
+      "url": "https://youtube.com/shorts/qn-xX6a88Ik",
+      "date": "2026-12-19"
+    },
+    {
       "id": "NB7-jJWZ3m0",
       "title": "King Chitraketu Curse Story: What Happened When He Laughed at Lord Shiva #mahabharatha #shivatandava",
       "views": 1354,
       "likes": 44,
       "url": "https://youtube.com/shorts/NB7-jJWZ3m0",
       "date": "2026-12-10"
-    },
-    {
-      "id": "qn-xX6a88Ik",
-      "title": "Matsya Avatar: When Vishnu Became a Tiny Fish and Saved the World #hindumythology #animation #facts",
-      "views": 1351,
-      "likes": 64,
-      "url": "https://youtube.com/shorts/qn-xX6a88Ik",
-      "date": "2026-12-19"
     },
     {
       "id": "IIKTs7zjdU0",
@@ -5659,7 +5811,7 @@
     {
       "id": "gp8RFwTQDTs",
       "title": "Margashirsha Thursday Mahalakshmi Vrat: Why Is Goddess Lakshmi Worshipped? 🪷 #lordkrishna #krishna",
-      "views": 1149,
+      "views": 1152,
       "likes": 4,
       "url": "https://youtube.com/shorts/gp8RFwTQDTs",
       "date": "2026-12-09"
@@ -5683,8 +5835,8 @@
     {
       "id": "db9dnBKv9Nc",
       "title": "Why Is Lord Shiva Called Malhari? Khandoba vs Mani-Malla | Champa Shashti Story #Shorts",
-      "views": 592,
-      "likes": 9,
+      "views": 594,
+      "likes": 10,
       "url": "https://youtube.com/shorts/db9dnBKv9Nc",
       "date": "2026-12-14"
     },
@@ -5699,7 +5851,7 @@
     {
       "id": "K0uXjLJRWJs",
       "title": "Kumbhakarna's Son vs Mahadev! The Story of Bhimashankar Jyotirling #Shorts",
-      "views": 337,
+      "views": 344,
       "likes": 10,
       "url": "https://youtube.com/shorts/K0uXjLJRWJs",
       "date": "2026-12-30"
