@@ -1,6 +1,6 @@
 {
   "platform": "youtube",
-  "fetched_at": "2027-01-01T08:08:43+00:00",
+  "fetched_at": "2027-01-01T12:36:10+00:00",
   "missing": [],
   "name": "PuranOjas",
   "followers": 29,
@@ -238,10 +238,6 @@
   "video_hist": {
     "db9dnBKv9Nc": [
       [
-        "2026-12-17T08:52+00:00",
-        506
-      ],
-      [
         "2026-12-18T08:46+00:00",
         523
       ],
@@ -356,13 +352,13 @@
       [
         "2027-01-01T08:08+00:00",
         602
+      ],
+      [
+        "2027-01-01T12:36+00:00",
+        603
       ]
     ],
     "wJPw6hAK7sU": [
-      [
-        "2026-12-17T08:52+00:00",
-        1223
-      ],
       [
         "2026-12-18T08:46+00:00",
         1224
@@ -478,13 +474,13 @@
       [
         "2027-01-01T08:08+00:00",
         1229
+      ],
+      [
+        "2027-01-01T12:36+00:00",
+        1229
       ]
     ],
     "0GIG-bu4ZqU": [
-      [
-        "2026-12-17T08:52+00:00",
-        1
-      ],
       [
         "2026-12-18T08:46+00:00",
         1
@@ -599,15 +595,15 @@
       ],
       [
         "2027-01-01T08:08+00:00",
+        3
+      ],
+      [
+        "2027-01-01T12:36+00:00",
         3
       ]
     ],
     "4BPW8z-HiTw": [
       [
-        "2026-12-17T08:52+00:00",
-        1250
-      ],
-      [
         "2026-12-18T08:46+00:00",
         1251
       ],
@@ -722,13 +718,13 @@
       [
         "2027-01-01T08:08+00:00",
         1258
+      ],
+      [
+        "2027-01-01T12:36+00:00",
+        1258
       ]
     ],
     "NB7-jJWZ3m0": [
-      [
-        "2026-12-17T08:52+00:00",
-        1340
-      ],
       [
         "2026-12-18T08:46+00:00",
         1340
@@ -844,13 +840,13 @@
       [
         "2027-01-01T08:08+00:00",
         1354
+      ],
+      [
+        "2027-01-01T12:36+00:00",
+        1355
       ]
     ],
     "biO4OsZw1ew": [
-      [
-        "2026-12-17T08:52+00:00",
-        1294
-      ],
       [
         "2026-12-18T08:46+00:00",
         1295
@@ -966,13 +962,13 @@
       [
         "2027-01-01T08:08+00:00",
         1316
+      ],
+      [
+        "2027-01-01T12:36+00:00",
+        1320
       ]
     ],
     "gp8RFwTQDTs": [
-      [
-        "2026-12-17T08:52+00:00",
-        1137
-      ],
       [
         "2026-12-18T08:46+00:00",
         1139
@@ -1087,15 +1083,15 @@
       ],
       [
         "2027-01-01T08:08+00:00",
+        1152
+      ],
+      [
+        "2027-01-01T12:36+00:00",
         1152
       ]
     ],
     "splNlUI7VbU": [
       [
-        "2026-12-17T08:52+00:00",
-        4
-      ],
-      [
         "2026-12-18T08:46+00:00",
         6
       ],
@@ -1209,15 +1205,15 @@
       ],
       [
         "2027-01-01T08:08+00:00",
+        12
+      ],
+      [
+        "2027-01-01T12:36+00:00",
         12
       ]
     ],
     "A7FEB3F-O-U": [
       [
-        "2026-12-17T08:52+00:00",
-        20
-      ],
-      [
         "2026-12-18T08:46+00:00",
         20
       ],
@@ -1331,15 +1327,15 @@
       ],
       [
         "2027-01-01T08:08+00:00",
+        39
+      ],
+      [
+        "2027-01-01T12:36+00:00",
         39
       ]
     ],
     "4NQVCmKpDJI": [
       [
-        "2026-12-17T08:52+00:00",
-        3
-      ],
-      [
         "2026-12-18T08:46+00:00",
         3
       ],
@@ -1454,13 +1450,13 @@
       [
         "2027-01-01T08:08+00:00",
         13
+      ],
+      [
+        "2027-01-01T12:36+00:00",
+        13
       ]
     ],
     "VSnL-vqHok0": [
-      [
-        "2026-12-17T08:52+00:00",
-        6
-      ],
       [
         "2026-12-18T08:46+00:00",
         10
@@ -1576,13 +1572,13 @@
       [
         "2027-01-01T08:08+00:00",
         56
+      ],
+      [
+        "2027-01-01T12:36+00:00",
+        56
       ]
     ],
     "1vUQmZjWtTY": [
-      [
-        "2026-12-17T08:52+00:00",
-        1024
-      ],
       [
         "2026-12-18T08:46+00:00",
         1472
@@ -1697,6 +1693,10 @@
       ],
       [
         "2027-01-01T08:08+00:00",
+        3421
+      ],
+      [
+        "2027-01-01T12:36+00:00",
         3421
       ]
     ],
@@ -1816,6 +1816,10 @@
       [
         "2027-01-01T08:08+00:00",
         33
+      ],
+      [
+        "2027-01-01T12:36+00:00",
+        33
       ]
     ],
     "fzgTjC5kISw": [
@@ -1933,6 +1937,10 @@
       ],
       [
         "2027-01-01T08:08+00:00",
+        33
+      ],
+      [
+        "2027-01-01T12:36+00:00",
         33
       ]
     ],
@@ -2052,6 +2060,10 @@
       [
         "2027-01-01T08:08+00:00",
         131
+      ],
+      [
+        "2027-01-01T12:36+00:00",
+        134
       ]
     ],
     "R-ausZhVviE": [
@@ -2166,6 +2178,10 @@
       [
         "2027-01-01T08:08+00:00",
         71
+      ],
+      [
+        "2027-01-01T12:36+00:00",
+        72
       ]
     ],
     "94VypcpmMDY": [
@@ -2280,6 +2296,10 @@
       [
         "2027-01-01T08:08+00:00",
         36
+      ],
+      [
+        "2027-01-01T12:36+00:00",
+        36
       ]
     ],
     "GR-EleH2rv8": [
@@ -2389,6 +2409,10 @@
       ],
       [
         "2027-01-01T08:08+00:00",
+        16
+      ],
+      [
+        "2027-01-01T12:36+00:00",
         16
       ]
     ],
@@ -2500,6 +2524,10 @@
       [
         "2027-01-01T08:08+00:00",
         1359
+      ],
+      [
+        "2027-01-01T12:36+00:00",
+        1359
       ]
     ],
     "25Wp8oSAYX8": [
@@ -2610,6 +2638,10 @@
       [
         "2027-01-01T08:08+00:00",
         264
+      ],
+      [
+        "2027-01-01T12:36+00:00",
+        264
       ]
     ],
     "uKFrXyxx0wA": [
@@ -2715,6 +2747,10 @@
       ],
       [
         "2027-01-01T08:08+00:00",
+        6
+      ],
+      [
+        "2027-01-01T12:36+00:00",
         6
       ]
     ],
@@ -2822,6 +2858,10 @@
       [
         "2027-01-01T08:08+00:00",
         1304
+      ],
+      [
+        "2027-01-01T12:36+00:00",
+        1304
       ]
     ],
     "YNHhCiuquKY": [
@@ -2927,6 +2967,10 @@
       ],
       [
         "2027-01-01T08:08+00:00",
+        849
+      ],
+      [
+        "2027-01-01T12:36+00:00",
         849
       ]
     ],
@@ -3034,6 +3078,10 @@
       [
         "2027-01-01T08:08+00:00",
         45
+      ],
+      [
+        "2027-01-01T12:36+00:00",
+        45
       ]
     ],
     "8N4l3ZlhCA4": [
@@ -3139,6 +3187,10 @@
       ],
       [
         "2027-01-01T08:08+00:00",
+        264
+      ],
+      [
+        "2027-01-01T12:36+00:00",
         264
       ]
     ],
@@ -3246,6 +3298,10 @@
       [
         "2027-01-01T08:08+00:00",
         13
+      ],
+      [
+        "2027-01-01T12:36+00:00",
+        13
       ]
     ],
     "IIKTs7zjdU0": [
@@ -3352,6 +3408,10 @@
       [
         "2027-01-01T08:08+00:00",
         1344
+      ],
+      [
+        "2027-01-01T12:36+00:00",
+        1344
       ]
     ],
     "V_hFFJ2F2BA": [
@@ -3454,6 +3514,10 @@
       [
         "2027-01-01T08:08+00:00",
         35
+      ],
+      [
+        "2027-01-01T12:36+00:00",
+        36
       ]
     ],
     "RdhysCv9-t8": [
@@ -3555,6 +3619,10 @@
       ],
       [
         "2027-01-01T08:08+00:00",
+        407
+      ],
+      [
+        "2027-01-01T12:36+00:00",
         407
       ]
     ],
@@ -3658,6 +3726,10 @@
       [
         "2027-01-01T08:08+00:00",
         6
+      ],
+      [
+        "2027-01-01T12:36+00:00",
+        6
       ]
     ],
     "lljgrUp12xM": [
@@ -3756,6 +3828,10 @@
       [
         "2027-01-01T08:08+00:00",
         316
+      ],
+      [
+        "2027-01-01T12:36+00:00",
+        317
       ]
     ],
     "ENESfxJDfz8": [
@@ -3849,6 +3925,10 @@
       ],
       [
         "2027-01-01T08:08+00:00",
+        115
+      ],
+      [
+        "2027-01-01T12:36+00:00",
         115
       ]
     ],
@@ -3944,6 +4024,10 @@
       [
         "2027-01-01T08:08+00:00",
         7
+      ],
+      [
+        "2027-01-01T12:36+00:00",
+        7
       ]
     ],
     "sAiXmd10Iyg": [
@@ -4038,6 +4122,10 @@
       [
         "2027-01-01T08:08+00:00",
         724
+      ],
+      [
+        "2027-01-01T12:36+00:00",
+        724
       ]
     ],
     "qp-fo-WedN8": [
@@ -4127,6 +4215,10 @@
       ],
       [
         "2027-01-01T08:08+00:00",
+        7
+      ],
+      [
+        "2027-01-01T12:36+00:00",
         7
       ]
     ],
@@ -4218,6 +4310,10 @@
       [
         "2027-01-01T08:08+00:00",
         23
+      ],
+      [
+        "2027-01-01T12:36+00:00",
+        23
       ]
     ],
     "BC4SiVlrlC8": [
@@ -4307,6 +4403,10 @@
       ],
       [
         "2027-01-01T08:08+00:00",
+        18
+      ],
+      [
+        "2027-01-01T12:36+00:00",
         18
       ]
     ],
@@ -4398,6 +4498,10 @@
       [
         "2027-01-01T08:08+00:00",
         8
+      ],
+      [
+        "2027-01-01T12:36+00:00",
+        8
       ]
     ],
     "u7sOxfwWBO4": [
@@ -4476,6 +4580,10 @@
       [
         "2027-01-01T08:08+00:00",
         38
+      ],
+      [
+        "2027-01-01T12:36+00:00",
+        38
       ]
     ],
     "MLSviRiQrRY": [
@@ -4545,6 +4653,10 @@
       ],
       [
         "2027-01-01T08:08+00:00",
+        52
+      ],
+      [
+        "2027-01-01T12:36+00:00",
         52
       ]
     ],
@@ -4616,6 +4728,10 @@
       [
         "2027-01-01T08:08+00:00",
         10
+      ],
+      [
+        "2027-01-01T12:36+00:00",
+        10
       ]
     ],
     "GemjIFTqrm4": [
@@ -4686,6 +4802,10 @@
       [
         "2027-01-01T08:08+00:00",
         89
+      ],
+      [
+        "2027-01-01T12:36+00:00",
+        89
       ]
     ],
     "6Z7odMxZ6rM": [
@@ -4735,6 +4855,10 @@
       ],
       [
         "2027-01-01T08:08+00:00",
+        53
+      ],
+      [
+        "2027-01-01T12:36+00:00",
         53
       ]
     ],
@@ -4786,6 +4910,10 @@
       [
         "2027-01-01T08:08+00:00",
         33
+      ],
+      [
+        "2027-01-01T12:36+00:00",
+        33
       ]
     ],
     "yPPNrmCx09U": [
@@ -4823,6 +4951,10 @@
       ],
       [
         "2027-01-01T08:08+00:00",
+        0
+      ],
+      [
+        "2027-01-01T12:36+00:00",
         0
       ]
     ],
@@ -4862,6 +4994,10 @@
       [
         "2027-01-01T08:08+00:00",
         364
+      ],
+      [
+        "2027-01-01T12:36+00:00",
+        364
       ]
     ],
     "jntOAQZkedI": [
@@ -4884,6 +5020,10 @@
       [
         "2027-01-01T08:08+00:00",
         57
+      ],
+      [
+        "2027-01-01T12:36+00:00",
+        60
       ]
     ],
     "RgWr31NYyDQ": [
@@ -4906,6 +5046,10 @@
       [
         "2027-01-01T08:08+00:00",
         6
+      ],
+      [
+        "2027-01-01T12:36+00:00",
+        7
       ]
     ]
   },
@@ -4939,7 +5083,7 @@
         "uttarayan",
         "uttarayan story"
       ],
-      "views": 57,
+      "views": 60,
       "likes": 1,
       "comments": 0,
       "privacy": "public",
@@ -4977,7 +5121,7 @@
         "puranojas",
         "shiva story"
       ],
-      "views": 6,
+      "views": 7,
       "likes": 1,
       "comments": 0,
       "privacy": "public",
@@ -5406,7 +5550,7 @@
       "title": "This King Tied Up Ravana With 1000 Arms! | Dattatreya Story | Datta Jayanti #hindumythology #cartoon",
       "text": "A king with 1000 arms once caught Ravana and tied him up! And those arms were a gift from Guru Dattatreya.\n\nKing Sahasrarjun (Kartavirya Arjuna) of Mahishmati took Lord Dattatreya as his Guru and served him with a true heart. Pleased, the Guru said: \"Ask, O King!\" The king asked for one thousand arms and the strength to rule by dharma. One day, bathing in the Narmada, he playfully stopped the whole river with his arms. The water flowed backwards and washed away the flowers of Ravana, who was worshipping Lord Shiva on the bank. Ravana came to fight, but he had no chance. The king tied him up and took him to his capital, until Rishi Pulastya, Ravana's grandfather, asked for his release. In the end, the two became friends.\n\nWith the Guru's grace, even the impossible becomes possible. Who is the Guru of your life? Write: Jai Gurudev Datta!\n\nSource: Valmiki Ramayana, Uttara Kanda, sargas 32 and 33; Bhagavata Purana 9.15.\n\n#Dattatreya #DattaJayanti #Ravana #GurudevDatta #Shorts",
       "tags": [],
-      "views": 316,
+      "views": 317,
       "likes": 11,
       "comments": 0,
       "privacy": "public",
@@ -5420,7 +5564,7 @@
       "title": "Dhruva: The 5-Year-Old Whose Devotion Made Vishnu Appear | Dhruv Tara Story #hindumythology #cartoon",
       "text": "A five-year-old child whose devotion made Lord Vishnu come himself. Who was he?\n\nKing Uttanapada had two queens, Suniti and Suruchi. Little Dhruva, Suniti's son, came to sit on his father's lap, but his stepmother stopped him: \"This lap is my son's. Ask God for it!\" Crying, he went to his mother, who said: \"Only God can give you everything.\" Dhruva went to the forest; Narada Muni gave him the mantra Om Namo Bhagavate Vasudevaya. He ate fruits, then leaves, then only air, and stood on one leg holding his breath. The three worlds trembled and Lord Vishnu appeared on Garuda, touched his cheek with the conch, and a hymn flowed from his mouth. The boon: a place that never moves. That is Dhruva Tara, the pole star.\n\nHave you seen the pole star at night? Write: Om Namo Bhagavate Vasudevaya!\n\nSource: Bhagavata Purana, Canto 4, chapters 8 and 9.\n\n#Dhruva #DhruvTara #Vishnu #Bhakti #Shorts",
       "tags": [],
-      "views": 35,
+      "views": 36,
       "likes": 1,
       "comments": 0,
       "privacy": "public",
@@ -5680,7 +5824,7 @@
         "har har mahadev",
         "puranojas"
       ],
-      "views": 71,
+      "views": 72,
       "likes": 4,
       "comments": 0,
       "privacy": "public",
@@ -5840,7 +5984,7 @@
         "puranic stories",
         "puranojas"
       ],
-      "views": 131,
+      "views": 134,
       "likes": 1,
       "comments": 0,
       "privacy": "public",
@@ -5950,7 +6094,7 @@
         "Skanda Shashti",
         "Yelkot Yelkot Jai Malhar"
       ],
-      "views": 602,
+      "views": 603,
       "likes": 10,
       "comments": 2,
       "privacy": "public",
@@ -6050,7 +6194,7 @@
         "shiva shorts",
         "puranojas"
       ],
-      "views": 1354,
+      "views": 1355,
       "likes": 44,
       "comments": 0,
       "privacy": "public",
@@ -6080,7 +6224,7 @@
         "krishna shorts",
         "puranojas"
       ],
-      "views": 1316,
+      "views": 1320,
       "likes": 35,
       "comments": 0,
       "privacy": "public",
@@ -6229,7 +6373,7 @@
     {
       "id": "NB7-jJWZ3m0",
       "title": "King Chitraketu Curse Story: What Happened When He Laughed at Lord Shiva #mahabharatha #shivatandava",
-      "views": 1354,
+      "views": 1355,
       "likes": 44,
       "url": "https://youtube.com/shorts/NB7-jJWZ3m0",
       "date": "2026-12-10"
@@ -6245,7 +6389,7 @@
     {
       "id": "biO4OsZw1ew",
       "title": "Lord Krishna Six Brothers Story: How Krishna Brought Them Back From Death! 😱 #krishnabirth #rambai",
-      "views": 1316,
+      "views": 1320,
       "likes": 35,
       "url": "https://youtube.com/shorts/biO4OsZw1ew",
       "date": "2026-12-10"
@@ -6301,7 +6445,7 @@
     {
       "id": "db9dnBKv9Nc",
       "title": "Why Is Lord Shiva Called Malhari? Khandoba vs Mani-Malla | Champa Shashti Story #Shorts",
-      "views": 602,
+      "views": 603,
       "likes": 10,
       "url": "https://youtube.com/shorts/db9dnBKv9Nc",
       "date": "2026-12-14"
@@ -6325,7 +6469,7 @@
     {
       "id": "lljgrUp12xM",
       "title": "This King Tied Up Ravana With 1000 Arms! | Dattatreya Story | Datta Jayanti #hindumythology #cartoon",
-      "views": 316,
+      "views": 317,
       "likes": 11,
       "url": "https://youtube.com/shorts/lljgrUp12xM",
       "date": "2026-12-23"
@@ -6349,7 +6493,7 @@
     {
       "id": "UIq9Vu_uC98",
       "title": "Mata Anasuya Turned Brahma, Vishnu, Shiva Into Babies | Dattatreya Story",
-      "views": 131,
+      "views": 134,
       "likes": 1,
       "url": "https://youtube.com/shorts/UIq9Vu_uC98",
       "date": "2026-12-17"

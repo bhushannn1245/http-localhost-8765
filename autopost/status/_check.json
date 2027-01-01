@@ -27,7 +27,19 @@
       "ok": true,
       "name": "PuranOjas",
       "note": "refresh key, does not expire"
+    },
+    "hs-ig": {
+      "platform": "instagram",
+      "secret": "AP_HS_IG",
+      "ok": false,
+      "error": "no key yet: add the GitHub secret AP_HS_IG"
+    },
+    "hs-yt": {
+      "platform": "youtube",
+      "secret": "AP_HS_YT",
+      "ok": false,
+      "error": "no key yet: add the GitHub secret AP_HS_YT"
     }
   },
-  "checked_at": "2027-01-01T08:08:43+00:00"
+  "checked_at": "2027-01-01T12:36:32+00:00"
 }
