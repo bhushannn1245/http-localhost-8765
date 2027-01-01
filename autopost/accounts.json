@@ -45,20 +45,6 @@
       "platform": "youtube",
       "name": "Hidden Stone YouTube",
       "enabled": true
-    },
-    {
-      "id": "hs-fb",
-      "brand": "Hidden Stone",
-      "platform": "facebook",
-      "name": "Hidden Stone Facebook Page",
-      "enabled": true
-    },
-    {
-      "id": "hs-th",
-      "brand": "Hidden Stone",
-      "platform": "threads",
-      "name": "Hidden Stone Threads",
-      "enabled": true
     }
   ]
 }
