@@ -32,7 +32,7 @@
       "platform": "instagram",
       "secret": "AP_HS_IG",
       "ok": false,
-      "error": "HTTP 400: (#100) Tried accessing nonexisting field (instagram_business_account)"
+      "error": "HTTP 400: Error validating access token: Session has expired on Friday, 01-Jan-27 06:00:00 PST. The current time is Friday, 01-Jan-27 14:41:22 PST."
     },
     "hs-yt": {
       "platform": "youtube",
@@ -41,5 +41,5 @@
       "error": "no key yet: add the GitHub secret AP_HS_YT"
     }
   },
-  "checked_at": "2027-01-01T12:43:19+00:00"
+  "checked_at": "2027-01-01T22:41:32+00:00"
 }
