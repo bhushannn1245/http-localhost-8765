@@ -1,0 +1,5 @@
+{
+  "platform": "instagram",
+  "fetched_at": "2027-01-01T12:43:10+00:00",
+  "error": "HTTP 400: (#100) Tried accessing nonexisting field (instagram_business_account)"
+}
