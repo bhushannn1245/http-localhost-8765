@@ -31,6 +31,34 @@
       "name": "PuranOjas Threads",
       "threads_user_id": "41209539291970441",
       "enabled": true
+    },
+    {
+      "id": "hs-ig",
+      "brand": "Hidden Stone",
+      "platform": "instagram",
+      "name": "Hidden Stone Instagram",
+      "enabled": true
+    },
+    {
+      "id": "hs-yt",
+      "brand": "Hidden Stone",
+      "platform": "youtube",
+      "name": "Hidden Stone YouTube",
+      "enabled": true
+    },
+    {
+      "id": "hs-fb",
+      "brand": "Hidden Stone",
+      "platform": "facebook",
+      "name": "Hidden Stone Facebook Page",
+      "enabled": true
+    },
+    {
+      "id": "hs-th",
+      "brand": "Hidden Stone",
+      "platform": "threads",
+      "name": "Hidden Stone Threads",
+      "enabled": true
     }
   ]
 }
