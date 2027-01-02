@@ -52,9 +52,10 @@
     "hs-th": {
       "platform": "threads",
       "secret": "AP_HS_TH",
-      "ok": false,
-      "error": "no key yet: add the GitHub secret AP_HS_TH"
+      "ok": true,
+      "name": "@hidden_stone_e",
+      "note": "key lasts 60 days, renewed monthly"
     }
   },
-  "checked_at": "2027-01-02T08:57:48+00:00"
+  "checked_at": "2027-01-02T09:00:50+00:00"
 }
