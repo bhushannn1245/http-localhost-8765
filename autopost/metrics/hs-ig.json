@@ -1,5 +1,5 @@
 {
   "platform": "instagram",
-  "fetched_at": "2027-01-02T05:30:40+00:00",
-  "error": "HTTP 400: Error validating access token: Session has expired on Friday, 01-Jan-27 06:00:00 PST. The current time is Friday, 01-Jan-27 21:30:40 PST."
+  "fetched_at": "2027-01-02T06:13:47+00:00",
+  "error": "HTTP 400: Invalid OAuth access token - Cannot parse access token"
 }

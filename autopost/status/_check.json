@@ -32,7 +32,7 @@
       "platform": "instagram",
       "secret": "AP_HS_IG",
       "ok": false,
-      "error": "no key yet: add the GitHub secret AP_HS_IG"
+      "error": "HTTP 400: Invalid OAuth access token - Cannot parse access token"
     },
     "hs-yt": {
       "platform": "youtube",
@@ -42,5 +42,5 @@
       "note": "refresh key, does not expire"
     }
   },
-  "checked_at": "2027-01-02T06:03:31+00:00"
+  "checked_at": "2027-01-02T06:13:57+00:00"
 }
