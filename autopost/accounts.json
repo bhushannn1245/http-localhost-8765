@@ -61,6 +61,34 @@
       "platform": "threads",
       "name": "Hidden Stone Threads",
       "enabled": true
+    },
+    {
+      "id": "ht-yt",
+      "brand": "Hidden Trovia",
+      "platform": "youtube",
+      "name": "Hidden Trovia YouTube",
+      "enabled": true
+    },
+    {
+      "id": "ht-ig",
+      "brand": "Hidden Trovia",
+      "platform": "instagram",
+      "name": "Hidden Trovia Instagram",
+      "enabled": true
+    },
+    {
+      "id": "ht-fb",
+      "brand": "Hidden Trovia",
+      "platform": "facebook",
+      "name": "Hidden Trovia Facebook Page",
+      "enabled": true
+    },
+    {
+      "id": "ht-th",
+      "brand": "Hidden Trovia",
+      "platform": "threads",
+      "name": "Hidden Trovia Threads",
+      "enabled": true
     }
   ]
 }
