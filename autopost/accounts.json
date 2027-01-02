@@ -37,13 +37,29 @@
       "brand": "Hidden Stone",
       "platform": "instagram",
       "name": "Hidden Stone Instagram",
-      "enabled": true
+      "enabled": true,
+      "ig_user_id": "17841464006154236"
     },
     {
       "id": "hs-yt",
       "brand": "Hidden Stone",
       "platform": "youtube",
       "name": "Hidden Stone YouTube",
+      "enabled": true
+    },
+    {
+      "id": "hs-fb",
+      "brand": "Hidden Stone",
+      "platform": "facebook",
+      "name": "Hidden Stone Facebook Page",
+      "page_id": "1448232805031456",
+      "enabled": true
+    },
+    {
+      "id": "hs-th",
+      "brand": "Hidden Stone",
+      "platform": "threads",
+      "name": "Hidden Stone Threads",
       "enabled": true
     }
   ]
